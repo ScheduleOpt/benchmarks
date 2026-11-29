@@ -960,37 +960,37 @@ All other bounds were found by OptalCP except 4 bounds by CP-SAT and 1 by Hexaly
 ### History of jsplib instances
 
 <details markdown="1">
-<summary>Fisher and Thompson (FT, 1963)</summary>
+<summary>Fisher and Thompson (ft, 1963)</summary>
 
 The `ft` appeared in ***Probabilistic Learning Combinations of Local Job-Shop Scheduling Rules***, they were initially called `mt` because the paper was published in Industrial Scheduling (1963), edited by J. F. Muth and G. L. Thompson. 
 
-Instance `ft10` is famous for having resisted a proof of optimality for more than twenty years, until Carlier and Pinson closed it in 1989 using a dedicated branch-and-bound combining single machine relaxations (Jackson's preemptive schedule) and 'immediate selections' that are the predecessors of modern edge-finding / not-first not-last rules. It was subsequently solved by Applegate and Cook in 1991 using a bottleneck heurisic combined with an LP+cuts for the lower bound, embedded in a branch-and-bound.
+Instance `ft10` is famous for having resisted a proof of optimality for more than twenty years, until Carlier and Pinson closed it in 1989 using a dedicated branch-and-bound combining single machine relaxations (Jackson's preemptive schedule) and 'immediate selections' that are the predecessors of modern edge-finding / not-first not-last rules. It was subsequently solved by Applegate and Cook in 1991 using a bottleneck heuristic combined with an LP+cuts for the lower bound, embedded in a branch-and-bound.
 
 </details>
 
 <details markdown="1">
-<summary>Lawrence (LA, 1984)</summary>
+<summary>Lawrence (la, 1984)</summary>
 
 The 40 `la` instances were published in the supplement to S. Lawrence's ***Resource Constrained Project Scheduling: An Experimental Investigation of Heuristic Scheduling Techniques*** (Carnegie Mellon University, 1984). For being a more varied collection covering different combinations of jobs and machines, they quickly became a standard benchmark.
 
 </details>
 
 <details markdown="1">
-<summary>Adams, Balas and Zawack (ABZ, 1988)</summary>
+<summary>Adams, Balas and Zawack (abz, 1988)</summary>
 
-Introduced in ***The Shifting Bottleneck Procedure for Job Shop Scheduling*** (1988) to evaluate a machine-oriented decomposition of the job-shop problem: at each iteration, the non-preemptive Jackson schedule is computed for each machine with the branch-and-bound of Carlier and Pinson; The machine with the largest makespan is selected as the bottleneck and its tasks are sequenced.  Dauzère-Pérès and Lasserre (1993), followed by Balas, Lenstra and Vazacopoulos (1995) improved the procedure.
+Introduced in ***The Shifting Bottleneck Procedure for Job Shop Scheduling*** (1988) to evaluate a machine-oriented decomposition of the job-shop problem: at each iteration, the non-preemptive Jackson schedule is computed for each machine with the branch-and-bound of Carlier and Pinson from 1982; The machine with the largest makespan is selected as the bottleneck and its tasks are sequenced.  Dauzère-Pérès and Lasserre (1993), followed by Balas, Lenstra and Vazacopoulos (1995) improved the procedure.
 
 </details>
 
 <details markdown="1">
-<summary>Applegate and Cook (ORB, 1991)</summary>
+<summary>Applegate and Cook (orb, 1991)</summary>
 
 The `orb` instances were generated to test the Applegate and Cook approach that combined a bottleneck heuristic and an LP+cuts for the lower bound, all embedded in a branch-and-bound. 
 
 </details>
 
 <details markdown="1">
-<summary>Storer, Wu and Vaccari (SWV, 1992)</summary>
+<summary>Storer, Wu and Vaccari (swv, 1992)</summary>
 
 The 20 `swv` instances were introduced by Storer, Wu and Vaccari in ***New Search Spaces for Sequencing Problems with Application to Job Shop Scheduling*** (Management Science, 1992). Their research investigated alternative solution representations and neighbourhood structures, combining problem-specific scheduling knowledge with local-search techniques from artificial intelligence.
 
@@ -1007,21 +1007,21 @@ swv 16–20 | 50 × 10 |	No partition | No partition |
 </details>
 
 <details markdown="1">
-<summary>Yamada and Nakano (YN, 1992)</summary>
+<summary>Yamada and Nakano (yn, 1992)</summary>
 
 The 4 `yn` instances appeared in ***A Genetic Algorithm Applicable to Large-Scale Job-Shop Problems***, Second International Conference on Parallel Problem Solving from Nature (PPSN II, 1992). They were created to investigate genetic algorithms on relatively large job-shop problems.
 
 </details>
 
 <details markdown="1">
-<summary>Taillard (TA, 1993)</summary>
+<summary>Taillard (ta, 1993)</summary>
 
 Taillard's ***Benchmarks for Basic Scheduling Problems*** (European Journal of Operational Research, 1993) introduced 260 randomly generated scheduling problems covering permutation flow shop, job shop and open shop environments. The 80 job-shop instances became one of the most widely used benchmark collections in scheduling research as it provided combinations of problem sizes up to 100 jobs and 20 machines.
 
 </details>
 
 <details markdown="1">
-<summary>Demirkol, Mehta and Uzsoy (DMU, 1998)</summary>
+<summary>Demirkol, Mehta and Uzsoy (dmu, 1998)</summary>
 
 The 80 `dmu` instances appeared in ***Benchmarks for Shop Scheduling Problems*** (European Journal of Operational Research, 1998). Their work introduced a broad collection of 600 randomly generated scheduling problems covering flow-shop and job-shop environments, several problem sizes, objectives and due-date configurations. The 80 job-shop instances retained in JSPLib combine two different routing structures. 
 - dmu 01–40 are conventional random job shops
@@ -1032,7 +1032,7 @@ Demirkol et al. reported that the two stage instances required one to two orders
 </details>
 
 <details markdown="1">
-<summary>Da Col and Teppan (DCT, TAI 2022)</summary>
+<summary>Da Col and Teppan (dct, tai 2022)</summary>
 
 Da Col and Teppan generated large jobshop instances to study how constraint programming engines perform with instances that are closer to actual manufacturing plants
 - `dct` instances were created to mimic semiconductor plants with a known optimum
@@ -1051,10 +1051,63 @@ However `dct` instances are too easy because the known optimum can be reached us
 </details>
 
 
-
 ### History of jsplib
 
-[WORK IN PROGRESS]
+<details markdown="1">
+<summary>Standardization of instances — Beasley (1990)</summary>
+
+In [OR-Library](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/info.html), John E. Beasley collected existing Operations Research test problems—including 82 "classic" job-shop instances and later the Taillard instances and generators. This enabled researchers to compare methods on a common set rather than generating new instances for every paper.
+
+</details>
+
+<details markdown="1">
+<summary>Diversification and scale — Taillard (1993)</summary>
+
+In [***Benchmarks for basic scheduling problems***](https://doi.org/10.1016/0377-2217(93)90182-M), Éric Taillard introduced 80 randomly generated job-shop instances spanning eight size combinations (15×15 to 100×20). Generators and seeds made the instances fully reproducible and supported systematic testing across problem sizes.
+
+</details>
+
+<details markdown="1">
+<summary>Living best-known bounds — Taillard (1993) and Optimizizer (2014–)</summary>
+
+Taillard maintained [online best-known upper and lower bounds](https://mistic.iict-heig-vd.ch/taillard/problemes.dir/ordonnancement.dir/ordonnancement.html) and published bounds online. [Optimizizer](https://optimizizer.com/jobshop.php) (Oleg Shylo) later made upper-bound submission interactive: researchers upload machine-wise sequences that are automatically verified. Lower bounds continue to come primarily from peer-reviewed publications.
+
+</details>
+
+<details markdown="1">
+<summary>Audited provenance — van Hoorn (2015–2018)</summary>
+
+Jelke J. van Hoorn observed that published bounds were sometimes stale, misattributed, or repeated without verification. He reconstructed the history of bounds across eight benchmark families by checking primary sources and contacting authors. His [website](http://jobshop.jjvh.nl/) and 2018 paper [***The Current State of Bounds on Benchmark Instances of the Job-Shop Scheduling Problem***](https://doi.org/10.1007/s10951-017-0547-8) established rigorous provenance as an essential part of benchmark maintenance.
+
+</details>
+
+<details markdown="1">
+<summary>Structured repositories (2014–)</summary>
+
+- **Kim** (2014) — [JSPLIB](https://github.com/tamy0612/JSPLIB) supplied classical instances in machine-readable formats with metadata.
+- **Weise** (2019–2020) — [jsspInstancesAndResults](https://github.com/thomasWeise/jsspInstancesAndResults) aggregated instances, published computational results, and bibliographic references, enabling state-of-the-art tables.
+- **SchedulingLab** (2022–) — [jsp-instances](https://github.com/SchedulingLab/jsp-instances) consolidates existing collections and large-scale benchmarks.
+
+</details>
+
+<details markdown="1">
+<summary>Engine comparisons (2019–2023)</summary>
+
+In [***Mixed-Integer Programming vs. Constraint Programming for Shop Scheduling Problems: New Results and Outlook***](https://doi.org/10.1287/ijoc.2023.1287), Naderi et al. (2023) compared Gurobi, CPLEX, CP Optimizer, and CP-SAT across 12 scheduling problems, 17 benchmark sets, and 6,623 experiments, showing that solver competitiveness shifts across problem structures and scales. Similarly, in [***Large-Scale Benchmarks for the Job Shop Scheduling Problem***](https://arxiv.org/abs/2102.08778), Da Col and Teppan (2019–2022) compared CP Optimizer and CP-SAT on instances they deemed more industrially representative due to their structure (`dct`) or their scale (`tai`).
+
+</details>
+
+<details markdown="1">
+<summary>Modern jsplib.org (2023-)</summary>
+
+jsplib.org began as an independent benchmark of [OptalCP](https://optalcp.com) against the rest of the world, created to cross-validate a separate benchmark of OptalCP against [CP Optimizer](https://www.ibm.com/products/ilog-cplex-optimization-studio/cplex-cp-optimizer) maintained on [optalcp.com](https://github.com/ScheduleOpt/optalcp-benchmarks). Both the inclusion of the Da Col and Teppan `tai` instances to stress-test constraint-programming engines, and the aims of the benchmark reflect those origins.
+
+Its aims are those of an engine benchmark:
+- **Overall performance:** judge an engine, tool or algorithm by how consistently it approaches best-known solutions across a whole benchmark, not by whether it hits individual BKS values.
+- **Correctness:** verify lower bounds with the same rigor already applied to upper bounds.
+- **Real problems:** progressively add benchmarks that represent industrial scheduling.
+
+</details>
 
 ### History of the engines
 
