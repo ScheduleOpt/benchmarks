@@ -1,0 +1,211 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: swv08
+   0 integer variables, 300 interval variables, 295 constraints, 82.3kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 300 interval variables, 295 constraints, 69.5kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 1058 Worker 3
+   00:00 ↑ Lower bound 1059 Worker 0
+   00:00 ↑ Lower bound 1061 Worker 0
+   00:00 ↑ Lower bound 1064 Worker 0
+   00:00 ↑ Lower bound 1069 Worker 0
+   00:00 ↑ Lower bound 1078 Worker 0
+   00:00 ↑ Lower bound 1095 Worker 0
+   00:00 ↑ Lower bound 1128 Worker 0
+   00:00 ↑ Lower bound 1193 Worker 0
+   00:00 ↑ Lower bound 1322 Worker 0
+   00:00 ↑ Lower bound 1579 Worker 0
+   00:00 ↑ Lower bound 1611 Worker 0
+   00:00 ↑ Lower bound 1613 Worker 0
+   00:00 ↑ Lower bound 1614 Worker 0
+   00:00 ↓ Solution 2380 Worker 0: LNS
+   00:00 ↑ Lower bound 1615 Worker 3
+   00:00 ↓ Solution 2301 Worker 1: LNS
+   00:00 ↓ Solution 2274 Worker 0: LNS
+   00:00 ↓ Solution 2251 Worker 0: LNS
+   00:00 ↓ Solution 2237 Worker 0: LNS
+   00:00 ↓ Solution 2231 Worker 0: LNS
+   00:00 ↓ Solution 2199 Worker 0: LNS
+   00:00 ↓ Solution 2198 Worker 1: LNS
+   00:00 ↓ Solution 2197 Worker 0: LNS
+   00:00 ↓ Solution 2196 Worker 0: LNS
+   00:00 ↓ Solution 2195 Worker 1: LNS
+   00:00 ↓ Solution 2192 Worker 1: LNS
+   00:00 ↓ Solution 2190 Worker 1: LNS
+   00:00 ↓ Solution 2188 Worker 1: LNS
+   00:00 ↓ Solution 2183 Worker 1: LNS
+   00:00 ↓ Solution 2177 Worker 1: LNS
+   00:00 ↓ Solution 2163 Worker 1: LNS
+   00:00 ↓ Solution 2161 Worker 1: LNS
+   00:00 ↓ Solution 2160 Worker 0: LNS
+   00:00 ↓ Solution 2159 Worker 0: LNS
+   00:00 ↓ Solution 2157 Worker 0: LNS
+   00:00 ↓ Solution 2059 Worker 2: FDS
+   00:00 ↓ Solution 2057 Worker 2: FDS
+   00:00 ↓ Solution 2056 Worker 2: FDS
+   00:00 ↓ Solution 2055 Worker 0: LNS
+   00:00 ↓ Solution 2052 Worker 0: LNS
+   00:00 ↓ Solution 2051 Worker 0: LNS
+   00:00 ↓ Solution 2049 Worker 1: LNS
+   00:00 ↓ Solution 2048 Worker 0: LNS
+   00:00 ↓ Solution 2046 Worker 0: LNS
+   00:00 ↓ Solution 2044 Worker 1: LNS
+   00:00 ↓ Solution 2041 Worker 1: LNS
+   00:00 ↓ Solution 2038 Worker 1: LNS
+   00:00 ↓ Solution 2036 Worker 0: LNS
+   00:00 ↓ Solution 2034 Worker 0: LNS
+   00:00 ↓ Solution 2031 Worker 0: LNS
+   00:00 ↓ Solution 2028 Worker 0: LNS
+   00:00 ↓ Solution 2026 Worker 0: LNS
+   00:00 ↓ Solution 2025 Worker 0: LNS
+   00:00 ↓ Solution 2019 Worker 0: LNS
+   00:00 ↓ Solution 2018 Worker 0: LNS
+   00:00 ↓ Solution 2015 Worker 0: LNS
+   00:00 ↓ Solution 2014 Worker 0: LNS
+   00:00 ↓ Solution 2012 Worker 1: LNS
+   00:00 ↓ Solution 2011 Worker 1: LNS
+   00:00 ↓ Solution 2009 Worker 0: LNS
+   00:00 ↓ Solution 2005 Worker 1: LNS
+   00:00 ↓ Solution 2003 Worker 0: LNS
+   00:00 ↓ Solution 2002 Worker 0: LNS
+   00:00 ↓ Solution 1997 Worker 0: LNS
+   00:00 ↓ Solution 1995 Worker 0: LNS
+   00:00 ↓ Solution 1991 Worker 0: LNS
+   00:00 ↓ Solution 1984 Worker 0: LNS
+   00:00 ↓ Solution 1983 Worker 1: LNS
+   00:00 ↓ Solution 1980 Worker 1: LNS
+   00:00 ↓ Solution 1977 Worker 1: LNS
+   00:00 ↓ Solution 1974 Worker 1: LNS
+   00:00 ↓ Solution 1971 Worker 1: LNS
+   00:00 ↓ Solution 1966 Worker 1: LNS
+   00:01 ↓ Solution 1964 Worker 0: LNS
+   00:01 ↓ Solution 1963 Worker 1: LNS
+   00:01 ↓ Solution 1962 Worker 1: LNS
+   00:01 ↓ Solution 1961 Worker 1: LNS
+   00:01 ↓ Solution 1960 Worker 1: LNS
+   00:01 ↓ Solution 1956 Worker 1: LNS
+   00:01 ↓ Solution 1949 Worker 1: LNS
+   00:01 ↓ Solution 1946 Worker 1: LNS
+   00:01 ↓ Solution 1943 Worker 1: LNS
+   00:01 ↓ Solution 1942 Worker 1: LNS
+   00:01 ↓ Solution 1937 Worker 0: LNS
+   00:01 ↓ Solution 1936 Worker 1: LNS
+   00:01 ↓ Solution 1935 Worker 0: LNS
+   00:01 ↓ Solution 1934 Worker 1: LNS
+   00:01 ↓ Solution 1933 Worker 1: LNS
+   00:01 ↓ Solution 1932 Worker 1: LNS
+   00:01 ↓ Solution 1926 Worker 1: LNS
+   00:01 ↓ Solution 1925 Worker 1: LNS
+   00:01 ↓ Solution 1920 Worker 1: LNS
+   00:01 ↓ Solution 1919 Worker 0: LNS
+   00:01 ↓ Solution 1917 Worker 0: LNS
+   00:01 ↓ Solution 1914 Worker 1: LNS
+   00:01 ↓ Solution 1910 Worker 1: LNS
+   00:01 ↓ Solution 1909 Worker 0: LNS
+   00:01 ↓ Solution 1906 Worker 1: LNS
+   00:01 ↓ Solution 1905 Worker 1: LNS
+   00:01 ↓ Solution 1904 Worker 1: LNS
+   00:01 ↓ Solution 1903 Worker 1: LNS
+   00:01 ↓ Solution 1902 Worker 0: LNS
+   00:01 ↓ Solution 1901 Worker 0: LNS
+   00:01 ↓ Solution 1900 Worker 0: LNS
+   00:01 ↓ Solution 1896 Worker 0: LNS
+   00:03 ↓ Solution 1895 Worker 1: LNS
+   00:03 ↓ Solution 1894 Worker 1: LNS
+   00:03 ↓ Solution 1893 Worker 0: LNS
+   00:03 ↓ Solution 1892 Worker 0: LNS
+   00:03 ↓ Solution 1889 Worker 0: LNS
+   00:03 ↓ Solution 1886 Worker 0: LNS
+   00:03 ↓ Solution 1885 Worker 1: LNS
+   00:03 ↓ Solution 1884 Worker 1: LNS
+   00:04 ↓ Solution 1880 Worker 1: LNS
+   00:04 ↓ Solution 1879 Worker 1: LNS
+   00:04 ↓ Solution 1878 Worker 1: LNS
+   00:04 ↓ Solution 1877 Worker 0: LNS
+   00:04 ↓ Solution 1876 Worker 0: LNS
+   00:04 ↓ Solution 1875 Worker 1: LNS
+   00:04 ↓ Solution 1874 Worker 1: LNS
+   00:04 ↓ Solution 1872 Worker 1: LNS
+   00:04 ↓ Solution 1871 Worker 0: LNS
+   00:04 ↓ Solution 1869 Worker 1: LNS
+   00:04 ↓ Solution 1868 Worker 1: LNS
+   00:04 ↓ Solution 1867 Worker 1: LNS
+   00:04 ↓ Solution 1866 Worker 0: LNS
+   00:04 ↓ Solution 1865 Worker 0: LNS
+   00:04 ↓ Solution 1862 Worker 1: LNS
+   00:04 ↓ Solution 1861 Worker 0: LNS
+   00:04 ↓ Solution 1860 Worker 1: LNS
+   00:04 ↓ Solution 1855 Worker 1: LNS
+   00:04 ↓ Solution 1854 Worker 1: LNS
+   00:04 ↓ Solution 1852 Worker 1: LNS
+   00:12 ↑ Lower bound 1637 Worker 3
+   00:23 ↓ Solution 1851 Worker 0: LNS
+   00:23 ↓ Solution 1847 Worker 1: LNS
+   00:23 ↓ Solution 1846 Worker 1: LNS
+   00:23 ↓ Solution 1843 Worker 1: LNS
+   00:23 ↓ Solution 1842 Worker 1: LNS
+   00:23 ↓ Solution 1841 Worker 0: LNS
+   00:23 ↓ Solution 1840 Worker 0: LNS
+   00:23 ↓ Solution 1839 Worker 1: LNS
+   00:23 ↓ Solution 1838 Worker 0: LNS
+   00:23 ↓ Solution 1837 Worker 0: LNS
+   00:23 ↓ Solution 1835 Worker 0: LNS
+   00:23 ↓ Solution 1833 Worker 1: LNS
+   00:23 ↓ Solution 1832 Worker 0: LNS
+   00:23 ↓ Solution 1830 Worker 0: LNS
+   00:23 ↓ Solution 1829 Worker 0: LNS
+   00:23 ↓ Solution 1828 Worker 0: LNS
+   00:23 ↓ Solution 1827 Worker 1: LNS
+   00:23 ↓ Solution 1826 Worker 1: LNS
+   00:23 ↓ Solution 1825 Worker 1: LNS
+   00:26 ↓ Solution 1824 Worker 0: LNS
+   00:26 ↓ Solution 1823 Worker 0: LNS
+   00:26 ↓ Solution 1822 Worker 1: LNS
+   00:26 ↓ Solution 1821 Worker 1: LNS
+   00:26 ↓ Solution 1820 Worker 0: LNS
+   00:26 ↓ Solution 1819 Worker 0: LNS
+   00:26 ↓ Solution 1818 Worker 0: LNS
+   00:26 ↓ Solution 1817 Worker 1: LNS
+   00:26 ↓ Solution 1816 Worker 1: LNS
+   00:27 ↓ Solution 1815 Worker 1: LNS
+   00:27 ↓ Solution 1812 Worker 1: LNS
+   00:35 ↓ Solution 1811 Worker 0: LNS
+   00:35 ↓ Solution 1809 Worker 1: LNS
+   00:36 ↓ Solution 1808 Worker 1: LNS
+   00:36 ↓ Solution 1807 Worker 1: LNS
+   00:36 ↓ Solution 1806 Worker 0: LNS
+   01:57 ↑ Lower bound 1645 Worker 3
+   04:30 ↑ Lower bound 1654 Worker 3
+   05:25 ↓ Solution 1805 Worker 0: LNS
+   05:25 ↓ Solution 1803 Worker 0: LNS
+   10:00 Time limit reached (600 seconds).
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 1803
+       Lower bound: 1654
+         Solutions: 156
+         LNS steps: 1660630 (2767.55 per second)
+          Restarts: 335 (0.56 per second)
+          Branches: 280872949 (468093.99 per second)
+             Fails: 106197728 (176985.78 per second)
+    Total duration: 10:00.04
+            Memory: 51.1MB
+────────────────────────────────────────────────────────────────────────────────
+swv08: lb=1654 ub=1803 duration=600.0353719s

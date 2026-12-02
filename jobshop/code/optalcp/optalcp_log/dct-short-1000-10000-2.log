@@ -1,0 +1,236 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dct-short-1000-10000-2
+   0 integer variables, 10000 interval variables, 8137 constraints, 2.4MB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 10000 interval variables, 8137 constraints, 2.12MB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 536376 Worker 3
+   00:00 ↑ Lower bound 536377 Worker 0
+   00:00 ↑ Lower bound 536379 Worker 0
+   00:00 ↑ Lower bound 536382 Worker 0
+   00:00 ↑ Lower bound 536387 Worker 0
+   00:00 ↑ Lower bound 536396 Worker 0
+   00:00 ↑ Lower bound 536413 Worker 0
+   00:00 ↑ Lower bound 536446 Worker 0
+   00:00 ↑ Lower bound 536511 Worker 0
+   00:00 ↑ Lower bound 536640 Worker 0
+   00:00 ↑ Lower bound 536897 Worker 0
+   00:00 ↑ Lower bound 537410 Worker 0
+   00:00 ↑ Lower bound 538435 Worker 0
+   00:00 ↑ Lower bound 540484 Worker 0
+   00:00 ↑ Lower bound 544581 Worker 0
+   00:00 ↑ Lower bound 552774 Worker 0
+   00:00 ↑ Lower bound 569159 Worker 0
+   00:00 ↑ Lower bound 600000 Worker 0
+   00:00 ↓ Solution 863022 Worker 1: LNS
+   00:01 ↓ Solution 862907 Worker 2: FDS
+   00:01 ↓ Solution 862759 Worker 1: LNS
+   00:01 ↓ Solution 862641 Worker 2: FDS
+   00:01 ↓ Solution 860807 Worker 1: LNS
+   00:01 ↓ Solution 790032 Worker 1: LNS
+   00:02 ↓ Solution 789773 Worker 1: LNS
+   00:02 ↓ Solution 789677 Worker 1: LNS
+   00:02 ↓ Solution 789587 Worker 1: LNS
+   00:02 ↓ Solution 788841 Worker 0: LNS
+   00:02 ↓ Solution 710595 Worker 3: FDSDual
+   00:02 ↓ Solution 710390 Worker 0: LNS
+   00:02 ↓ Solution 709951 Worker 0: LNS
+   00:03 ↓ Solution 709630 Worker 0: LNS
+   00:03 ↓ Solution 708950 Worker 1: LNS
+   00:03 ↓ Solution 707693 Worker 1: LNS
+   00:03 ↓ Solution 706754 Worker 1: LNS
+   00:03 ↓ Solution 703694 Worker 3: FDSDual
+   00:03 ↓ Solution 703582 Worker 1: LNS
+   00:03 ↓ Solution 702183 Worker 1: LNS
+   00:03 ↓ Solution 702096 Worker 1: LNS
+   00:03 ↓ Solution 701615 Worker 0: LNS
+   00:04 ↓ Solution 701439 Worker 0: LNS
+   00:04 ↓ Solution 699135 Worker 1: LNS
+   00:04 ↓ Solution 697693 Worker 1: LNS
+   00:04 ↓ Solution 696921 Worker 1: LNS
+   00:04 ↓ Solution 696829 Worker 1: LNS
+   00:04 ↓ Solution 695224 Worker 1: LNS
+   00:04 ↓ Solution 695143 Worker 1: LNS
+   00:04 ↓ Solution 694969 Worker 1: LNS
+   00:05 ↓ Solution 694618 Worker 0: LNS
+   00:05 ↓ Solution 694599 Worker 1: LNS
+   00:05 ↓ Solution 694461 Worker 0: LNS
+   00:05 ↓ Solution 693732 Worker 0: LNS
+   00:05 ↓ Solution 693614 Worker 1: LNS
+   00:05 ↓ Solution 693597 Worker 0: LNS
+   00:05 ↓ Solution 693126 Worker 1: LNS
+   00:05 ↓ Solution 692490 Worker 0: LNS
+   00:05 ↓ Solution 692297 Worker 0: LNS
+   00:05 ↓ Solution 691422 Worker 0: LNS
+   00:06 ↓ Solution 691168 Worker 0: LNS
+   00:06 ↓ Solution 690843 Worker 0: LNS
+   00:06 ↓ Solution 690770 Worker 1: LNS
+   00:06 ↓ Solution 690667 Worker 1: LNS
+   00:06 ↓ Solution 686522 Worker 3: FDSDual
+   00:06 ↓ Solution 686494 Worker 0: LNS
+   00:07 ↓ Solution 686492 Worker 0: LNS
+   00:07 ↓ Solution 686490 Worker 1: LNS
+   00:07 ↓ Solution 686443 Worker 0: LNS
+   00:07 ↓ Solution 686329 Worker 0: LNS
+   00:07 ↓ Solution 686281 Worker 0: LNS
+   00:07 ↓ Solution 686260 Worker 0: LNS
+   00:08 ↓ Solution 686238 Worker 0: LNS
+   00:08 ↓ Solution 686228 Worker 1: LNS
+   00:08 ↓ Solution 686174 Worker 1: LNS
+   00:08 ↓ Solution 681002 Worker 3: FDSDual
+   00:09 ↓ Solution 680989 Worker 1: LNS
+   00:09 ↓ Solution 680960 Worker 1: LNS
+   00:09 ↓ Solution 680778 Worker 0: LNS
+   00:09 ↓ Solution 680744 Worker 0: LNS
+   00:09 ↓ Solution 680719 Worker 0: LNS
+   00:09 ↓ Solution 680673 Worker 1: LNS
+   00:09 ↓ Solution 680655 Worker 0: LNS
+   00:09 ↓ Solution 680647 Worker 1: LNS
+   00:09 ↓ Solution 680592 Worker 1: LNS
+   00:09 ↓ Solution 680527 Worker 0: LNS
+   00:10 ↓ Solution 680488 Worker 1: LNS
+   00:10 ↓ Solution 680457 Worker 2: FDS
+   00:10 ↓ Solution 680456 Worker 1: LNS
+   00:10 ↓ Solution 680445 Worker 0: LNS
+   00:10 ↓ Solution 680298 Worker 1: LNS
+   00:10 ↓ Solution 617903 Worker 3: FDSDual
+   00:10 ↓ Solution 617895 Worker 1: LNS
+   00:10 ↓ Solution 617890 Worker 1: LNS
+   00:11 ↓ Solution 617870 Worker 0: LNS
+   00:11 ↓ Solution 617843 Worker 1: LNS
+   00:11 ↓ Solution 617823 Worker 1: LNS
+   00:11 ↓ Solution 617793 Worker 1: LNS
+   00:12 ↓ Solution 617767 Worker 1: LNS
+   00:12 ↓ Solution 617766 Worker 1: LNS
+   00:13 ↓ Solution 617729 Worker 1: LNS
+   00:13 ↓ Solution 617723 Worker 0: LNS
+   00:13 ↓ Solution 617713 Worker 0: LNS
+   00:14 ↓ Solution 617709 Worker 0: LNS
+   00:15 ↓ Solution 617602 Worker 1: LNS
+   00:15 ↓ Solution 617574 Worker 1: LNS
+   00:15 ↓ Solution 617439 Worker 0: LNS
+   00:15 ↓ Solution 617428 Worker 0: LNS
+   00:16 ↓ Solution 617424 Worker 1: LNS
+   00:16 ↓ Solution 617369 Worker 1: LNS
+   00:16 ↓ Solution 611403 Worker 3: FDSDual
+   00:16 ↓ Solution 611396 Worker 0: LNS
+   00:17 ↓ Solution 611392 Worker 1: LNS
+   00:17 ↓ Solution 611388 Worker 1: LNS
+   00:17 ↓ Solution 610441 Worker 3: FDSDual
+   00:17 ↓ Solution 610434 Worker 0: LNS
+   00:17 ↓ Solution 610426 Worker 0: LNS
+   00:18 ↓ Solution 610419 Worker 0: LNS
+   00:20 ↓ Solution 610416 Worker 1: LNS
+   00:20 ↓ Solution 610349 Worker 0: LNS
+   00:22 ↓ Solution 610310 Worker 0: LNS
+   00:22 ↓ Solution 610303 Worker 0: LNS
+   00:23 ↓ Solution 610240 Worker 2: FDS
+   00:23 ↓ Solution 609173 Worker 3: FDSDual
+   00:23 ↓ Solution 609160 Worker 0: LNS
+   00:23 ↓ Solution 609156 Worker 1: LNS
+   00:23 ↓ Solution 609145 Worker 0: LNS
+   00:23 ↓ Solution 609130 Worker 0: LNS
+   00:24 ↓ Solution 609109 Worker 0: LNS
+   00:25 ↓ Solution 609108 Worker 0: LNS
+   00:25 ↓ Solution 609089 Worker 0: LNS
+   00:25 ↓ Solution 609061 Worker 1: LNS
+   00:25 ↓ Solution 609056 Worker 1: LNS
+   00:26 ↓ Solution 609039 Worker 0: LNS
+   00:26 ↓ Solution 609035 Worker 0: LNS
+   00:26 ↓ Solution 609011 Worker 1: LNS
+   00:27 ↓ Solution 608978 Worker 1: LNS
+   00:27 ↓ Solution 608973 Worker 0: LNS
+   00:27 ↓ Solution 605027 Worker 3: FDSDual
+   00:27 ↓ Solution 605025 Worker 1: LNS
+   00:28 ↓ Solution 605020 Worker 1: LNS
+   00:28 ↓ Solution 605002 Worker 1: LNS
+   00:30 ↓ Solution 604995 Worker 0: LNS
+   00:30 ↓ Solution 604976 Worker 1: LNS
+   00:37 ↓ Solution 604970 Worker 0: LNS
+   00:38 ↓ Solution 604929 Worker 1: LNS
+   00:38 ↓ Solution 604925 Worker 0: LNS
+   00:38 ↓ Solution 604905 Worker 0: LNS
+   00:38 ↓ Solution 604903 Worker 1: LNS
+   00:39 ↓ Solution 604896 Worker 1: LNS
+   00:39 ↓ Solution 604882 Worker 1: LNS
+   00:40 ↓ Solution 604867 Worker 1: LNS
+   00:40 ↓ Solution 604863 Worker 1: LNS
+   00:41 ↓ Solution 604860 Worker 1: LNS
+   00:41 ↓ Solution 604858 Worker 0: LNS
+   00:41 ↓ Solution 604852 Worker 0: LNS
+   00:42 ↓ Solution 604803 Worker 0: LNS
+   00:43 ↓ Solution 604783 Worker 0: LNS
+   00:44 ↓ Solution 603328 Worker 3: FDSDual
+   00:45 ↓ Solution 603326 Worker 1: LNS
+   00:46 ↓ Solution 603269 Worker 1: LNS
+   00:47 ↓ Solution 603267 Worker 1: LNS
+   00:47 ↓ Solution 603257 Worker 0: LNS
+   00:47 ↓ Solution 603230 Worker 0: LNS
+   00:47 ↓ Solution 603223 Worker 1: LNS
+   00:48 ↓ Solution 601141 Worker 3: FDSDual
+   00:48 ↓ Solution 601138 Worker 1: LNS
+   00:48 ↓ Solution 601131 Worker 1: LNS
+   00:48 ↓ Solution 601123 Worker 1: LNS
+   00:49 ↓ Solution 601116 Worker 1: LNS
+   00:53 ↓ Solution 601108 Worker 1: LNS
+   00:54 ↓ Solution 601106 Worker 1: LNS
+   00:54 ↓ Solution 601101 Worker 0: LNS
+   00:54 ↓ Solution 601099 Worker 1: LNS
+   00:54 ↓ Solution 601086 Worker 0: LNS
+   00:54 ↓ Solution 601014 Worker 0: LNS
+   00:54 ↓ Solution 601000 Worker 0: LNS
+   00:55 ↓ Solution 600969 Worker 1: LNS
+   00:56 ↓ Solution 600919 Worker 0: LNS
+   00:58 ↓ Solution 600897 Worker 1: LNS
+   00:59 ↓ Solution 600895 Worker 0: LNS
+   01:02 ↓ Solution 600335 Worker 3: FDSDual
+   01:02 ↓ Solution 600328 Worker 1: LNS
+   01:04 ↓ Solution 600313 Worker 0: LNS
+   01:04 ↓ Solution 600307 Worker 0: LNS
+   01:05 ↓ Solution 600305 Worker 0: LNS
+   01:05 ↓ Solution 600290 Worker 0: LNS
+   01:05 ↓ Solution 600274 Worker 0: LNS
+   01:05 ↓ Solution 600271 Worker 0: LNS
+   01:05 ↓ Solution 600263 Worker 0: LNS
+   01:06 ↓ Solution 600261 Worker 1: LNS
+   01:06 ↓ Solution 600260 Worker 1: LNS
+   01:06 ↓ Solution 600247 Worker 1: LNS
+   01:06 ↓ Solution 600231 Worker 1: LNS
+   01:07 ↓ Solution 600142 Worker 0: LNS
+   01:07 ↓ Solution 600141 Worker 0: LNS
+   01:11 ↓ Solution 600086 Worker 1: LNS
+   01:12 ↓ Solution 600075 Worker 0: LNS
+   01:12 ↓ Solution 600066 Worker 1: LNS
+   01:12 ↓ Solution 600003 Worker 1: LNS
+   01:12 ↓ Solution 600000 Worker 1: LNS
+   01:12 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 600000 (optimal)
+       Lower bound: 600000
+         Solutions: 181
+         LNS steps: 4416 (61.03 per second)
+          Restarts: 413 (5.71 per second)
+          Branches: 31994527 (442195.22 per second)
+             Fails: 1767076 (24422.69 per second)
+    Total duration: 01:12.35
+            Memory: 241MB
+────────────────────────────────────────────────────────────────────────────────
+dct-short-1000-10000-2: lb=600000 ub=600000 duration=72.3538511s

@@ -1,0 +1,178 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dct-long-100-100000-3
+   0 integer variables, 100000 interval variables, 99991 constraints, 23MB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 100000 interval variables, 99991 constraints, 19.5MB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Large                          (auto: >= 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 3           (preset: Large)
+   noOverlapTransitionPropagationLevel = 3 (preset: Large)
+   cumulPropagationLevel = 2               (preset: Large)
+   lnsMode = Focused                       (preset: Large)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:01 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:01 ↑ Lower bound 584409 Worker 1
+   00:01 ↑ Lower bound 584410 Worker 0
+   00:01 ↑ Lower bound 584412 Worker 0
+   00:01 ↑ Lower bound 584415 Worker 0
+   00:01 ↑ Lower bound 584420 Worker 0
+   00:01 ↑ Lower bound 584429 Worker 0
+   00:01 ↑ Lower bound 584446 Worker 0
+   00:01 ↑ Lower bound 584479 Worker 0
+   00:01 ↑ Lower bound 584544 Worker 0
+   00:01 ↑ Lower bound 584673 Worker 0
+   00:01 ↑ Lower bound 584930 Worker 0
+   00:01 ↑ Lower bound 585443 Worker 0
+   00:01 ↑ Lower bound 586468 Worker 0
+   00:01 ↑ Lower bound 588517 Worker 0
+   00:01 ↑ Lower bound 592614 Worker 0
+   00:04 ↓ Solution 1073172 Worker 1: LNS
+   00:05 ↑ Lower bound 592654 Worker 3
+   00:05 ↑ Lower bound 592714 Worker 3
+   00:05 ↑ Lower bound 592774 Worker 3
+   00:05 ↑ Lower bound 592834 Worker 3
+   00:05 ↑ Lower bound 592894 Worker 3
+   00:05 ↑ Lower bound 592954 Worker 3
+   00:05 ↑ Lower bound 593014 Worker 3
+   00:05 ↑ Lower bound 593074 Worker 3
+   00:05 ↑ Lower bound 593134 Worker 3
+   00:05 ↑ Lower bound 593194 Worker 3
+   00:05 ↑ Lower bound 593254 Worker 3
+   00:05 ↑ Lower bound 593314 Worker 3
+   00:05 ↑ Lower bound 593374 Worker 3
+   00:05 ↑ Lower bound 593434 Worker 3
+   00:05 ↑ Lower bound 593494 Worker 3
+   00:05 ↑ Lower bound 593554 Worker 3
+   00:05 ↑ Lower bound 593614 Worker 3
+   00:05 ↑ Lower bound 593674 Worker 3
+   00:05 ↑ Lower bound 593734 Worker 3
+   00:05 ↑ Lower bound 593794 Worker 3
+   00:05 ↑ Lower bound 593854 Worker 3
+   00:05 ↑ Lower bound 593914 Worker 3
+   00:05 ↑ Lower bound 593974 Worker 3
+   00:05 ↑ Lower bound 594034 Worker 3
+   00:05 ↑ Lower bound 594094 Worker 3
+   00:05 ↑ Lower bound 594154 Worker 3
+   00:05 ↑ Lower bound 594214 Worker 3
+   00:05 ↑ Lower bound 594274 Worker 3
+   00:05 ↑ Lower bound 594334 Worker 3
+   00:05 ↑ Lower bound 594394 Worker 3
+   00:05 ↑ Lower bound 594454 Worker 3
+   00:05 ↑ Lower bound 594514 Worker 3
+   00:06 ↑ Lower bound 594574 Worker 3
+   00:06 ↑ Lower bound 594634 Worker 3
+   00:06 ↑ Lower bound 594694 Worker 3
+   00:06 ↑ Lower bound 594754 Worker 3
+   00:06 ↑ Lower bound 594814 Worker 3
+   00:06 ↑ Lower bound 594874 Worker 3
+   00:06 ↑ Lower bound 594934 Worker 3
+   00:06 ↑ Lower bound 594994 Worker 3
+   00:06 ↑ Lower bound 595054 Worker 3
+   00:06 ↑ Lower bound 595114 Worker 3
+   00:06 ↑ Lower bound 595174 Worker 3
+   00:06 ↑ Lower bound 595234 Worker 3
+   00:06 ↑ Lower bound 595294 Worker 3
+   00:06 ↑ Lower bound 595354 Worker 3
+   00:06 ↑ Lower bound 595414 Worker 3
+   00:06 ↑ Lower bound 595474 Worker 3
+   00:06 ↑ Lower bound 595534 Worker 3
+   00:06 ↑ Lower bound 595594 Worker 3
+   00:06 ↑ Lower bound 595654 Worker 3
+   00:06 ↑ Lower bound 595714 Worker 3
+   00:06 ↑ Lower bound 595774 Worker 3
+   00:06 ↑ Lower bound 595834 Worker 3
+   00:06 ↑ Lower bound 595894 Worker 3
+   00:06 ↑ Lower bound 595954 Worker 3
+   00:06 ↑ Lower bound 596014 Worker 3
+   00:06 ↑ Lower bound 596074 Worker 3
+   00:06 ↑ Lower bound 596134 Worker 3
+   00:06 ↑ Lower bound 596194 Worker 3
+   00:06 ↑ Lower bound 596254 Worker 3
+   00:06 ↑ Lower bound 596314 Worker 3
+   00:06 ↑ Lower bound 596374 Worker 3
+   00:06 ↑ Lower bound 596434 Worker 3
+   00:06 ↑ Lower bound 596494 Worker 3
+   00:06 ↑ Lower bound 596554 Worker 3
+   00:06 ↑ Lower bound 596614 Worker 3
+   00:06 ↑ Lower bound 596674 Worker 3
+   00:06 ↑ Lower bound 596734 Worker 3
+   00:06 ↑ Lower bound 596794 Worker 3
+   00:07 ↑ Lower bound 596854 Worker 3
+   00:07 ↑ Lower bound 596914 Worker 3
+   00:07 ↑ Lower bound 596974 Worker 3
+   00:07 ↑ Lower bound 597034 Worker 3
+   00:07 ↑ Lower bound 597094 Worker 3
+   00:07 ↑ Lower bound 597154 Worker 3
+   00:07 ↑ Lower bound 597214 Worker 3
+   00:07 ↑ Lower bound 597274 Worker 3
+   00:07 ↑ Lower bound 597334 Worker 3
+   00:07 ↑ Lower bound 597394 Worker 3
+   00:07 ↑ Lower bound 597454 Worker 3
+   00:07 ↑ Lower bound 597514 Worker 3
+   00:07 ↑ Lower bound 597574 Worker 3
+   00:07 ↑ Lower bound 597634 Worker 3
+   00:07 ↑ Lower bound 597694 Worker 3
+   00:07 ↑ Lower bound 597754 Worker 3
+   00:07 ↑ Lower bound 597814 Worker 3
+   00:07 ↑ Lower bound 597874 Worker 3
+   00:07 ↑ Lower bound 597934 Worker 3
+   00:07 ↑ Lower bound 597994 Worker 3
+   00:07 ↑ Lower bound 598054 Worker 3
+   00:07 ↑ Lower bound 598114 Worker 3
+   00:07 ↑ Lower bound 598174 Worker 3
+   00:07 ↑ Lower bound 598234 Worker 3
+   00:07 ↑ Lower bound 598294 Worker 3
+   00:07 ↑ Lower bound 598354 Worker 3
+   00:07 ↑ Lower bound 598414 Worker 3
+   00:07 ↑ Lower bound 598474 Worker 3
+   00:07 ↑ Lower bound 598534 Worker 3
+   00:07 ↑ Lower bound 598594 Worker 3
+   00:07 ↑ Lower bound 598654 Worker 3
+   00:07 ↑ Lower bound 598714 Worker 3
+   00:07 ↑ Lower bound 598774 Worker 3
+   00:07 ↑ Lower bound 598834 Worker 3
+   00:07 ↑ Lower bound 598894 Worker 3
+   00:07 ↑ Lower bound 598954 Worker 3
+   00:07 ↑ Lower bound 599014 Worker 3
+   00:07 ↑ Lower bound 599074 Worker 3
+   00:07 ↑ Lower bound 599134 Worker 3
+   00:07 ↑ Lower bound 599194 Worker 3
+   00:07 ↑ Lower bound 599254 Worker 3
+   00:07 ↑ Lower bound 599314 Worker 3
+   00:07 ↑ Lower bound 599374 Worker 3
+   00:07 ↑ Lower bound 599434 Worker 3
+   00:07 ↑ Lower bound 599494 Worker 3
+   00:07 ↑ Lower bound 599554 Worker 3
+   00:07 ↑ Lower bound 599614 Worker 3
+   00:07 ↑ Lower bound 599674 Worker 3
+   00:07 ↑ Lower bound 599734 Worker 3
+   00:07 ↑ Lower bound 599794 Worker 3
+   00:08 ↑ Lower bound 599854 Worker 3
+   00:08 ↑ Lower bound 599914 Worker 3
+   00:08 ↑ Lower bound 599974 Worker 3
+   00:13 ↑ Lower bound 600000 Worker 3
+   00:23 ↓ Solution 600000 Worker 3: FDSDual
+   00:23 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 600000 (optimal)
+       Lower bound: 600000
+         Solutions: 2
+         LNS steps: 7 (0.31 per second)
+          Restarts: 0 (0.00 per second)
+          Branches: 623159 (27239.09 per second)
+             Fails: 420 (18.36 per second)
+    Total duration: 00:22.88
+            Memory: 1.29GB
+────────────────────────────────────────────────────────────────────────────────
+dct-long-100-100000-3: lb=600000 ub=600000 duration=22.8773805s

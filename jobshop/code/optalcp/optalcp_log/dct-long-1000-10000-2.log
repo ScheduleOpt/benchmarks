@@ -1,0 +1,45 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dct-long-1000-10000-2
+   0 integer variables, 10000 interval variables, 9998 constraints, 2.5MB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 10000 interval variables, 9998 constraints, 2.15MB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 599967 Worker 2
+   00:00 ↑ Lower bound 599968 Worker 0
+   00:00 ↑ Lower bound 599970 Worker 0
+   00:00 ↑ Lower bound 599973 Worker 0
+   00:00 ↑ Lower bound 599978 Worker 0
+   00:00 ↑ Lower bound 599987 Worker 0
+   00:00 ↑ Lower bound 600000 Worker 0
+   00:00 ↓ Solution 600000 Worker 0: SimpleLB
+   00:00 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 600000 (optimal)
+       Lower bound: 600000
+         Solutions: 1
+         LNS steps: 1 (6.48 per second)
+          Restarts: 0 (0.00 per second)
+          Branches: 5005 (32417.36 per second)
+             Fails: 0 (0.00 per second)
+    Total duration: 00:00.15
+            Memory: 100MB
+────────────────────────────────────────────────────────────────────────────────
+dct-long-1000-10000-2: lb=600000 ub=600000 duration=0.1543926s

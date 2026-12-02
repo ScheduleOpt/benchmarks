@@ -1,0 +1,143 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: ta35js
+   0 integer variables, 450 interval variables, 435 constraints, 118kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 450 interval variables, 435 constraints, 98.1kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 969 Worker 2
+   00:00 ↑ Lower bound 970 Worker 0
+   00:00 ↑ Lower bound 972 Worker 0
+   00:00 ↑ Lower bound 975 Worker 0
+   00:00 ↑ Lower bound 980 Worker 0
+   00:00 ↑ Lower bound 989 Worker 0
+   00:00 ↑ Lower bound 1006 Worker 0
+   00:00 ↑ Lower bound 1039 Worker 0
+   00:00 ↑ Lower bound 1104 Worker 0
+   00:00 ↑ Lower bound 1233 Worker 0
+   00:00 ↑ Lower bound 1490 Worker 0
+   00:00 ↑ Lower bound 1845 Worker 0
+   00:00 ↑ Lower bound 1924 Worker 0
+   00:00 ↑ Lower bound 1963 Worker 0
+   00:00 ↑ Lower bound 1983 Worker 0
+   00:00 ↑ Lower bound 1993 Worker 0
+   00:00 ↑ Lower bound 1998 Worker 0
+   00:00 ↑ Lower bound 1999 Worker 0
+   00:00 ↓ Solution 2191 Worker 1: LNS
+   00:00 ↓ Solution 2161 Worker 0: LNS
+   00:00 ↓ Solution 2160 Worker 0: LNS
+   00:00 ↓ Solution 2158 Worker 1: LNS
+   00:00 ↓ Solution 2157 Worker 0: LNS
+   00:00 ↓ Solution 2156 Worker 0: LNS
+   00:00 ↓ Solution 2155 Worker 1: LNS
+   00:00 ↓ Solution 2153 Worker 1: LNS
+   00:00 ↓ Solution 2152 Worker 0: LNS
+   00:00 ↓ Solution 2151 Worker 0: LNS
+   00:00 ↓ Solution 2150 Worker 1: LNS
+   00:00 ↓ Solution 2145 Worker 1: LNS
+   00:00 ↓ Solution 2144 Worker 1: LNS
+   00:00 ↓ Solution 2142 Worker 1: LNS
+   00:00 ↓ Solution 2136 Worker 0: LNS
+   00:00 ↓ Solution 2135 Worker 0: LNS
+   00:00 ↓ Solution 2134 Worker 0: LNS
+   00:00 ↓ Solution 2130 Worker 0: LNS
+   00:00 ↓ Solution 2128 Worker 0: LNS
+   00:00 ↓ Solution 2127 Worker 0: LNS
+   00:00 ↓ Solution 2126 Worker 1: LNS
+   00:00 ↓ Solution 2124 Worker 1: LNS
+   00:00 ↓ Solution 2123 Worker 1: LNS
+   00:00 ↓ Solution 2119 Worker 1: LNS
+   00:01 ↓ Solution 2114 Worker 0: LNS
+   00:01 ↓ Solution 2113 Worker 0: LNS
+   00:01 ↓ Solution 2104 Worker 1: LNS
+   00:01 ↓ Solution 2103 Worker 0: LNS
+   00:01 ↓ Solution 2102 Worker 0: LNS
+   00:01 ↓ Solution 2101 Worker 0: LNS
+   00:01 ↓ Solution 2097 Worker 1: LNS
+   00:01 ↓ Solution 2096 Worker 0: LNS
+   00:01 ↓ Solution 2095 Worker 0: LNS
+   00:01 ↓ Solution 2094 Worker 0: LNS
+   00:01 ↓ Solution 2092 Worker 0: LNS
+   00:01 ↓ Solution 2091 Worker 0: LNS
+   00:01 ↓ Solution 2090 Worker 1: LNS
+   00:01 ↓ Solution 2084 Worker 1: LNS
+   00:01 ↓ Solution 2083 Worker 1: LNS
+   00:01 ↓ Solution 2079 Worker 1: LNS
+   00:01 ↓ Solution 2078 Worker 0: LNS
+   00:01 ↓ Solution 2077 Worker 1: LNS
+   00:01 ↓ Solution 2075 Worker 0: LNS
+   00:01 ↓ Solution 2074 Worker 0: LNS
+   00:01 ↓ Solution 2073 Worker 1: LNS
+   00:01 ↓ Solution 2071 Worker 1: LNS
+   00:01 ↓ Solution 2070 Worker 0: LNS
+   00:01 ↓ Solution 2069 Worker 0: LNS
+   00:01 ↓ Solution 2064 Worker 0: LNS
+   00:01 ↓ Solution 2063 Worker 0: LNS
+   00:01 ↓ Solution 2062 Worker 1: LNS
+   00:01 ↓ Solution 2061 Worker 0: LNS
+   00:01 ↓ Solution 2059 Worker 1: LNS
+   00:01 ↓ Solution 2058 Worker 0: LNS
+   00:01 ↓ Solution 2056 Worker 1: LNS
+   00:01 ↓ Solution 2054 Worker 1: LNS
+   00:01 ↓ Solution 2053 Worker 1: LNS
+   00:01 ↓ Solution 2052 Worker 0: LNS
+   00:01 ↓ Solution 2049 Worker 0: LNS
+   00:01 ↓ Solution 2048 Worker 0: LNS
+   00:01 ↓ Solution 2046 Worker 1: LNS
+   00:01 ↓ Solution 2045 Worker 0: LNS
+   00:01 ↓ Solution 2044 Worker 0: LNS
+   00:01 ↓ Solution 2042 Worker 0: LNS
+   00:01 ↓ Solution 2040 Worker 1: LNS
+   00:01 ↓ Solution 2039 Worker 1: LNS
+   00:01 ↓ Solution 2037 Worker 1: LNS
+   00:01 ↓ Solution 2034 Worker 0: LNS
+   00:01 ↓ Solution 2033 Worker 1: LNS
+   00:01 ↓ Solution 2032 Worker 0: LNS
+   00:01 ↓ Solution 2030 Worker 1: LNS
+   00:01 ↓ Solution 2029 Worker 1: LNS
+   00:01 ↓ Solution 2027 Worker 0: LNS
+   00:01 ↓ Solution 2026 Worker 0: LNS
+   00:01 ↓ Solution 2020 Worker 0: LNS
+   00:01 ↓ Solution 2019 Worker 1: LNS
+   00:01 ↓ Solution 2018 Worker 1: LNS
+   00:01 ↓ Solution 2017 Worker 1: LNS
+   00:01 ↓ Solution 2015 Worker 0: LNS
+   00:01 ↑ Lower bound 2000 Worker 3
+   00:01 ↓ Solution 2013 Worker 3: FDSDual
+   00:01 ↑ Lower bound 2002 Worker 3
+   00:01 ↑ Lower bound 2003 Worker 3
+   00:01 ↓ Solution 2012 Worker 0: LNS
+   00:01 ↓ Solution 2009 Worker 0: LNS
+   00:01 ↓ Solution 2008 Worker 0: LNS
+   00:01 ↑ Lower bound 2007 Worker 2
+   00:02 ↓ Solution 2007 Worker 2: FDS
+   00:02 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 2007 (optimal)
+       Lower bound: 2007
+         Solutions: 84
+         LNS steps: 1905 (1129.62 per second)
+          Restarts: 48 (28.46 per second)
+          Branches: 610504 (362015.81 per second)
+             Fails: 172991 (102579.96 per second)
+    Total duration: 00:01.69
+            Memory: 53.8MB
+────────────────────────────────────────────────────────────────────────────────
+ta35js: lb=2007 ub=2007 duration=1.6864015s

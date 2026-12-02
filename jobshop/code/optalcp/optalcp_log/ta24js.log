@@ -1,0 +1,200 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: ta24js
+   0 integer variables, 400 interval variables, 400 constraints, 108kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 400 interval variables, 400 constraints, 89.7kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 1151 Worker 3
+   00:00 ↑ Lower bound 1152 Worker 0
+   00:00 ↑ Lower bound 1154 Worker 0
+   00:00 ↑ Lower bound 1157 Worker 0
+   00:00 ↑ Lower bound 1162 Worker 0
+   00:00 ↑ Lower bound 1171 Worker 0
+   00:00 ↑ Lower bound 1188 Worker 0
+   00:00 ↑ Lower bound 1221 Worker 0
+   00:00 ↑ Lower bound 1286 Worker 0
+   00:00 ↑ Lower bound 1415 Worker 0
+   00:00 ↑ Lower bound 1479 Worker 0
+   00:00 ↑ Lower bound 1511 Worker 0
+   00:00 ↑ Lower bound 1527 Worker 0
+   00:00 ↑ Lower bound 1535 Worker 0
+   00:00 ↑ Lower bound 1537 Worker 0
+   00:00 ↑ Lower bound 1538 Worker 0
+   00:00 ↓ Solution 1919 Worker 1: LNS
+   00:00 ↑ Lower bound 1539 Worker 3
+   00:00 ↓ Solution 1917 Worker 0: LNS
+   00:00 ↓ Solution 1915 Worker 0: LNS
+   00:00 ↓ Solution 1904 Worker 1: LNS
+   00:00 ↓ Solution 1899 Worker 1: LNS
+   00:00 ↓ Solution 1898 Worker 1: LNS
+   00:00 ↓ Solution 1895 Worker 1: LNS
+   00:00 ↓ Solution 1883 Worker 0: LNS
+   00:00 ↓ Solution 1881 Worker 0: LNS
+   00:00 ↓ Solution 1879 Worker 0: LNS
+   00:00 ↓ Solution 1878 Worker 1: LNS
+   00:00 ↓ Solution 1876 Worker 0: LNS
+   00:00 ↓ Solution 1875 Worker 1: LNS
+   00:00 ↓ Solution 1869 Worker 1: LNS
+   00:00 ↓ Solution 1860 Worker 1: LNS
+   00:00 ↓ Solution 1856 Worker 1: LNS
+   00:00 ↓ Solution 1849 Worker 1: LNS
+   00:00 ↓ Solution 1840 Worker 1: LNS
+   00:00 ↓ Solution 1835 Worker 1: LNS
+   00:00 ↓ Solution 1830 Worker 1: LNS
+   00:00 ↓ Solution 1829 Worker 1: LNS
+   00:00 ↓ Solution 1827 Worker 1: LNS
+   00:00 ↓ Solution 1826 Worker 1: LNS
+   00:00 ↓ Solution 1825 Worker 0: LNS
+   00:00 ↓ Solution 1824 Worker 0: LNS
+   00:00 ↓ Solution 1823 Worker 1: LNS
+   00:00 ↓ Solution 1820 Worker 1: LNS
+   00:00 ↓ Solution 1819 Worker 1: LNS
+   00:00 ↓ Solution 1817 Worker 2: FDS
+   00:00 ↓ Solution 1816 Worker 2: FDS
+   00:00 ↓ Solution 1814 Worker 1: LNS
+   00:00 ↓ Solution 1813 Worker 1: LNS
+   00:00 ↓ Solution 1812 Worker 0: LNS
+   00:00 ↓ Solution 1808 Worker 1: LNS
+   00:00 ↓ Solution 1806 Worker 1: LNS
+   00:00 ↓ Solution 1799 Worker 1: LNS
+   00:00 ↓ Solution 1798 Worker 1: LNS
+   00:00 ↓ Solution 1797 Worker 1: LNS
+   00:00 ↓ Solution 1793 Worker 1: LNS
+   00:00 ↓ Solution 1790 Worker 1: LNS
+   00:00 ↓ Solution 1786 Worker 0: LNS
+   00:00 ↓ Solution 1783 Worker 1: LNS
+   00:00 ↓ Solution 1782 Worker 0: LNS
+   00:00 ↓ Solution 1781 Worker 1: LNS
+   00:00 ↓ Solution 1780 Worker 0: LNS
+   00:00 ↓ Solution 1772 Worker 0: LNS
+   00:00 ↓ Solution 1769 Worker 1: LNS
+   00:00 ↓ Solution 1768 Worker 0: LNS
+   00:00 ↓ Solution 1766 Worker 0: LNS
+   00:00 ↓ Solution 1765 Worker 0: LNS
+   00:00 ↓ Solution 1762 Worker 0: LNS
+   00:00 ↓ Solution 1761 Worker 0: LNS
+   00:00 ↓ Solution 1760 Worker 0: LNS
+   00:00 ↓ Solution 1758 Worker 0: LNS
+   00:00 ↓ Solution 1756 Worker 0: LNS
+   00:00 ↓ Solution 1755 Worker 1: LNS
+   00:00 ↓ Solution 1752 Worker 1: LNS
+   00:00 ↓ Solution 1748 Worker 1: LNS
+   00:00 ↓ Solution 1745 Worker 1: LNS
+   00:01 ↓ Solution 1744 Worker 1: LNS
+   00:01 ↓ Solution 1743 Worker 1: LNS
+   00:01 ↓ Solution 1742 Worker 1: LNS
+   00:01 ↓ Solution 1740 Worker 0: LNS
+   00:01 ↓ Solution 1739 Worker 0: LNS
+   00:01 ↓ Solution 1738 Worker 0: LNS
+   00:01 ↓ Solution 1736 Worker 0: LNS
+   00:01 ↓ Solution 1735 Worker 1: LNS
+   00:01 ↓ Solution 1731 Worker 1: LNS
+   00:01 ↓ Solution 1728 Worker 0: LNS
+   00:01 ↓ Solution 1725 Worker 1: LNS
+   00:01 ↓ Solution 1724 Worker 0: LNS
+   00:01 ↓ Solution 1723 Worker 1: LNS
+   00:01 ↑ Lower bound 1553 Worker 3
+   00:01 ↓ Solution 1722 Worker 1: LNS
+   00:01 ↑ Lower bound 1577 Worker 3
+   00:01 ↑ Lower bound 1581 Worker 3
+   00:01 ↓ Solution 1719 Worker 0: LNS
+   00:01 ↓ Solution 1718 Worker 1: LNS
+   00:01 ↓ Solution 1717 Worker 0: LNS
+   00:01 ↓ Solution 1715 Worker 1: LNS
+   00:01 ↓ Solution 1714 Worker 0: LNS
+   00:01 ↓ Solution 1713 Worker 1: LNS
+   00:01 ↓ Solution 1712 Worker 1: LNS
+   00:01 ↓ Solution 1709 Worker 1: LNS
+   00:01 ↓ Solution 1708 Worker 1: LNS
+   00:01 ↓ Solution 1707 Worker 0: LNS
+   00:03 ↓ Solution 1705 Worker 0: LNS
+   00:04 ↑ Lower bound 1588 Worker 3
+   00:05 ↑ Lower bound 1598 Worker 3
+   00:06 ↑ Lower bound 1601 Worker 3
+   00:07 ↓ Solution 1704 Worker 0: LNS
+   00:07 ↓ Solution 1703 Worker 1: LNS
+   00:07 ↓ Solution 1701 Worker 0: LNS
+   00:07 ↓ Solution 1699 Worker 0: LNS
+   00:07 ↓ Solution 1697 Worker 0: LNS
+   00:07 ↓ Solution 1696 Worker 1: LNS
+   00:07 ↓ Solution 1695 Worker 1: LNS
+   00:14 ↓ Solution 1694 Worker 2: FDS
+   00:14 ↓ Solution 1693 Worker 0: LNS
+   00:14 ↑ Lower bound 1610 Worker 3
+   00:17 ↓ Solution 1692 Worker 2: FDS
+   00:17 ↓ Solution 1690 Worker 1: LNS
+   00:17 ↓ Solution 1689 Worker 0: LNS
+   00:17 ↓ Solution 1688 Worker 0: LNS
+   00:17 ↓ Solution 1687 Worker 0: LNS
+   00:17 ↓ Solution 1686 Worker 2: FDS
+   00:17 ↓ Solution 1682 Worker 0: LNS
+   00:22 ↓ Solution 1681 Worker 2: FDS
+   00:22 ↓ Solution 1680 Worker 1: LNS
+   00:22 ↓ Solution 1679 Worker 1: LNS
+   00:23 ↓ Solution 1678 Worker 1: LNS
+   00:23 ↓ Solution 1677 Worker 1: LNS
+   00:23 ↓ Solution 1674 Worker 0: LNS
+   00:23 ↓ Solution 1673 Worker 0: LNS
+   00:23 ↓ Solution 1672 Worker 1: LNS
+   00:24 ↓ Solution 1671 Worker 0: LNS
+   00:24 ↓ Solution 1670 Worker 0: LNS
+   00:24 ↓ Solution 1669 Worker 1: LNS
+   00:24 ↓ Solution 1668 Worker 1: LNS
+   00:24 ↓ Solution 1667 Worker 0: LNS
+   00:24 ↓ Solution 1666 Worker 0: LNS
+   00:24 ↓ Solution 1665 Worker 0: LNS
+   00:24 ↓ Solution 1663 Worker 0: LNS
+   00:27 ↓ Solution 1661 Worker 0: LNS
+   00:27 ↓ Solution 1659 Worker 1: LNS
+   00:37 ↑ Lower bound 1618 Worker 3
+   00:40 ↑ Lower bound 1619 Worker 3
+   01:10 ↓ Solution 1658 Worker 1: LNS
+   01:10 ↓ Solution 1655 Worker 1: LNS
+   01:33 ↑ Lower bound 1627 Worker 3
+   02:25 ↑ Lower bound 1632 Worker 3
+   03:14 ↓ Solution 1654 Worker 2: FDS
+   03:14 ↓ Solution 1653 Worker 2: FDS
+   03:14 ↓ Solution 1652 Worker 0: LNS
+   03:14 ↓ Solution 1651 Worker 2: FDS
+   03:14 ↓ Solution 1650 Worker 0: LNS
+   03:34 ↓ Solution 1649 Worker 2: FDS
+   03:34 ↓ Solution 1648 Worker 2: FDS
+   03:34 ↓ Solution 1647 Worker 0: LNS
+   06:10 ↓ Solution 1646 Worker 2: FDS
+   06:47 ↑ Lower bound 1635 Worker 3
+   07:01 ↑ Lower bound 1640 Worker 3
+   08:00 ↑ Lower bound 1642 Worker 3
+   08:01 ↑ Lower bound 1643 Worker 3
+   08:41 ↓ Solution 1644 Worker 3: FDSDual
+   09:08 ↑ Lower bound 1644 Worker 3: Optimality proof
+   09:08 Worker 3: The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 1644 (optimal)
+       Lower bound: 1644
+         Solutions: 130
+         LNS steps: 1088406 (1987.07 per second)
+          Restarts: 446 (0.81 per second)
+          Branches: 258665159 (472237.04 per second)
+             Fails: 84550673 (154361.57 per second)
+    Total duration: 09:07.74
+            Memory: 53.8MB
+────────────────────────────────────────────────────────────────────────────────
+ta24js: lb=1644 ub=1644 duration=547.7443287s

@@ -1,0 +1,286 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dmu41
+   0 integer variables, 300 interval variables, 295 constraints, 82.3kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 300 interval variables, 295 constraints, 69.5kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 1842 Worker 0
+   00:00 ↑ Lower bound 1843 Worker 0
+   00:00 ↑ Lower bound 1845 Worker 0
+   00:00 ↑ Lower bound 1848 Worker 0
+   00:00 ↑ Lower bound 1853 Worker 0
+   00:00 ↑ Lower bound 1862 Worker 0
+   00:00 ↑ Lower bound 1879 Worker 0
+   00:00 ↑ Lower bound 1912 Worker 0
+   00:00 ↑ Lower bound 1977 Worker 0
+   00:00 ↑ Lower bound 2106 Worker 0
+   00:00 ↑ Lower bound 2363 Worker 0
+   00:00 ↑ Lower bound 2876 Worker 0
+   00:00 ↑ Lower bound 2892 Worker 0
+   00:00 ↑ Lower bound 2900 Worker 0
+   00:00 ↑ Lower bound 2902 Worker 0
+   00:00 ↓ Solution 4264 Worker 1: LNS
+   00:00 ↑ Lower bound 2903 Worker 3
+   00:00 ↑ Lower bound 2904 Worker 3
+   00:00 ↑ Lower bound 2905 Worker 3
+   00:00 ↑ Lower bound 2906 Worker 3
+   00:00 ↑ Lower bound 2907 Worker 3
+   00:00 ↑ Lower bound 2908 Worker 3
+   00:00 ↑ Lower bound 2909 Worker 3
+   00:00 ↑ Lower bound 2910 Worker 3
+   00:00 ↑ Lower bound 2911 Worker 3
+   00:00 ↓ Solution 4215 Worker 1: LNS
+   00:00 ↑ Lower bound 2912 Worker 3
+   00:00 ↑ Lower bound 2913 Worker 3
+   00:00 ↑ Lower bound 2914 Worker 3
+   00:00 ↑ Lower bound 2915 Worker 3
+   00:00 ↑ Lower bound 2916 Worker 3
+   00:00 ↑ Lower bound 2917 Worker 3
+   00:00 ↑ Lower bound 2918 Worker 3
+   00:00 ↑ Lower bound 2919 Worker 3
+   00:00 ↑ Lower bound 2920 Worker 3
+   00:00 ↑ Lower bound 2921 Worker 3
+   00:00 ↑ Lower bound 2922 Worker 3
+   00:00 ↑ Lower bound 2923 Worker 3
+   00:00 ↑ Lower bound 2924 Worker 3
+   00:00 ↓ Solution 4108 Worker 2: FDS
+   00:00 ↓ Solution 4101 Worker 0: LNS
+   00:00 ↓ Solution 4099 Worker 0: LNS
+   00:00 ↓ Solution 4098 Worker 1: LNS
+   00:00 ↓ Solution 4097 Worker 1: LNS
+   00:00 ↓ Solution 4095 Worker 0: LNS
+   00:00 ↓ Solution 4081 Worker 0: LNS
+   00:00 ↓ Solution 4077 Worker 0: LNS
+   00:00 ↓ Solution 4065 Worker 0: LNS
+   00:00 ↓ Solution 4058 Worker 0: LNS
+   00:00 ↓ Solution 4056 Worker 0: LNS
+   00:00 ↓ Solution 4054 Worker 0: LNS
+   00:00 ↓ Solution 4051 Worker 1: LNS
+   00:00 ↓ Solution 4048 Worker 0: LNS
+   00:00 ↓ Solution 4043 Worker 0: LNS
+   00:00 ↓ Solution 4040 Worker 0: LNS
+   00:00 ↓ Solution 4037 Worker 0: LNS
+   00:00 ↓ Solution 3952 Worker 2: FDS
+   00:00 ↓ Solution 3948 Worker 0: LNS
+   00:00 ↓ Solution 3946 Worker 0: LNS
+   00:00 ↓ Solution 3944 Worker 1: LNS
+   00:00 ↓ Solution 3941 Worker 1: LNS
+   00:00 ↓ Solution 3939 Worker 1: LNS
+   00:00 ↓ Solution 3923 Worker 1: LNS
+   00:00 ↓ Solution 3921 Worker 0: LNS
+   00:00 ↓ Solution 3918 Worker 0: LNS
+   00:00 ↓ Solution 3915 Worker 0: LNS
+   00:00 ↓ Solution 3914 Worker 0: LNS
+   00:00 ↓ Solution 3910 Worker 0: LNS
+   00:00 ↓ Solution 3909 Worker 1: LNS
+   00:00 ↓ Solution 3907 Worker 0: LNS
+   00:00 ↓ Solution 3895 Worker 1: LNS
+   00:00 ↓ Solution 3880 Worker 2: FDS
+   00:00 ↓ Solution 3872 Worker 2: FDS
+   00:00 ↓ Solution 3871 Worker 1: LNS
+   00:00 ↓ Solution 3853 Worker 1: LNS
+   00:00 ↓ Solution 3852 Worker 1: LNS
+   00:00 ↓ Solution 3844 Worker 1: LNS
+   00:00 ↓ Solution 3841 Worker 1: LNS
+   00:00 ↓ Solution 3826 Worker 1: LNS
+   00:00 ↓ Solution 3825 Worker 1: LNS
+   00:00 ↓ Solution 3824 Worker 1: LNS
+   00:00 ↓ Solution 3821 Worker 1: LNS
+   00:00 ↓ Solution 3819 Worker 1: LNS
+   00:00 ↓ Solution 3816 Worker 1: LNS
+   00:00 ↓ Solution 3815 Worker 1: LNS
+   00:00 ↑ Lower bound 2938 Worker 3
+   00:00 ↓ Solution 3811 Worker 1: LNS
+   00:00 ↓ Solution 3810 Worker 2: FDS
+   00:00 ↓ Solution 3805 Worker 1: LNS
+   00:00 ↓ Solution 3804 Worker 1: LNS
+   00:00 ↓ Solution 3803 Worker 1: LNS
+   00:00 ↓ Solution 3797 Worker 1: LNS
+   00:00 ↓ Solution 3792 Worker 1: LNS
+   00:00 ↓ Solution 3789 Worker 1: LNS
+   00:00 ↓ Solution 3786 Worker 1: LNS
+   00:00 ↓ Solution 3785 Worker 1: LNS
+   00:00 ↓ Solution 3784 Worker 1: LNS
+   00:00 ↓ Solution 3780 Worker 0: LNS
+   00:00 ↓ Solution 3771 Worker 1: LNS
+   00:00 ↓ Solution 3762 Worker 1: LNS
+   00:00 ↓ Solution 3760 Worker 0: LNS
+   00:00 ↓ Solution 3756 Worker 0: LNS
+   00:00 ↓ Solution 3754 Worker 0: LNS
+   00:00 ↓ Solution 3735 Worker 1: LNS
+   00:00 ↓ Solution 3729 Worker 1: LNS
+   00:00 ↓ Solution 3727 Worker 0: LNS
+   00:00 ↓ Solution 3726 Worker 1: LNS
+   00:00 ↓ Solution 3724 Worker 0: LNS
+   00:00 ↓ Solution 3720 Worker 0: LNS
+   00:00 ↓ Solution 3716 Worker 1: LNS
+   00:00 ↓ Solution 3691 Worker 0: LNS
+   00:00 ↓ Solution 3682 Worker 0: LNS
+   00:00 ↓ Solution 3681 Worker 0: LNS
+   00:00 ↓ Solution 3677 Worker 0: LNS
+   00:00 ↓ Solution 3668 Worker 0: LNS
+   00:00 ↓ Solution 3665 Worker 0: LNS
+   00:00 ↓ Solution 3664 Worker 0: LNS
+   00:00 ↓ Solution 3663 Worker 0: LNS
+   00:00 ↓ Solution 3659 Worker 1: LNS
+   00:00 ↓ Solution 3658 Worker 0: LNS
+   00:00 ↓ Solution 3655 Worker 1: LNS
+   00:00 ↓ Solution 3654 Worker 1: LNS
+   00:00 ↓ Solution 3652 Worker 0: LNS
+   00:00 ↓ Solution 3649 Worker 0: LNS
+   00:00 ↓ Solution 3647 Worker 0: LNS
+   00:00 ↓ Solution 3638 Worker 1: LNS
+   00:00 ↓ Solution 3631 Worker 1: LNS
+   00:00 ↓ Solution 3629 Worker 0: LNS
+   00:00 ↓ Solution 3626 Worker 0: LNS
+   00:00 ↓ Solution 3624 Worker 0: LNS
+   00:00 ↓ Solution 3622 Worker 0: LNS
+   00:00 ↓ Solution 3618 Worker 0: LNS
+   00:00 ↓ Solution 3616 Worker 0: LNS
+   00:00 ↓ Solution 3615 Worker 1: LNS
+   00:00 ↓ Solution 3612 Worker 0: LNS
+   00:00 ↓ Solution 3611 Worker 1: LNS
+   00:00 ↓ Solution 3600 Worker 1: LNS
+   00:00 ↓ Solution 3597 Worker 1: LNS
+   00:00 ↑ Lower bound 2977 Worker 3
+   00:00 ↓ Solution 3591 Worker 1: LNS
+   00:00 ↓ Solution 3587 Worker 1: LNS
+   00:00 ↓ Solution 3585 Worker 0: LNS
+   00:00 ↓ Solution 3584 Worker 0: LNS
+   00:00 ↓ Solution 3580 Worker 0: LNS
+   00:00 ↓ Solution 3577 Worker 0: LNS
+   00:00 ↓ Solution 3576 Worker 1: LNS
+   00:00 ↓ Solution 3574 Worker 0: LNS
+   00:00 ↓ Solution 3571 Worker 1: LNS
+   00:00 ↓ Solution 3564 Worker 1: LNS
+   00:00 ↓ Solution 3562 Worker 1: LNS
+   00:00 ↓ Solution 3561 Worker 0: LNS
+   00:00 ↓ Solution 3560 Worker 0: LNS
+   00:00 ↓ Solution 3548 Worker 0: LNS
+   00:00 ↓ Solution 3543 Worker 1: LNS
+   00:00 ↓ Solution 3541 Worker 0: LNS
+   00:00 ↓ Solution 3530 Worker 0: LNS
+   00:00 ↓ Solution 3529 Worker 0: LNS
+   00:01 ↓ Solution 3528 Worker 1: LNS
+   00:01 ↓ Solution 3518 Worker 0: LNS
+   00:01 ↓ Solution 3517 Worker 1: LNS
+   00:01 ↓ Solution 3513 Worker 1: LNS
+   00:01 ↓ Solution 3509 Worker 0: LNS
+   00:01 ↓ Solution 3508 Worker 0: LNS
+   00:01 ↓ Solution 3507 Worker 0: LNS
+   00:01 ↓ Solution 3505 Worker 1: LNS
+   00:01 ↓ Solution 3501 Worker 1: LNS
+   00:01 ↓ Solution 3497 Worker 0: LNS
+   00:01 ↓ Solution 3495 Worker 0: LNS
+   00:01 ↓ Solution 3493 Worker 0: LNS
+   00:01 ↓ Solution 3492 Worker 1: LNS
+   00:01 ↓ Solution 3489 Worker 0: LNS
+   00:01 ↓ Solution 3487 Worker 0: LNS
+   00:01 ↓ Solution 3486 Worker 0: LNS
+   00:01 ↓ Solution 3485 Worker 1: LNS
+   00:01 ↓ Solution 3479 Worker 0: LNS
+   00:01 ↓ Solution 3478 Worker 1: LNS
+   00:01 ↓ Solution 3477 Worker 1: LNS
+   00:02 ↑ Lower bound 2980 Worker 3
+   00:05 ↓ Solution 3476 Worker 2: FDS
+   00:05 ↓ Solution 3469 Worker 0: LNS
+   00:05 ↓ Solution 3468 Worker 0: LNS
+   00:05 ↓ Solution 3467 Worker 0: LNS
+   00:05 ↓ Solution 3465 Worker 0: LNS
+   00:05 ↓ Solution 3460 Worker 1: LNS
+   00:05 ↓ Solution 3459 Worker 1: LNS
+   00:05 ↓ Solution 3453 Worker 0: LNS
+   00:05 ↓ Solution 3452 Worker 0: LNS
+   00:05 ↓ Solution 3450 Worker 0: LNS
+   00:05 ↓ Solution 3449 Worker 1: LNS
+   00:05 ↓ Solution 3448 Worker 0: LNS
+   00:05 ↓ Solution 3447 Worker 1: LNS
+   00:05 ↓ Solution 3446 Worker 1: LNS
+   00:05 ↓ Solution 3445 Worker 0: LNS
+   00:05 ↓ Solution 3442 Worker 0: LNS
+   00:05 ↓ Solution 3440 Worker 0: LNS
+   00:05 ↓ Solution 3436 Worker 1: LNS
+   00:05 ↓ Solution 3433 Worker 0: LNS
+   00:05 ↓ Solution 3430 Worker 0: LNS
+   00:05 ↓ Solution 3429 Worker 0: LNS
+   00:05 ↓ Solution 3427 Worker 0: LNS
+   00:05 ↓ Solution 3424 Worker 0: LNS
+   00:05 ↓ Solution 3423 Worker 1: LNS
+   00:05 ↓ Solution 3419 Worker 0: LNS
+   00:05 ↓ Solution 3416 Worker 0: LNS
+   00:05 ↓ Solution 3415 Worker 0: LNS
+   00:06 ↑ Lower bound 3032 Worker 3
+   00:06 ↓ Solution 3414 Worker 0: LNS
+   00:06 ↓ Solution 3413 Worker 0: LNS
+   00:06 ↓ Solution 3410 Worker 0: LNS
+   00:06 ↓ Solution 3407 Worker 1: LNS
+   00:06 ↓ Solution 3406 Worker 0: LNS
+   00:06 ↓ Solution 3405 Worker 1: LNS
+   00:06 ↓ Solution 3402 Worker 0: LNS
+   00:07 ↓ Solution 3400 Worker 1: LNS
+   00:07 ↓ Solution 3397 Worker 0: LNS
+   00:07 ↓ Solution 3396 Worker 0: LNS
+   00:07 ↓ Solution 3395 Worker 0: LNS
+   00:09 ↓ Solution 3391 Worker 0: LNS
+   00:09 ↓ Solution 3389 Worker 0: LNS
+   00:09 ↓ Solution 3387 Worker 1: LNS
+   00:20 ↓ Solution 3386 Worker 1: LNS
+   00:20 ↓ Solution 3380 Worker 0: LNS
+   00:20 ↓ Solution 3379 Worker 0: LNS
+   00:20 ↓ Solution 3377 Worker 0: LNS
+   00:20 ↓ Solution 3373 Worker 0: LNS
+   00:20 ↓ Solution 3372 Worker 1: LNS
+   00:20 ↓ Solution 3370 Worker 0: LNS
+   00:20 ↓ Solution 3369 Worker 1: LNS
+   00:20 ↓ Solution 3367 Worker 1: LNS
+   00:33 ↑ Lower bound 3035 Worker 3
+   00:45 ↓ Solution 3366 Worker 1: LNS
+   00:46 ↓ Solution 3363 Worker 1: LNS
+   00:46 ↓ Solution 3361 Worker 1: LNS
+   00:46 ↓ Solution 3357 Worker 0: LNS
+   00:46 ↓ Solution 3355 Worker 1: LNS
+   00:55 ↓ Solution 3352 Worker 1: LNS
+   00:55 ↓ Solution 3346 Worker 0: LNS
+   00:55 ↓ Solution 3345 Worker 1: LNS
+   00:55 ↓ Solution 3342 Worker 1: LNS
+   00:55 ↓ Solution 3340 Worker 1: LNS
+   00:55 ↓ Solution 3339 Worker 1: LNS
+   01:28 ↑ Lower bound 3085 Worker 3
+   02:12 ↓ Solution 3338 Worker 1: LNS
+   02:12 ↓ Solution 3337 Worker 1: LNS
+   02:12 ↓ Solution 3336 Worker 0: LNS
+   02:12 ↓ Solution 3335 Worker 0: LNS
+   02:26 ↓ Solution 3334 Worker 0: LNS
+   02:26 ↓ Solution 3327 Worker 1: LNS
+   05:47 ↓ Solution 3326 Worker 1: LNS
+   10:00 Time limit reached (600 seconds).
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 3326
+       Lower bound: 3085
+         Solutions: 206
+         LNS steps: 1370092 (2283.35 per second)
+          Restarts: 433 (0.72 per second)
+          Branches: 248352635 (413896.62 per second)
+             Fails: 90275088 (150449.60 per second)
+    Total duration: 10:00.04
+            Memory: 51.1MB
+────────────────────────────────────────────────────────────────────────────────
+dmu41: lb=3085 ub=3326 duration=600.0354259s

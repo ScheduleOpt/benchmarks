@@ -1,0 +1,202 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: swv04
+   0 integer variables, 200 interval variables, 190 constraints, 57.6kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 200 interval variables, 190 constraints, 49.4kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 642 Worker 0
+   00:00 ↑ Lower bound 643 Worker 0
+   00:00 ↑ Lower bound 645 Worker 0
+   00:00 ↑ Lower bound 648 Worker 0
+   00:00 ↑ Lower bound 653 Worker 0
+   00:00 ↑ Lower bound 662 Worker 0
+   00:00 ↑ Lower bound 679 Worker 0
+   00:00 ↑ Lower bound 712 Worker 0
+   00:00 ↑ Lower bound 777 Worker 0
+   00:00 ↑ Lower bound 906 Worker 0
+   00:00 ↑ Lower bound 1163 Worker 0
+   00:00 ↑ Lower bound 1291 Worker 0
+   00:00 ↑ Lower bound 1355 Worker 0
+   00:00 ↑ Lower bound 1387 Worker 0
+   00:00 ↑ Lower bound 1403 Worker 0
+   00:00 ↑ Lower bound 1404 Worker 0
+   00:00 ↓ Solution 1907 Worker 1: LNS
+   00:00 ↓ Solution 1881 Worker 0: LNS
+   00:00 ↓ Solution 1775 Worker 2: FDS
+   00:00 ↓ Solution 1772 Worker 2: FDS
+   00:00 ↓ Solution 1771 Worker 2: FDS
+   00:00 ↑ Lower bound 1405 Worker 3
+   00:00 ↓ Solution 1769 Worker 0: LNS
+   00:00 ↓ Solution 1767 Worker 0: LNS
+   00:00 ↓ Solution 1766 Worker 0: LNS
+   00:00 ↓ Solution 1764 Worker 0: LNS
+   00:00 ↓ Solution 1761 Worker 2: FDS
+   00:00 ↓ Solution 1758 Worker 2: FDS
+   00:00 ↓ Solution 1757 Worker 1: LNS
+   00:00 ↓ Solution 1748 Worker 2: FDS
+   00:00 ↓ Solution 1745 Worker 2: FDS
+   00:00 ↓ Solution 1744 Worker 0: LNS
+   00:00 ↓ Solution 1743 Worker 1: LNS
+   00:00 ↓ Solution 1739 Worker 2: FDS
+   00:00 ↓ Solution 1738 Worker 1: LNS
+   00:00 ↓ Solution 1737 Worker 2: FDS
+   00:00 ↓ Solution 1735 Worker 2: FDS
+   00:00 ↓ Solution 1732 Worker 2: FDS
+   00:00 ↓ Solution 1722 Worker 0: LNS
+   00:00 ↓ Solution 1721 Worker 0: LNS
+   00:00 ↓ Solution 1720 Worker 0: LNS
+   00:00 ↓ Solution 1719 Worker 0: LNS
+   00:00 ↓ Solution 1714 Worker 2: FDS
+   00:00 ↓ Solution 1713 Worker 2: FDS
+   00:00 ↓ Solution 1712 Worker 0: LNS
+   00:00 ↓ Solution 1711 Worker 2: FDS
+   00:00 ↓ Solution 1710 Worker 2: FDS
+   00:00 ↓ Solution 1702 Worker 1: LNS
+   00:00 ↓ Solution 1701 Worker 1: LNS
+   00:00 ↓ Solution 1698 Worker 1: LNS
+   00:00 ↓ Solution 1696 Worker 0: LNS
+   00:00 ↓ Solution 1694 Worker 1: LNS
+   00:00 ↓ Solution 1691 Worker 0: LNS
+   00:00 ↓ Solution 1688 Worker 1: LNS
+   00:00 ↓ Solution 1683 Worker 1: LNS
+   00:00 ↓ Solution 1682 Worker 1: LNS
+   00:00 ↓ Solution 1678 Worker 1: LNS
+   00:00 ↓ Solution 1673 Worker 0: LNS
+   00:00 ↓ Solution 1671 Worker 0: LNS
+   00:00 ↓ Solution 1670 Worker 0: LNS
+   00:00 ↓ Solution 1668 Worker 1: LNS
+   00:00 ↓ Solution 1663 Worker 0: LNS
+   00:00 ↓ Solution 1662 Worker 0: LNS
+   00:00 ↓ Solution 1657 Worker 0: LNS
+   00:00 ↓ Solution 1655 Worker 0: LNS
+   00:00 ↓ Solution 1654 Worker 1: LNS
+   00:00 ↓ Solution 1650 Worker 1: LNS
+   00:00 ↓ Solution 1648 Worker 1: LNS
+   00:00 ↓ Solution 1647 Worker 1: LNS
+   00:00 ↓ Solution 1646 Worker 1: LNS
+   00:00 ↓ Solution 1644 Worker 1: LNS
+   00:00 ↓ Solution 1640 Worker 1: LNS
+   00:00 ↓ Solution 1637 Worker 1: LNS
+   00:00 ↓ Solution 1634 Worker 1: LNS
+   00:00 ↓ Solution 1630 Worker 1: LNS
+   00:00 ↓ Solution 1629 Worker 1: LNS
+   00:00 ↓ Solution 1628 Worker 1: LNS
+   00:00 ↓ Solution 1626 Worker 1: LNS
+   00:00 ↓ Solution 1625 Worker 1: LNS
+   00:00 ↓ Solution 1623 Worker 1: LNS
+   00:00 ↓ Solution 1622 Worker 0: LNS
+   00:00 ↓ Solution 1621 Worker 0: LNS
+   00:00 ↓ Solution 1617 Worker 1: LNS
+   00:00 ↓ Solution 1615 Worker 1: LNS
+   00:00 ↓ Solution 1614 Worker 1: LNS
+   00:00 ↓ Solution 1613 Worker 1: LNS
+   00:00 ↓ Solution 1611 Worker 0: LNS
+   00:00 ↓ Solution 1608 Worker 1: LNS
+   00:00 ↓ Solution 1604 Worker 1: LNS
+   00:00 ↓ Solution 1603 Worker 1: LNS
+   00:00 ↓ Solution 1602 Worker 1: LNS
+   00:00 ↓ Solution 1600 Worker 1: LNS
+   00:00 ↓ Solution 1597 Worker 1: LNS
+   00:00 ↓ Solution 1596 Worker 0: LNS
+   00:00 ↓ Solution 1595 Worker 1: LNS
+   00:00 ↓ Solution 1593 Worker 1: LNS
+   00:00 ↓ Solution 1592 Worker 2: FDS
+   00:00 ↓ Solution 1591 Worker 2: FDS
+   00:00 ↓ Solution 1590 Worker 1: LNS
+   00:00 ↓ Solution 1589 Worker 1: LNS
+   00:00 ↓ Solution 1588 Worker 1: LNS
+   00:00 ↓ Solution 1587 Worker 1: LNS
+   00:00 ↓ Solution 1586 Worker 0: LNS
+   00:00 ↓ Solution 1581 Worker 1: LNS
+   00:01 ↓ Solution 1579 Worker 1: LNS
+   00:01 ↓ Solution 1577 Worker 0: LNS
+   00:01 ↓ Solution 1576 Worker 0: LNS
+   00:01 ↓ Solution 1570 Worker 1: LNS
+   00:01 ↓ Solution 1566 Worker 1: LNS
+   00:01 ↓ Solution 1564 Worker 1: LNS
+   00:01 ↓ Solution 1561 Worker 1: LNS
+   00:01 ↓ Solution 1560 Worker 1: LNS
+   00:01 ↓ Solution 1559 Worker 0: LNS
+   00:01 ↓ Solution 1558 Worker 1: LNS
+   00:01 ↓ Solution 1557 Worker 1: LNS
+   00:01 ↓ Solution 1556 Worker 0: LNS
+   00:01 ↓ Solution 1555 Worker 0: LNS
+   00:01 ↓ Solution 1554 Worker 0: LNS
+   00:01 ↓ Solution 1553 Worker 0: LNS
+   00:01 ↓ Solution 1551 Worker 0: LNS
+   00:01 ↓ Solution 1550 Worker 0: LNS
+   00:01 ↓ Solution 1545 Worker 0: LNS
+   00:01 ↓ Solution 1541 Worker 0: LNS
+   00:01 ↓ Solution 1538 Worker 0: LNS
+   00:01 ↓ Solution 1536 Worker 0: LNS
+   00:01 ↓ Solution 1535 Worker 0: LNS
+   00:01 ↓ Solution 1532 Worker 0: LNS
+   00:01 ↓ Solution 1531 Worker 1: LNS
+   00:01 ↓ Solution 1529 Worker 0: LNS
+   00:01 ↑ Lower bound 1423 Worker 3
+   00:01 ↓ Solution 1528 Worker 1: LNS
+   00:01 ↓ Solution 1527 Worker 1: LNS
+   00:01 ↓ Solution 1526 Worker 1: LNS
+   00:01 ↓ Solution 1525 Worker 1: LNS
+   00:01 ↓ Solution 1524 Worker 0: LNS
+   00:01 ↓ Solution 1523 Worker 0: LNS
+   00:02 ↑ Lower bound 1435 Worker 3
+   00:03 ↓ Solution 1521 Worker 0: LNS
+   00:04 ↓ Solution 1520 Worker 0: LNS
+   00:04 ↓ Solution 1519 Worker 1: LNS
+   00:04 ↓ Solution 1518 Worker 1: LNS
+   00:04 ↓ Solution 1516 Worker 0: LNS
+   00:04 ↓ Solution 1515 Worker 1: LNS
+   00:05 ↓ Solution 1514 Worker 0: LNS
+   00:06 ↓ Solution 1513 Worker 0: LNS
+   00:06 ↓ Solution 1512 Worker 0: LNS
+   00:16 ↓ Solution 1511 Worker 0: LNS
+   00:17 ↓ Solution 1510 Worker 2: FDS
+   00:17 ↓ Solution 1508 Worker 0: LNS
+   00:19 ↑ Lower bound 1438 Worker 3
+   00:19 ↓ Solution 1507 Worker 0: LNS
+   00:19 ↓ Solution 1502 Worker 1: LNS
+   00:19 ↓ Solution 1501 Worker 0: LNS
+   00:19 ↓ Solution 1500 Worker 1: LNS
+   00:19 ↓ Solution 1499 Worker 1: LNS
+   00:19 ↓ Solution 1497 Worker 0: LNS
+   00:20 ↓ Solution 1490 Worker 1: LNS
+   00:20 ↓ Solution 1487 Worker 1: LNS
+   00:20 ↓ Solution 1486 Worker 0: LNS
+   00:20 ↓ Solution 1485 Worker 0: LNS
+   00:20 ↓ Solution 1482 Worker 1: LNS
+   00:44 ↑ Lower bound 1443 Worker 3
+   00:47 ↑ Lower bound 1447 Worker 3
+   00:56 ↑ Lower bound 1448 Worker 3
+   03:29 ↑ Lower bound 1452 Worker 3
+   10:00 Time limit reached (600 seconds).
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 1482
+       Lower bound: 1452
+         Solutions: 141
+         LNS steps: 1927788 (3212.72 per second)
+          Restarts: 299 (0.50 per second)
+          Branches: 209285117 (348779.99 per second)
+             Fails: 93538590 (155884.90 per second)
+    Total duration: 10:00.05
+            Memory: 50.6MB
+────────────────────────────────────────────────────────────────────────────────
+swv04: lb=1452 ub=1482 duration=600.0490909s

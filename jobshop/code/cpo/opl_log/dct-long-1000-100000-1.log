@@ -1,0 +1,47 @@
+
+<<< setup
+
+ ! --------------------------------------------------- CP Optimizer 22.2.0.0 --
+ ! Minimization problem - 101,000 variables, 100,000 constraints
+ ! TimeLimit            = 600
+ ! LogPeriod            = 100,000,000
+ ! OptimalityTolerance  = 0
+ ! RelativeOptimalityTolerance = 0
+ ! Initial process time : 1.32s (1.31s extraction + 0.02s propagation)
+ !  . Log search space  : 1,660,964.0 (before), 1,660,964.0 (after)
+ !  . Memory usage      : 252.9 MB (before), 252.9 MB (after)
+ ! Using parallel search with 8 workers.
+ ! ----------------------------------------------------------------------------
+ !          Best Branches  Non-fixed    W       Branch decision
+                        0    101,000                 -
+ + New bound is 599,624
+ ! Using iterative diving.
+ *     1,823,150     100k  3.86s        7      (gap is 67.11%)
+ *     1,361,170     389k  6.68s        7      (gap is 55.95%)
+ *       833,653     489k  8.09s        7      (gap is 28.07%)
+ *       833,615     600k  10.18s       7      (gap is 28.07%)
+ *       814,967   2,005k  34.60s       7      (gap is 26.42%)
+ *       813,962   5,023k  77.59s       8      (gap is 26.33%)
+ *       813,526   6,691k  89.02s       8      (gap is 26.29%)
+ *       812,903   6,891k  90.50s       8      (gap is 26.24%)
+ *       812,678  12,021k  132.49s      7      (gap is 26.22%)
+ *       812,642  23,906k  212.94s      8      (gap is 26.21%)
+ *       812,243  24,203k  216.96s      8      (gap is 26.18%)
+ ! ----------------------------------------------------------------------------
+ ! Search terminated by limit, 11 solutions found.
+ ! Best objective         : 812,243 (gap is 26.18%)
+ ! Best bound             : 599,624
+ ! ----------------------------------------------------------------------------
+ ! Number of branches     : 108,134,824
+ ! Number of fails        : 1,225
+ ! Total memory usage     : 4.4 GB (4.4 GB CP Optimizer + 0.0 GB Concert)
+ ! Time spent in solve    : 601.34s (600.04s engine + 1.31s extraction)
+ ! Search speed (br. / s) : 180,215.4
+ ! ----------------------------------------------------------------------------
+main returns 0
+
+<<< main
+
+
+<<< done
+

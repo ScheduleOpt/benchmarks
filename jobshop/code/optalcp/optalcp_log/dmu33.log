@@ -1,0 +1,104 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dmu33
+   0 integer variables, 750 interval variables, 715 constraints, 186kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 750 interval variables, 715 constraints, 155kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 1828 Worker 1
+   00:00 ↑ Lower bound 1829 Worker 0
+   00:00 ↑ Lower bound 1831 Worker 0
+   00:00 ↑ Lower bound 1834 Worker 0
+   00:00 ↑ Lower bound 1839 Worker 0
+   00:00 ↑ Lower bound 1848 Worker 0
+   00:00 ↑ Lower bound 1865 Worker 0
+   00:00 ↑ Lower bound 1898 Worker 0
+   00:00 ↑ Lower bound 1963 Worker 0
+   00:00 ↑ Lower bound 2092 Worker 0
+   00:00 ↑ Lower bound 2349 Worker 0
+   00:00 ↑ Lower bound 2862 Worker 0
+   00:00 ↑ Lower bound 3887 Worker 0
+   00:00 ↑ Lower bound 4911 Worker 0
+   00:00 ↑ Lower bound 5423 Worker 0
+   00:00 ↑ Lower bound 5679 Worker 0
+   00:00 ↑ Lower bound 5728 Worker 0
+   00:00 ↓ Solution 7380 Worker 0: LNS
+   00:00 ↓ Solution 5963 Worker 1: LNS
+   00:01 ↓ Solution 5951 Worker 1: LNS
+   00:01 ↓ Solution 5938 Worker 1: LNS
+   00:01 ↓ Solution 5935 Worker 1: LNS
+   00:01 ↓ Solution 5934 Worker 0: LNS
+   00:01 ↓ Solution 5931 Worker 0: LNS
+   00:01 ↓ Solution 5916 Worker 0: LNS
+   00:01 ↓ Solution 5915 Worker 0: LNS
+   00:01 ↓ Solution 5914 Worker 1: LNS
+   00:01 ↓ Solution 5913 Worker 1: LNS
+   00:01 ↓ Solution 5893 Worker 1: LNS
+   00:01 ↓ Solution 5890 Worker 1: LNS
+   00:01 ↓ Solution 5889 Worker 1: LNS
+   00:01 ↓ Solution 5883 Worker 1: LNS
+   00:01 ↓ Solution 5877 Worker 1: LNS
+   00:01 ↓ Solution 5866 Worker 1: LNS
+   00:01 ↓ Solution 5857 Worker 1: LNS
+   00:02 ↓ Solution 5856 Worker 1: LNS
+   00:02 ↓ Solution 5852 Worker 0: LNS
+   00:02 ↓ Solution 5851 Worker 1: LNS
+   00:02 ↓ Solution 5838 Worker 1: LNS
+   00:02 ↓ Solution 5833 Worker 1: LNS
+   00:02 ↓ Solution 5830 Worker 1: LNS
+   00:02 ↓ Solution 5829 Worker 1: LNS
+   00:02 ↓ Solution 5828 Worker 1: LNS
+   00:02 ↓ Solution 5825 Worker 0: LNS
+   00:02 ↓ Solution 5823 Worker 1: LNS
+   00:02 ↓ Solution 5811 Worker 1: LNS
+   00:02 ↓ Solution 5801 Worker 0: LNS
+   00:02 ↓ Solution 5798 Worker 0: LNS
+   00:02 ↓ Solution 5796 Worker 0: LNS
+   00:02 ↓ Solution 5795 Worker 0: LNS
+   00:02 ↓ Solution 5793 Worker 0: LNS
+   00:02 ↓ Solution 5791 Worker 0: LNS
+   00:02 ↓ Solution 5789 Worker 1: LNS
+   00:02 ↓ Solution 5788 Worker 1: LNS
+   00:02 ↓ Solution 5784 Worker 1: LNS
+   00:02 ↓ Solution 5779 Worker 1: LNS
+   00:02 ↓ Solution 5773 Worker 0: LNS
+   00:02 ↓ Solution 5769 Worker 0: LNS
+   00:02 ↓ Solution 5761 Worker 0: LNS
+   00:02 ↓ Solution 5752 Worker 0: LNS
+   00:02 ↓ Solution 5747 Worker 0: LNS
+   00:02 ↓ Solution 5746 Worker 0: LNS
+   00:02 ↓ Solution 5739 Worker 1: LNS
+   00:02 ↓ Solution 5737 Worker 0: LNS
+   00:02 ↓ Solution 5735 Worker 0: LNS
+   00:02 ↓ Solution 5729 Worker 0: LNS
+   00:02 ↓ Solution 5728 Worker 0: LNS
+   00:02 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 5728 (optimal)
+       Lower bound: 5728
+         Solutions: 50
+         LNS steps: 213 (88.65 per second)
+          Restarts: 33 (13.73 per second)
+          Branches: 155005 (64512.81 per second)
+             Fails: 30209 (12572.93 per second)
+    Total duration: 00:02.40
+            Memory: 55.6MB
+────────────────────────────────────────────────────────────────────────────────
+dmu33: lb=5728 ub=5728 duration=2.402701s

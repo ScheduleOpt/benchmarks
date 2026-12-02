@@ -1,0 +1,70 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: bel16
+   0 integer variables, 5799 interval variables, 5003 constraints, 1.31MB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 5799 interval variables, 4999 constraints, 1.13MB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 6897 Worker 1
+   00:00 ↑ Lower bound 6898 Worker 0
+   00:00 ↑ Lower bound 6900 Worker 0
+   00:00 ↑ Lower bound 6903 Worker 0
+   00:00 ↑ Lower bound 6908 Worker 0
+   00:00 ↑ Lower bound 6917 Worker 0
+   00:00 ↑ Lower bound 6934 Worker 0
+   00:00 ↑ Lower bound 6967 Worker 0
+   00:00 ↑ Lower bound 7032 Worker 0
+   00:00 ↑ Lower bound 7161 Worker 0
+   00:00 ↑ Lower bound 7418 Worker 0
+   00:00 ↑ Lower bound 7931 Worker 0
+   00:00 ↑ Lower bound 8956 Worker 0
+   00:00 ↑ Lower bound 11005 Worker 0
+   00:00 ↑ Lower bound 15102 Worker 0
+   00:00 ↑ Lower bound 23295 Worker 0
+   00:00 ↑ Lower bound 39680 Worker 0
+   00:00 ↑ Lower bound 72449 Worker 0
+   00:00 ↑ Lower bound 137986 Worker 0
+   00:00 ↑ Lower bound 269059 Worker 0
+   00:00 ↑ Lower bound 531204 Worker 0
+   00:00 ↑ Lower bound 563972 Worker 0
+   00:00 ↑ Lower bound 572164 Worker 0
+   00:00 ↑ Lower bound 574212 Worker 0
+   00:00 ↑ Lower bound 575236 Worker 0
+   00:00 ↑ Lower bound 575748 Worker 0
+   00:00 ↑ Lower bound 575812 Worker 0
+   00:00 ↑ Lower bound 575828 Worker 0
+   00:00 ↑ Lower bound 575836 Worker 0
+   00:00 ↑ Lower bound 575840 Worker 0
+   00:00 ↑ Lower bound 575842 Worker 0
+   00:00 ↑ Lower bound 575843 Worker 0
+   00:02 ↓ Solution 575843 Worker 1: LNS
+   00:02 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 575843 (optimal)
+       Lower bound: 575843
+         Solutions: 1
+         LNS steps: 2 (0.80 per second)
+          Restarts: 1 (0.40 per second)
+          Branches: 12080 (4816.36 per second)
+             Fails: 5862 (2337.21 per second)
+    Total duration: 00:02.51
+            Memory: 76.4MB
+────────────────────────────────────────────────────────────────────────────────
+bel16: lb=575843 ub=575843 duration=2.5081175s

@@ -10,10 +10,9 @@
 ### jobshop.mjs
 
 The file `jobshop.mjs` contains all what is needed for the benchmark
-- CP-SAT model for the (reentrant) jobshop problem
+- OptalCP model for the (reentrant) jobshop problem
 - loop that reads the instances in json format
-- solution validation
-- generation of results.json and solutions.json files
+- generation of results_optalcp_{version}_{date}.json
 
 The parameters to be adjusted are
 ```js
@@ -21,44 +20,32 @@ const params = {
     // Default parameters are usually fine, but if you want to change some parameters
     // You shouldn't need to change any other parameters than these
     timeLimit: 600,
-    logLevel: 0,
+    //logLevel: 0,
     //preset : "Default", // "Large" 
     //lnsMode : "Robust", // "Focused"
-    noOverlapPropagationLevel : 4, 
-    cumulPropagationLevel: 3,
-    integralPropagationLevel : 2,
-    positionPropagationLevel : 2,
-    reservoirPropagationLevel: 2,
-    usePrecedenceEnergy : 1, 
+    //noOverlapPropagationLevel : 4, 
+    //cumulPropagationLevel: 3,
+    //integralPropagationLevel : 2,
+    //positionPropagationLevel : 2,
+    //reservoirPropagationLevel: 2,
+    //usePrecedenceEnergy : 1, 
     //fdsDualStrategy : "Split", // "Minimum", "Random"
     //workers: [{ searchType  : "LNS"}, { searchType  : "LNS"}, { searchType  : "LNS"}, { searchType  : "FDSDual" }] 
 }
 ```
-and the filters which controls what instances are ran (from bks.json)
+you can control which instances are ran (using information from `bks.json`) by adjusting this filter
 
 ```js
-const filter = {
-    family : new Set(["dmu", "ta"]),
-}
-```
-Runs all the instances from families `dmu` and `ta`
-
-```js
-const filter = {
-    status : new Set(["open"])
-}
-```
-Runs all the instances marked "open" in `bks.json`
-
-
-The file can be run with the command
-```
-node jobshop.mjs
+    const instances = fs.readdirSync(directory, { recursive : true })
+        .filter(v => v.endsWith("json"))
+        .map(v => v.split(".")[0])
+        .filter(v => bks.get(v).type != "legacy")
+        .filter(v => { if (results.has(v)) { console.log(`Skipping already completed: ${v}`) ; return false } else return true })
 ```
 
 ### results.json
 
-The benchmark script creates a file `results_OptalCP_{date}` and for each problem solved an entry of the form
+The benchmark script creates a file `results_optalcp_{version}_{date}` and for each problem solved an entry of the form
 
 ```json
 {
@@ -82,25 +69,52 @@ The benchmark script creates a file `results_OptalCP_{date}` and for each proble
 }
 ```
 
-### solution.json
+### logs
 
-The benchmark scripts creates a file `solution_OptalCP_{date}` and writes the best solution found for instance solved, in the following format
+Logs are written into `./optalcp_log/{instance}.log`
 
-```json
-{
-    "instance" : "abz5",
-    "makespan" : 1234,
-    "solver" : "OptalCP",
-    "date" : "2026-06-21",
-    "machine_0" : [0,5,2,9,4,8,7,6,3,1],
-    "machine_1" : [5,4,2,7,9,3,8,0,6,1],
-    "machine_2" : [9,7,3,1,4,5,8,0,6,2],
-    "machine_3" : [4,2,0,7,9,8,6,3,1,5],
-    "machine_4" : [7,5,0,1,6,3,8,2,4,9],
-    "machine_5" : [1,9,5,7,2,0,4,3,8,6],
-    "machine_6" : [6,1,8,2,5,0,4,3,9,7],
-    "machine_7" : [6,1,3,8,7,9,5,4,2,0],
-    "machine_8" : [3,4,0,9,5,7,6,1,2,8],
-    "machine_9" : [2,8,6,1,4,9,7,5,0,3]
-},
+It is the usual log of OptalCP
+
+```log
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: abz7
+   0 integer variables, 300 interval variables, 295 constraints, 82.3kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 300 interval variables, 295 constraints, 69.5kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 410 Worker 0
+   00:00 ↑ Lower bound 411 Worker 0
+   00:00 ↑ Lower bound 413 Worker 0
+   00:00 ↑ Lower bound 416 Worker 0
+   00:00 ↑ Lower bound 421 Worker 0
+   00:00 ↑ Lower bound 430 Worker 0
+   00:00 ↑ Lower bound 447 Worker 0
+   00:00 ↑ Lower bound 480 Worker 0
+   00:00 ↑ Lower bound 545 Worker 0
+   00:00 ↑ Lower bound 609 Worker 0
+   00:00 ↑ Lower bound 641 Worker 0
+   00:00 ↑ Lower bound 649 Worker 0
+   00:00 ↑ Lower bound 651 Worker 0
+   00:00 ↓ Solution 765 Worker 1: LNS
+   00:00 ↓ Solution 764 Worker 0: LNS
+   00:00 ↓ Solution 763 Worker 0: LNS
+   00:00 ↓ Solution 751 Worker 1: LNS
 ```

@@ -1,0 +1,197 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dmu05
+   0 integer variables, 300 interval variables, 295 constraints, 82.3kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 300 interval variables, 295 constraints, 69.5kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 1827 Worker 3
+   00:00 ↑ Lower bound 1828 Worker 0
+   00:00 ↑ Lower bound 1830 Worker 0
+   00:00 ↑ Lower bound 1833 Worker 0
+   00:00 ↑ Lower bound 1838 Worker 0
+   00:00 ↑ Lower bound 1847 Worker 0
+   00:00 ↑ Lower bound 1864 Worker 0
+   00:00 ↑ Lower bound 1897 Worker 0
+   00:00 ↑ Lower bound 1962 Worker 0
+   00:00 ↑ Lower bound 2091 Worker 0
+   00:00 ↑ Lower bound 2348 Worker 0
+   00:00 ↑ Lower bound 2604 Worker 0
+   00:00 ↑ Lower bound 2668 Worker 0
+   00:00 ↑ Lower bound 2684 Worker 0
+   00:00 ↑ Lower bound 2688 Worker 0
+   00:00 ↑ Lower bound 2690 Worker 0
+   00:00 ↓ Solution 3317 Worker 1: LNS
+   00:00 ↓ Solution 3271 Worker 2: FDS
+   00:00 ↓ Solution 3268 Worker 0: LNS
+   00:00 ↑ Lower bound 2691 Worker 3
+   00:00 ↓ Solution 3264 Worker 1: LNS
+   00:00 ↓ Solution 3256 Worker 1: LNS
+   00:00 ↓ Solution 3252 Worker 1: LNS
+   00:00 ↓ Solution 3242 Worker 1: LNS
+   00:00 ↓ Solution 3239 Worker 1: LNS
+   00:00 ↓ Solution 3236 Worker 1: LNS
+   00:00 ↓ Solution 3235 Worker 0: LNS
+   00:00 ↓ Solution 3232 Worker 0: LNS
+   00:00 ↓ Solution 3228 Worker 0: LNS
+   00:00 ↓ Solution 3226 Worker 1: LNS
+   00:00 ↓ Solution 3224 Worker 1: LNS
+   00:00 ↓ Solution 3222 Worker 1: LNS
+   00:00 ↓ Solution 3218 Worker 1: LNS
+   00:00 ↓ Solution 3216 Worker 0: LNS
+   00:00 ↓ Solution 3214 Worker 0: LNS
+   00:00 ↓ Solution 3212 Worker 0: LNS
+   00:00 ↓ Solution 3205 Worker 0: LNS
+   00:00 ↓ Solution 3183 Worker 0: LNS
+   00:00 ↓ Solution 3176 Worker 0: LNS
+   00:00 ↓ Solution 3173 Worker 1: LNS
+   00:00 ↓ Solution 3164 Worker 1: LNS
+   00:00 ↓ Solution 3156 Worker 1: LNS
+   00:00 ↓ Solution 3155 Worker 0: LNS
+   00:00 ↓ Solution 3150 Worker 0: LNS
+   00:00 ↓ Solution 3149 Worker 0: LNS
+   00:00 ↓ Solution 3148 Worker 1: LNS
+   00:00 ↓ Solution 3146 Worker 1: LNS
+   00:00 ↓ Solution 3144 Worker 0: LNS
+   00:00 ↓ Solution 3140 Worker 0: LNS
+   00:00 ↓ Solution 3138 Worker 0: LNS
+   00:00 ↓ Solution 3135 Worker 0: LNS
+   00:00 ↓ Solution 3131 Worker 0: LNS
+   00:00 ↓ Solution 3120 Worker 0: LNS
+   00:00 ↓ Solution 3117 Worker 0: LNS
+   00:00 ↓ Solution 3113 Worker 0: LNS
+   00:00 ↓ Solution 3112 Worker 0: LNS
+   00:00 ↓ Solution 3110 Worker 0: LNS
+   00:00 ↓ Solution 3091 Worker 0: LNS
+   00:00 ↓ Solution 3089 Worker 1: LNS
+   00:00 ↓ Solution 3070 Worker 1: LNS
+   00:00 ↓ Solution 3067 Worker 0: LNS
+   00:00 ↓ Solution 3063 Worker 0: LNS
+   00:00 ↓ Solution 3055 Worker 0: LNS
+   00:00 ↓ Solution 3036 Worker 0: LNS
+   00:00 ↓ Solution 3031 Worker 1: LNS
+   00:00 ↓ Solution 3020 Worker 0: LNS
+   00:00 ↓ Solution 3016 Worker 0: LNS
+   00:00 ↓ Solution 3015 Worker 1: LNS
+   00:00 ↓ Solution 3006 Worker 0: LNS
+   00:00 ↓ Solution 2994 Worker 0: LNS
+   00:00 ↓ Solution 2990 Worker 1: LNS
+   00:00 ↓ Solution 2984 Worker 0: LNS
+   00:00 ↓ Solution 2983 Worker 1: LNS
+   00:00 ↓ Solution 2973 Worker 1: LNS
+   00:00 ↓ Solution 2970 Worker 1: LNS
+   00:00 ↓ Solution 2963 Worker 0: LNS
+   00:00 ↓ Solution 2959 Worker 0: LNS
+   00:00 ↓ Solution 2957 Worker 1: LNS
+   00:00 ↓ Solution 2946 Worker 0: LNS
+   00:00 ↓ Solution 2945 Worker 1: LNS
+   00:00 ↓ Solution 2937 Worker 0: LNS
+   00:00 ↓ Solution 2929 Worker 1: LNS
+   00:00 ↓ Solution 2927 Worker 1: LNS
+   00:00 ↓ Solution 2926 Worker 0: LNS
+   00:00 ↓ Solution 2923 Worker 1: LNS
+   00:00 ↓ Solution 2919 Worker 1: LNS
+   00:00 ↓ Solution 2918 Worker 0: LNS
+   00:00 ↓ Solution 2914 Worker 1: LNS
+   00:00 ↓ Solution 2912 Worker 1: LNS
+   00:00 ↓ Solution 2911 Worker 1: LNS
+   00:00 ↓ Solution 2910 Worker 1: LNS
+   00:00 ↓ Solution 2909 Worker 0: LNS
+   00:00 ↓ Solution 2903 Worker 0: LNS
+   00:00 ↓ Solution 2894 Worker 0: LNS
+   00:00 ↓ Solution 2890 Worker 1: LNS
+   00:01 ↓ Solution 2889 Worker 1: LNS
+   00:01 ↓ Solution 2883 Worker 1: LNS
+   00:01 ↓ Solution 2881 Worker 0: LNS
+   00:01 ↓ Solution 2878 Worker 1: LNS
+   00:01 ↓ Solution 2869 Worker 0: LNS
+   00:01 ↓ Solution 2868 Worker 1: LNS
+   00:01 ↓ Solution 2865 Worker 1: LNS
+   00:01 ↓ Solution 2864 Worker 0: LNS
+   00:01 ↓ Solution 2863 Worker 1: LNS
+   00:01 ↓ Solution 2862 Worker 1: LNS
+   00:01 ↓ Solution 2859 Worker 1: LNS
+   00:01 ↓ Solution 2858 Worker 1: LNS
+   00:01 ↓ Solution 2857 Worker 1: LNS
+   00:01 ↓ Solution 2856 Worker 0: LNS
+   00:01 ↓ Solution 2855 Worker 1: LNS
+   00:01 ↓ Solution 2852 Worker 1: LNS
+   00:01 ↓ Solution 2849 Worker 1: LNS
+   00:01 ↓ Solution 2848 Worker 0: LNS
+   00:01 ↓ Solution 2847 Worker 0: LNS
+   00:01 ↓ Solution 2846 Worker 1: LNS
+   00:01 ↓ Solution 2843 Worker 1: LNS
+   00:02 ↓ Solution 2842 Worker 1: LNS
+   00:02 ↓ Solution 2841 Worker 1: LNS
+   00:02 ↓ Solution 2840 Worker 2: FDS
+   00:02 ↓ Solution 2839 Worker 2: FDS
+   00:02 ↓ Solution 2838 Worker 2: FDS
+   00:02 ↓ Solution 2833 Worker 1: LNS
+   00:02 ↓ Solution 2829 Worker 1: LNS
+   00:02 ↓ Solution 2828 Worker 1: LNS
+   00:03 ↓ Solution 2820 Worker 0: LNS
+   00:03 ↓ Solution 2818 Worker 0: LNS
+   00:03 ↓ Solution 2815 Worker 0: LNS
+   00:03 ↓ Solution 2812 Worker 0: LNS
+   00:03 ↓ Solution 2811 Worker 2: FDS
+   00:03 ↓ Solution 2810 Worker 1: LNS
+   00:03 ↓ Solution 2803 Worker 1: LNS
+   00:18 ↓ Solution 2801 Worker 1: LNS
+   00:18 ↓ Solution 2793 Worker 1: LNS
+   00:18 ↓ Solution 2791 Worker 1: LNS
+   00:18 ↓ Solution 2787 Worker 1: LNS
+   00:18 ↓ Solution 2782 Worker 1: LNS
+   00:18 ↓ Solution 2781 Worker 1: LNS
+   00:18 ↓ Solution 2780 Worker 1: LNS
+   00:18 ↓ Solution 2779 Worker 0: LNS
+   00:18 ↓ Solution 2771 Worker 1: LNS
+   00:22 ↑ Lower bound 2702 Worker 3
+   00:24 ↑ Lower bound 2712 Worker 3
+   00:30 ↓ Solution 2768 Worker 2: FDS
+   00:30 ↓ Solution 2767 Worker 2: FDS
+   00:30 ↓ Solution 2765 Worker 1: LNS
+   00:30 ↓ Solution 2764 Worker 0: LNS
+   01:15 ↓ Solution 2763 Worker 2: FDS
+   01:15 ↓ Solution 2762 Worker 2: FDS
+   01:48 ↓ Solution 2761 Worker 2: FDS
+   01:48 ↓ Solution 2760 Worker 1: LNS
+   02:08 ↑ Lower bound 2717 Worker 3
+   02:47 ↑ Lower bound 2725 Worker 3
+   02:52 ↓ Solution 2759 Worker 2: FDS
+   02:52 ↓ Solution 2758 Worker 2: FDS
+   02:52 ↓ Solution 2757 Worker 2: FDS
+   02:52 ↓ Solution 2756 Worker 2: FDS
+   05:01 ↑ Lower bound 2727 Worker 3
+   06:35 ↑ Lower bound 2729 Worker 3
+   06:54 ↑ Lower bound 2731 Worker 3
+   08:57 ↑ Lower bound 2732 Worker 3
+   10:00 Time limit reached (600 seconds).
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 2756
+       Lower bound: 2732
+         Solutions: 135
+         LNS steps: 1487192 (2478.51 per second)
+          Restarts: 349 (0.58 per second)
+          Branches: 279413855 (465661.92 per second)
+             Fails: 98725696 (164532.99 per second)
+    Total duration: 10:00.04
+            Memory: 51.1MB
+────────────────────────────────────────────────────────────────────────────────
+dmu05: lb=2732 ub=2756 duration=600.0358742s

@@ -1,0 +1,52 @@
+
+<<< setup
+
+ ! --------------------------------------------------- CP Optimizer 22.2.0.0 --
+ ! Minimization problem - 101,000 variables, 79,722 constraints
+ ! TimeLimit            = 600
+ ! LogPeriod            = 100,000,000
+ ! OptimalityTolerance  = 0
+ ! RelativeOptimalityTolerance = 0
+ ! Initial process time : 1.69s (1.68s extraction + 0.02s propagation)
+ !  . Log search space  : 1,660,964.0 (before), 1,660,964.0 (after)
+ !  . Memory usage      : 225.2 MB (before), 225.2 MB (after)
+ ! Using parallel search with 8 workers.
+ ! ----------------------------------------------------------------------------
+ !          Best Branches  Non-fixed    W       Branch decision
+                        0    101,000                 -
+ + New bound is 151,286
+ ! Using iterative diving.
+ *       822,552     100k  3.86s        7      (gap is 81.61%)
+ *       735,836     200k  5.13s        7      (gap is 79.44%)
+ *       681,884     389k  7.00s        7      (gap is 77.81%)
+ *       659,662     949k  11.21s       7      (gap is 77.07%)
+ *       657,624   3,937k  30.52s       7      (gap is 77.00%)
+ *       655,819  10,211k  67.55s       7      (gap is 76.93%)
+ *       654,642  10,236k  67.55s       8      (gap is 76.89%)
+ *       653,096  10,511k  69.74s       7      (gap is 76.84%)
+ *       652,624  13,736k  85.91s       8      (gap is 76.82%)
+ *       652,373  15,834k  97.04s       8      (gap is 76.81%)
+ *       647,731  31,708k  191.73s      7      (gap is 76.64%)
+ *       642,421  41,130k  252.37s      8      (gap is 76.45%)
+ *       641,725  54,127k  337.42s      8      (gap is 76.43%)
+ *       641,645  56,527k  353.01s      8      (gap is 76.42%)
+ *       641,326  57,527k  360.58s      8      (gap is 76.41%)
+ *       600,791   1,569k  541.79s      2      (gap is 74.82%)
+ ! ----------------------------------------------------------------------------
+ ! Search terminated by limit, 16 solutions found.
+ ! Best objective         : 600,791 (gap is 74.82%)
+ ! Best bound             : 151,286
+ ! ----------------------------------------------------------------------------
+ ! Number of branches     : 160,070,516
+ ! Number of fails        : 1,599
+ ! Total memory usage     : 4.6 GB (4.6 GB CP Optimizer + 0.0 GB Concert)
+ ! Time spent in solve    : 602.11s (600.44s engine + 1.68s extraction)
+ ! Search speed (br. / s) : 266,591.4
+ ! ----------------------------------------------------------------------------
+main returns 0
+
+<<< main
+
+
+<<< done
+
