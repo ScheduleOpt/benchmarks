@@ -1,0 +1,49 @@
+
+<<< setup
+
+ ! --------------------------------------------------- CP Optimizer 22.2.0.0 --
+ ! Minimization problem - 101,000 variables, 99,999 constraints
+ ! TimeLimit            = 600
+ ! LogPeriod            = 100,000,000
+ ! OptimalityTolerance  = 0
+ ! RelativeOptimalityTolerance = 0
+ ! Initial process time : 1.32s (1.30s extraction + 0.02s propagation)
+ !  . Log search space  : 1,660,964.0 (before), 1,660,964.0 (after)
+ !  . Memory usage      : 252.9 MB (before), 252.9 MB (after)
+ ! Using parallel search with 8 workers.
+ ! ----------------------------------------------------------------------------
+ !          Best Branches  Non-fixed    W       Branch decision
+                        0    101,000                 -
+ + New bound is 599,625
+ ! Using iterative diving.
+ *     1,842,547     100k  3.84s        7      (gap is 67.46%)
+ *     1,818,767     299k  5.93s        7      (gap is 67.03%)
+ *     1,374,489     399k  7.31s        7      (gap is 56.37%)
+ *       855,467     499k  8.69s        7      (gap is 29.91%)
+ *       845,755   2,056k  34.34s       7      (gap is 29.10%)
+ *       839,800   5,180k  79.01s       7      (gap is 28.60%)
+ *       837,968   6,363k  85.66s       8      (gap is 28.44%)
+ *       836,445   8,531k  96.35s       8      (gap is 28.31%)
+ *       835,322   9,030k  101.20s      8      (gap is 28.22%)
+ *       835,195  12,091k  131.42s      7      (gap is 28.21%)
+ *       834,816  12,687k  136.61s      7      (gap is 28.17%)
+ *       834,802  14,675k  147.40s      8      (gap is 28.17%)
+ *       834,622  32,312k  289.64s      7      (gap is 28.16%)
+ ! ----------------------------------------------------------------------------
+ ! Search terminated by limit, 13 solutions found.
+ ! Best objective         : 834,622 (gap is 28.16%)
+ ! Best bound             : 599,625
+ ! ----------------------------------------------------------------------------
+ ! Number of branches     : 114,548,237
+ ! Number of fails        : 1,279
+ ! Total memory usage     : 4.7 GB (4.6 GB CP Optimizer + 0.0 GB Concert)
+ ! Time spent in solve    : 600.77s (599.47s engine + 1.30s extraction)
+ ! Search speed (br. / s) : 191,085.1
+ ! ----------------------------------------------------------------------------
+main returns 0
+
+<<< main
+
+
+<<< done
+

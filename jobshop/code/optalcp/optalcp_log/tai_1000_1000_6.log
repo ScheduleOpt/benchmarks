@@ -1,0 +1,65 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:01
+Input: tai_1000_1000_6
+   0 integer variables, 1000000 interval variables, 1000000 constraints, 233MB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 1000000 interval variables, 1000000 constraints, 195MB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Large                          (auto: >= 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 3           (preset: Large)
+   noOverlapTransitionPropagationLevel = 3 (preset: Large)
+   cumulPropagationLevel = 2               (preset: Large)
+   lnsMode = Focused                       (preset: Large)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:11 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:13 ↑ Lower bound 532426 Worker 3
+   00:14 ↑ Lower bound 532427 Worker 0
+   00:14 ↑ Lower bound 532429 Worker 0
+   00:14 ↑ Lower bound 532432 Worker 0
+   00:14 ↑ Lower bound 532437 Worker 0
+   00:14 ↑ Lower bound 532446 Worker 0
+   00:14 ↑ Lower bound 532463 Worker 0
+   00:14 ↑ Lower bound 532496 Worker 0
+   00:15 ↑ Lower bound 532561 Worker 0
+   00:15 ↑ Lower bound 532690 Worker 0
+   00:15 ↑ Lower bound 532947 Worker 0
+   00:15 ↑ Lower bound 533460 Worker 0
+   00:15 ↑ Lower bound 534485 Worker 0
+   00:15 ↑ Lower bound 536534 Worker 0
+   00:15 ↑ Lower bound 540631 Worker 0
+   00:16 ↑ Lower bound 544727 Worker 0
+   00:16 ↑ Lower bound 546775 Worker 0
+   00:19 ↑ Lower bound 547031 Worker 0
+   00:20 ↑ Lower bound 547159 Worker 0
+   00:20 ↑ Lower bound 547223 Worker 0
+   00:21 ↑ Lower bound 547255 Worker 0
+   00:22 ↑ Lower bound 547271 Worker 0
+   00:23 ↑ Lower bound 547279 Worker 0
+   00:23 ↑ Lower bound 547283 Worker 0
+   00:24 ↑ Lower bound 547285 Worker 0
+   00:25 ↑ Lower bound 547286 Worker 0
+   01:31 ↓ Solution 898669 Worker 1: LNS
+   03:03 ↓ Solution 898439 Worker 0: LNS
+   10:00 Time limit reached (600 seconds).
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 898439
+       Lower bound: 547286
+         Solutions: 2
+         LNS steps: 15 (0.02 per second)
+          Restarts: 2 (0.00 per second)
+          Branches: 13724143 (22864.05 per second)
+             Fails: 561 (0.93 per second)
+    Total duration: 10:00.25
+            Memory: 8.36GB
+────────────────────────────────────────────────────────────────────────────────
+tai_1000_1000_6: lb=547286 ub=898439 duration=600.2498472s

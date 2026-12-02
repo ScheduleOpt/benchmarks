@@ -1,0 +1,45 @@
+
+<<< setup
+
+ ! --------------------------------------------------- CP Optimizer 22.2.0.0 --
+ ! Minimization problem - 101,000 variables, 79,664 constraints
+ ! TimeLimit            = 600
+ ! LogPeriod            = 100,000,000
+ ! OptimalityTolerance  = 0
+ ! RelativeOptimalityTolerance = 0
+ ! Initial process time : 1.68s (1.67s extraction + 0.02s propagation)
+ !  . Log search space  : 1,660,964.0 (before), 1,660,964.0 (after)
+ !  . Memory usage      : 225.2 MB (before), 225.2 MB (after)
+ ! Using parallel search with 8 workers.
+ ! ----------------------------------------------------------------------------
+ !          Best Branches  Non-fixed    W       Branch decision
+                        0    101,000                 -
+ + New bound is 133,282
+ ! Using iterative diving.
+ *       808,808     100k  3.77s        7      (gap is 83.52%)
+ *       769,085     200k  5.01s        7      (gap is 82.67%)
+ *       698,674     394k  6.85s        7      (gap is 80.92%)
+ *       689,905     976k  10.95s       7      (gap is 80.68%)
+ *       652,329   4,120k  29.93s       7      (gap is 79.57%)
+ *       644,992   7,151k  44.43s       8      (gap is 79.34%)
+ *       643,117  11,514k  73.62s       8      (gap is 79.28%)
+ *       601,513   1,683k  565.71s      6      (gap is 77.84%)
+ *       600,852   1,690k  580.77s      3      (gap is 77.82%)
+ ! ----------------------------------------------------------------------------
+ ! Search terminated by limit, 9 solutions found.
+ ! Best objective         : 600,852 (gap is 77.82%)
+ ! Best bound             : 133,282
+ ! ----------------------------------------------------------------------------
+ ! Number of branches     : 160,712,266
+ ! Number of fails        : 1,590
+ ! Total memory usage     : 5.1 GB (5.1 GB CP Optimizer + 0.0 GB Concert)
+ ! Time spent in solve    : 600.95s (599.29s engine + 1.67s extraction)
+ ! Search speed (br. / s) : 268,174.2
+ ! ----------------------------------------------------------------------------
+main returns 0
+
+<<< main
+
+
+<<< done
+

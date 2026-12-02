@@ -1,40 +1,54 @@
 import * as CP from '@scheduleopt/optalcp'
-import * as fs from 'node:fs'
+import * as fs from 'fs'
+import * as path from 'path'
 
 const directory = "../../instances/json"
-const bks = JSON.parse(fs.readFileSync("../../solutions/bks.json"))
+const bks_directory  = "../../solutions"
+const bks = new Map(JSON.parse(fs.readFileSync("../../solutions/bks.json")).map(r => [r.instance, r]))
 
-const params = {  
+const solver = "OptalCP"
+const version = "2026-11-0"
+const date = "2026-11-30"
+const hardware = "Intel 11th Gen Core i7-1185G7"
+
+const logs = "./optalcp_test_log"
+const result_file = `results_${solver}_${version}_${date}.json`
+
+const params = {
     // Default parameters are usually fine, but if you want to change some parameters
     // You shouldn't need to change any other parameters than these
     timeLimit: 600,
-    logLevel: 0,
-    //preset : "Default", // "Large" 
+    //logLevel: 0,
+    //preset : "Default", // "Large"
     //lnsMode : "Robust", // "Focused"
-    noOverlapPropagationLevel : 4, 
-    cumulPropagationLevel: 3,
-    integralPropagationLevel : 2,
-    positionPropagationLevel : 2,
-    reservoirPropagationLevel: 2,
-    usePrecedenceEnergy : 1, 
+    //noOverlapPropagationLevel : 4,
+    //cumulPropagationLevel: 3,
+    //integralPropagationLevel : 2,
+    //positionPropagationLevel : 2,
+    //reservoirPropagationLevel: 2,
+    //usePrecedenceEnergy : 1,
     //fdsDualStrategy : "Split", // "Minimum", "Random"
-    //workers: [{ searchType  : "LNS"}, { searchType  : "LNS"}, { searchType  : "LNS"}, { searchType  : "FDSDual" }] 
+    //workers: [{ searchType  : "LNS"}, { searchType  : "LNS"}, { searchType  : "FDS"}, { searchType  : "FDSDual" }]
+}
+
+const load = file => {
+    try { 
+        return JSON.parse(fs.readFileSync(file, "utf8").trim())
+    }
+    catch (err) { if (err?.code === "ENOENT") return []; throw err; }
 }
 
 const create_model = async instance => {
+    const json = load(`${directory}/${instance}.json`)
+    const operations = json.operations
 
-    const string = fs.readFileSync(`${directory}/${instance}`, { encoding: "utf-8"})
-    const json = JSON.parse(string)
- 
     const last = new Map()
     const machines = new Map()
 
     const model = new CP.Model(instance)
 
-    for (const { job, machine, duration } of json.data) {
-
+    for (const { job, machine, duration } of operations) {
         const task = model.intervalVar({ length : duration })
-        task.job = job
         if (last.has(job)) model.endBeforeStart(last.get(job), task)
 
         if (!machines.has(machine)) machines.set(machine, [])
@@ -48,80 +62,55 @@ const create_model = async instance => {
     const a = [...last.values()].map(v => v.end())
     model.minimize(model.max(a))
 
-    return { model, machines }
-}
-
-function getCurrentDate() {
-    const today = new Date()
-    const year = today.getFullYear()
-    const month = String(today.getMonth() + 1).padStart(2, '0')
-    const day = String(today.getDate()).padStart(2, '0')
-    return `${year}-${month}-${day}`;
-}
-
-const test = { // refers to info in bks record
-    //family : new Set(["bel"]),
-    //status : new Set(["open"])
-}
-
-const write = (file, new_record) => {
-    let data = []
-    if (fs.existsSync(file)) data = JSON.parse(fs.readFileSync(file, { encoding : "utf-8" }))
-    data.push(new_record)
-    const s = []
-    for (const r of data) {
-        const rs = []
-        for (const key in r) rs.push(`    "${key}" : ${JSON.stringify(r[key])}`)
-        s.push(`{\n${rs.join(",\n")}\n}`)
-    }
-    fs.writeFileSync(file, `[\n${s.join(",\n")}]`)
-}
-
-const run_benchmark = async filter => {
-    const files = fs.readdirSync (directory, { recursive : true })
-    .filter(v => {
-            const r = bks.find(t => `${t.instance}.json` == v)
-            let keep = true
-            if (r) for (const field in filter) if (!filter[field].has(r[field])) keep = false
-            return keep
-        })
-    for (const file of files) {
-        const instance = file.split(".")[0]
-        const solver = "OptalCP"
-        const date = getCurrentDate()
-
-        const { model, machines } = await create_model (file)
-        const result = await model.solve (params)
-        const hardware = result.cpu
-        const lb = result.objectiveBound
-        const ub = result.objective
-        const time = Math.ceil(result.duration / 60)
-
-        console.log(`${instance} ${lb} .. ${ub} in ${time} minutes`)
-        const r = { 
-            instance, 
-            lb : { value : lb, date, solver, hardware, time, certificate : "no" },
-            ub : { value : ub, date, solver, hardware, time, certificate : "no" }
-        }
-        write(`results_${solver}_${date}.json`, r)
-
-        if (ub != undefined) {
-            const solution = { instance, makespan: ub, solver, date }
-            const sorted_machines = [...machines.keys()].sort((a,b) => a - b)
-            for (const m of sorted_machines) {
-                const tasks = machines.get(m)
-                const jobs = (tasks.map(v => [result.solution.getStart(v), v.job])).sort()
-                solution[`machine_${m}`] = jobs.map(([_,j]) => j)
-            }
-            write(`solutions_${solver}_${date}.json`, solution)
-        }
-    }
+    return model
 }
 
 const run_once = async instance => {
-    const model = await create_model (`${directory}/${instance}.json`)
-    model.solve (params)
+    const model = await create_model(instance)
+    await model.solve(params)
 }
 
-//await run_once(process.argv[2])
-await run_benchmark(test)
+const run_benchmark = async () => {
+
+    const bks = new Map(load(`${bks_directory}/bks.json`).map(r => [r.instance, r]))
+    const results = new Map(load(result_file).map(r => [r.instance, r]))
+    
+    const instances = fs.readdirSync(directory, { recursive : true })
+        .filter(v => v.endsWith("json"))
+        .map(v => v.split(".")[0])
+        .filter(v => bks.get(v).type != "legacy")
+        .filter(v => { if (results.has(v)) { console.log(`Skipping already completed: ${v}`) ; return false } else return true })
+    instances.forEach(i => console.log(`${i},`))
+
+    fs.mkdirSync(logs, { recursive: true })
+
+    for (const instance of instances) {
+        const model = await create_model(instance)
+
+        const fd = fs.openSync(path.join(logs, `${instance}.log`), "w")
+
+        console.log(`Running ${instance}...`)
+        const engine = new CP.Solver()
+        engine.onLog = msg => fs.writeSync(fd, msg)
+        const result = await engine.solve(model, { ...params, printLog: false, logPeriod: 10000000})
+
+        const lb = result.objectiveBound ?? null
+        const ub = result.objective ?? null
+        const time = Math.round(result.duration / 60)
+
+        fs.closeSync(fd)
+        results.set(instance, {
+            instance,
+            lb : { value : lb, date, solver, hardware, time, certificate : "no" },
+            ub : { value : ub, date, solver, hardware, time, certificate : "no" }
+        })
+        const tmp = `${instance}.tmp`
+        fs.writeFileSync(tmp, `[${Array.from(results.values().map(JSON.stringify)).join(",\n")}\n]\n`)
+        fs.renameSync(tmp, result_file)
+
+        console.log(`${instance} ${lb} .. ${ub} in ${time} minutes`)
+    }
+}
+
+if (process.argv[2]) await run_once(process.argv[2])
+else await run_benchmark()

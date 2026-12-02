@@ -36,7 +36,6 @@ Install the code in a folder of your choice but keep in mind that the `node_modu
 
 Make sure the `opl` executable is in the path and you can run the `opl` command from any folder
 
-
 ### Install CP-SAT
 
 - Install Python and pip (most of the time already installed in your system) 
@@ -61,21 +60,21 @@ Make sure the `opl` executable is in the path and you can run the `opl` command 
 - Type `node jobshop.mjs ft06`
 The engine should solve the jobshop problem ft06 and show a log
 
-The files are read in `/benchmark/instances/json` therefore any other problem should work as well like `node jobshhop.mjs dmu11`
+The files are read in `/benchmark/jobshop/instances/json` therefore any other problem should work as well like `node jobshop.mjs dmu11`
 
 ### Test CP-SAT
 - Enter in `benchmarks/jobshop/code/cpsat`
 - Type `python jobshop.py ft06`
 The engine should solve the jobshop problem ft06 and show a log
 
-The files are read in `/benchmark/instances/json` therefore any other problem should work as well like `python jobshhop.py dmu11`
+The files are read in `/benchmark/jobshop/instances/json` therefore any other problem should work as well like `python jobshhop.py dmu11`
 
 ### Test CP Optimizer
 - Enter in `benchmarks/jobshop/code/cpo`
-- Type `oplrun jobshop.mod data/ft06.dat`
+- Type `oplrun -Di=ft06 jobshop.mod`
 The engine should solve the jobshop problem ft06 and show a log
 
-The files are read in `./data` in the `.dat` format that OPL uses. In other to populate the `./data` folder from `benchmarks/instances/json` you need to run the script `transform.mjs`
+The files are read in `/benchmark/jobshop/instances/json` therefore any other problem should work as well like `oplrun -Di=dmu11 jobshop.mod`
 
 
 ## Run a benchmark

@@ -1,0 +1,44 @@
+
+<<< setup
+
+ ! --------------------------------------------------- CP Optimizer 22.2.0.0 --
+ ! Minimization problem - 510 variables, 462 constraints
+ ! TimeLimit            = 600
+ ! LogPeriod            = 100,000,000
+ ! OptimalityTolerance  = 0
+ ! RelativeOptimalityTolerance = 0
+ ! Initial process time : 0.01s (0.01s extraction + 0.00s propagation)
+ !  . Log search space  : 4,482.9 (before), 4,482.9 (after)
+ !  . Memory usage      : 1.7 MB (before), 1.7 MB (after)
+ ! Using parallel search with 8 workers.
+ ! ----------------------------------------------------------------------------
+ !          Best Branches  Non-fixed    W       Branch decision
+                        0        510                 -
+ + New bound is 643
+ ! Using iterative diving.
+ *         3,059    1,001  0.07s        1      (gap is 78.98%)
+ *         3,057    2,001  0.07s        1      (gap is 78.97%)
+ *         3,048    3,001  0.07s        1      (gap is 78.90%)
+ *         2,996    4,001  0.07s        1      (gap is 78.54%)
+ *         2,984    3,893  0.07s        2      (gap is 78.45%)
+ *         2,852    1,970  0.07s        7      (gap is 77.45%)
+           2,852    8,281          1    2   F        -
+ + New bound is 2,852 (gap is 0.00%)
+ ! ----------------------------------------------------------------------------
+ ! Search completed, 6 solutions found.
+ ! Best objective         : 2,852 (optimal - effective tol. is 0)
+ ! Best bound             : 2,852
+ ! ----------------------------------------------------------------------------
+ ! Number of branches     : 174,330
+ ! Number of fails        : 359
+ ! Total memory usage     : 20.3 MB (19.8 MB CP Optimizer + 0.5 MB Concert)
+ ! Time spent in solve    : 0.12s (0.11s engine + 0.01s extraction)
+ ! Search speed (br. / s) : 1,629,252.3
+ ! ----------------------------------------------------------------------------
+main returns 0
+
+<<< main
+
+
+<<< done
+

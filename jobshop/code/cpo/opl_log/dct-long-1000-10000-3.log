@@ -1,0 +1,47 @@
+
+<<< setup
+
+ ! --------------------------------------------------- CP Optimizer 22.2.0.0 --
+ ! Minimization problem - 11,000 variables, 10,000 constraints
+ ! TimeLimit            = 600
+ ! LogPeriod            = 100,000,000
+ ! OptimalityTolerance  = 0
+ ! RelativeOptimalityTolerance = 0
+ ! Initial process time : 0.13s (0.13s extraction + 0.01s propagation)
+ !  . Log search space  : 132,877.1 (before), 132,877.1 (after)
+ !  . Memory usage      : 33.1 MB (before), 33.1 MB (after)
+ ! Using parallel search with 8 workers.
+ ! ----------------------------------------------------------------------------
+ !          Best Branches  Non-fixed    W       Branch decision
+                        0     11,000                 -
+ + New bound is 599,998
+ ! Using iterative diving.
+ *     1,857,407   10,000  0.43s        7      (gap is 67.70%)
+ *     1,741,369   20,000  0.43s        7      (gap is 65.54%)
+ *     1,440,124   38,695  0.43s        7      (gap is 58.34%)
+ *       828,464   20,001  0.57s        1      (gap is 27.58%)
+ *       812,036   20,001  0.57s        2      (gap is 26.11%)
+ *       777,801   40,001  0.67s        2      (gap is 22.86%)
+ *       751,745   60,001  0.90s        2      (gap is 20.19%)
+ *       746,032   80,001  1.12s        2      (gap is 19.57%)
+ *       600,000   99,677  2.06s        1      (gap is 0.00%)
+         600,000   99,677          1    1   F        -
+ + New bound is 600,000 (gap is 0.00%)
+ ! ----------------------------------------------------------------------------
+ ! Search completed, 9 solutions found.
+ ! Best objective         : 600,000 (optimal - effective tol. is 0)
+ ! Best bound             : 600,000
+ ! ----------------------------------------------------------------------------
+ ! Number of branches     : 1,090,881
+ ! Number of fails        : 185
+ ! Total memory usage     : 382.5 MB (378.2 MB CP Optimizer + 4.3 MB Concert)
+ ! Time spent in solve    : 2.08s (1.96s engine + 0.13s extraction)
+ ! Search speed (br. / s) : 557,425.1
+ ! ----------------------------------------------------------------------------
+main returns 0
+
+<<< main
+
+
+<<< done
+

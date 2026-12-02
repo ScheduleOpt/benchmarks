@@ -1,0 +1,51 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dct-long-1000-100000-1
+   0 integer variables, 100000 interval variables, 99998 constraints, 23.1MB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 100000 interval variables, 99998 constraints, 19.7MB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Large                          (auto: >= 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 3           (preset: Large)
+   noOverlapTransitionPropagationLevel = 3 (preset: Large)
+   cumulPropagationLevel = 2               (preset: Large)
+   lnsMode = Focused                       (preset: Large)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:01 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:01 ↑ Lower bound 599624 Worker 3
+   00:01 ↑ Lower bound 599625 Worker 0
+   00:01 ↑ Lower bound 599627 Worker 0
+   00:01 ↑ Lower bound 599630 Worker 0
+   00:01 ↑ Lower bound 599635 Worker 0
+   00:01 ↑ Lower bound 599644 Worker 0
+   00:01 ↑ Lower bound 599661 Worker 0
+   00:01 ↑ Lower bound 599694 Worker 0
+   00:01 ↑ Lower bound 599759 Worker 0
+   00:01 ↑ Lower bound 599888 Worker 0
+   00:01 ↑ Lower bound 600000 Worker 0
+   00:01 ↓ Solution 1061274 Worker 1: LNS
+   00:09 ↓ Solution 600007 Worker 3: FDSDual
+   00:11 ↓ Solution 600000 Worker 3: FDSDual
+   00:11 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 600000 (optimal)
+       Lower bound: 600000
+         Solutions: 3
+         LNS steps: 18 (1.63 per second)
+          Restarts: 0 (0.00 per second)
+          Branches: 1889266 (170889.61 per second)
+             Fails: 38 (3.44 per second)
+    Total duration: 00:11.06
+            Memory: 1.32GB
+────────────────────────────────────────────────────────────────────────────────
+dct-long-1000-100000-1: lb=600000 ub=600000 duration=11.0554759s

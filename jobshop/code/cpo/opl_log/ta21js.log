@@ -1,0 +1,169 @@
+
+<<< setup
+
+ ! --------------------------------------------------- CP Optimizer 22.2.0.0 --
+ ! Minimization problem - 420 variables, 402 constraints
+ ! TimeLimit            = 600
+ ! LogPeriod            = 100,000,000
+ ! OptimalityTolerance  = 0
+ ! RelativeOptimalityTolerance = 0
+ ! Initial process time : 0.01s (0.01s extraction + 0.00s propagation)
+ !  . Log search space  : 3,457.5 (before), 3,457.5 (after)
+ !  . Memory usage      : 1.5 MB (before), 1.5 MB (after)
+ ! Using parallel search with 8 workers.
+ ! ----------------------------------------------------------------------------
+ !          Best Branches  Non-fixed    W       Branch decision
+                        0        420                 -
+ + New bound is 1,217
+ ! Using iterative diving.
+ *         2,236      801  0.06s        1      (gap is 45.57%)
+ *         2,209    1,601  0.06s        1      (gap is 44.91%)
+ *         2,145    2,401  0.06s        1      (gap is 43.26%)
+ *         2,141    3,201  0.06s        1      (gap is 43.16%)
+ *         2,121    3,201  0.06s        2      (gap is 42.62%)
+ *         2,067    1,600  0.06s        7      (gap is 41.12%)
+ *         2,054    4,824  0.06s        7      (gap is 40.75%)
+ *         2,001    9,343  0.06s        7      (gap is 39.18%)
+ *         1,998    7,242  0.10s        1      (gap is 39.09%)
+ *         1,976    8,168  0.10s        1      (gap is 38.41%)
+ *         1,961    8,915  0.16s        1      (gap is 37.94%)
+ *         1,949   10,292  0.16s        1      (gap is 37.56%)
+           1,949   10,951          1    1            -
+ + New bound is 1,508 (gap is 22.63%)
+ ! Using failure-directed search.
+ *         1,948   13,532  0.22s        2      (gap is 22.59%)
+ *         1,944   16,926  0.28s        2      (gap is 22.43%)
+ *         1,938   19,569  0.28s        4      (gap is 22.19%)
+ *         1,936   20,450  0.28s        4      (gap is 22.11%)
+ *         1,924   21,739  0.33s        2      (gap is 21.62%)
+ *         1,898   23,039  0.33s        4      (gap is 20.55%)
+ ! Time = 0.33s, Average fail depth = 207, Memory usage = 19.9 MB
+ ! Current bound is 1,508 (gap is 20.55%)
+ !          Best Branches  Non-fixed    W       Branch decision
+ *         1,895   24,225  0.39s        4      (gap is 20.42%)
+ *         1,891   25,065  0.39s        4      (gap is 20.25%)
+ *         1,888   25,998  0.39s        4      (gap is 20.13%)
+ *         1,881   26,817  0.39s        4      (gap is 19.83%)
+ *         1,874   27,804  0.39s        4      (gap is 19.53%)
+ *         1,867   28,346  0.44s        4      (gap is 19.23%)
+ *         1,865   30,901  0.45s        5      (gap is 19.14%)
+ *         1,862   32,573  0.51s        5      (gap is 19.01%)
+ *         1,861   36,226  0.57s        5      (gap is 18.97%)
+ *         1,860   36,655  0.57s        5      (gap is 18.92%)
+ *         1,858   40,067  0.57s        6      (gap is 18.84%)
+ *         1,850     322k  0.57s        7      (gap is 18.49%)
+ *         1,836   28,875  0.63s        1      (gap is 17.86%)
+ *         1,834   30,432  0.63s        1      (gap is 17.78%)
+ *         1,830   41,354  0.63s        5      (gap is 17.60%)
+ *         1,825   32,032  0.69s        1      (gap is 17.37%)
+ *         1,823   33,615  0.69s        1      (gap is 17.28%)
+ *         1,822   44,426  0.69s        5      (gap is 17.23%)
+ *         1,819   34,846  0.75s        1      (gap is 17.10%)
+ *         1,816   39,673  0.75s        2      (gap is 16.96%)
+ ! Time = 0.75s, Average fail depth = 173, Memory usage = 17.5 MB
+ ! Current bound is 1,508 (gap is 16.96%)
+ !          Best Branches  Non-fixed    W       Branch decision
+ *         1,815   40,824  0.75s        2      (gap is 16.91%)
+ *         1,811     465k  0.75s        8      (gap is 16.73%)
+ *         1,808   38,687  0.81s        1      (gap is 16.59%)
+ *         1,803   52,272  0.87s        5      (gap is 16.36%)
+ *         1,802   56,878  0.87s        6      (gap is 16.32%)
+ *         1,798     545k  0.87s        7      (gap is 16.13%)
+ *         1,797   73,036  1.07s        3      (gap is 16.08%)
+ *         1,796   74,313  1.07s        3      (gap is 16.04%)
+ *         1,794   74,885  1.07s        3      (gap is 15.94%)
+ *         1,793   68,331  1.07s        6      (gap is 15.90%)
+ *         1,788   53,644  1.14s        1      (gap is 15.66%)
+ *         1,787   55,808  1.20s        1      (gap is 15.61%)
+ *         1,786   56,773  1.20s        1      (gap is 15.57%)
+ *         1,781   61,231  1.33s        1      (gap is 15.33%)
+ *         1,779   61,685  1.33s        1      (gap is 15.23%)
+ *         1,777   63,132  1.33s        1      (gap is 15.14%)
+ *         1,776   64,060  1.33s        1      (gap is 15.09%)
+ *         1,774   89,305  1.51s        6      (gap is 14.99%)
+ *         1,771   89,734  1.51s        6      (gap is 14.85%)
+ *         1,770   76,072  1.58s        1      (gap is 14.80%)
+ ! Time = 1.58s, Average fail depth = 161, Memory usage = 17.6 MB
+ ! Current bound is 1,508 (gap is 14.80%)
+ !          Best Branches  Non-fixed    W       Branch decision
+ *         1,767   76,553  1.58s        1      (gap is 14.66%)
+ *         1,765   1,153k  1.58s        7      (gap is 14.56%)
+ *         1,762   1,154k  1.58s        8      (gap is 14.42%)
+ *         1,761   84,092  1.64s        2      (gap is 14.37%)
+ *         1,756   90,982  1.64s        5      (gap is 14.12%)
+ *         1,754   93,595  1.64s        6      (gap is 14.03%)
+ *         1,753   89,753  1.81s        2      (gap is 13.98%)
+ *         1,752   90,120  1.81s        2      (gap is 13.93%)
+ *         1,750   91,583  1.81s        2      (gap is 13.83%)
+ *         1,748     103k  1.88s        4      (gap is 13.73%)
+ *         1,747     112k  2.07s        4      (gap is 13.68%)
+ *         1,746     123k  2.50s        2      (gap is 13.63%)
+ *         1,744     138k  2.67s        4      (gap is 13.53%)
+ *         1,742     147k  2.79s        4      (gap is 13.43%)
+ *         1,741     137k  2.86s        2      (gap is 13.38%)
+ *         1,740     137k  2.86s        2      (gap is 13.33%)
+ *         1,734     139k  2.86s        2      (gap is 13.03%)
+ *         1,733     155k  3.01s        6      (gap is 12.98%)
+ *         1,732     156k  3.01s        6      (gap is 12.93%)
+ *         1,729     149k  3.08s        2      (gap is 12.78%)
+ ! Time = 3.08s, Average fail depth = 152, Memory usage = 17.8 MB
+ ! Current bound is 1,508 (gap is 12.78%)
+ !          Best Branches  Non-fixed    W       Branch decision
+ *         1,725     160k  3.31s        6      (gap is 12.58%)
+ *         1,724     181k  3.37s        4      (gap is 12.53%)
+ *         1,723     148k  16.20s       1      (gap is 12.48%)
+ *         1,722     794k  16.25s       2      (gap is 12.43%)
+ *         1,720  12,799k  16.25s       7      (gap is 12.33%)
+ *         1,719  12,821k  16.25s       8      (gap is 12.27%)
+ *         1,718     794k  16.32s       2      (gap is 12.22%)
+ *         1,714  12,890k  16.32s       7      (gap is 12.02%)
+ *         1,713     849k  16.62s       5      (gap is 11.97%)
+ *         1,710     877k  17.24s       5      (gap is 11.81%)
+ *         1,707     979k  17.29s       3      (gap is 11.66%)
+ *         1,706     851k  18.76s       2      (gap is 11.61%)
+ *         1,702   1,061k  18.84s       4      (gap is 11.40%)
+ *         1,700   1,062k  18.84s       4      (gap is 11.29%)
+ *         1,699   1,073k  18.90s       3      (gap is 11.24%)
+ *         1,693   1,074k  18.90s       3      (gap is 10.93%)
+ *         1,690     951k  18.98s       6      (gap is 10.77%)
+ *         1,689   1,082k  19.07s       3      (gap is 10.72%)
+ *         1,688   1,083k  19.07s       3      (gap is 10.66%)
+ *         1,687     863k  19.15s       2      (gap is 10.61%)
+ ! Time = 19.15s, Average fail depth = 121, Memory usage = 17.8 MB
+ ! Current bound is 1,508 (gap is 10.61%)
+ !          Best Branches  Non-fixed    W       Branch decision
+ *         1,685   1,252k  24.08s       6      (gap is 10.50%)
+ *         1,684   3,669k  71.90s       3      (gap is 10.45%)
+ *         1,683   3,670k  71.90s       3      (gap is 10.40%)
+ *         1,679   1,420k  72.91s       1      (gap is 10.18%)
+ *         1,677   1,421k  72.91s       1      (gap is 10.08%)
+ *         1,676   1,421k  72.91s       1      (gap is 10.02%)
+ *         1,675   3,702k  76.09s       5      (gap is 9.97%)
+ *         1,674   3,702k  76.09s       5      (gap is 9.92%)
+ *         1,671   3,548k  76.15s       2      (gap is 9.75%)
+ *         1,669   3,956k  76.15s       4      (gap is 9.65%)
+ *         1,666   3,956k  76.15s       4      (gap is 9.48%)
+ *         1,662   3,704k  76.20s       5      (gap is 9.27%)
+ *         1,661   3,886k  76.92s       3      (gap is 9.21%)
+ *         1,660  10,438k  215.88s      6      (gap is 9.16%)
+ *         1,658  10,438k  215.88s      6      (gap is 9.05%)
+ *         1,657  10,439k  215.88s      6      (gap is 8.99%)
+ *         1,656  10,439k  215.88s      6      (gap is 8.94%)
+ ! ----------------------------------------------------------------------------
+ ! Search terminated by limit, 115 solutions found.
+ ! Best objective         : 1,656 (gap is 8.94%)
+ ! Best bound             : 1,508
+ ! ----------------------------------------------------------------------------
+ ! Number of branches     : 1,101,745,265
+ ! Number of fails        : 45,563,443
+ ! Total memory usage     : 21.2 MB (20.7 MB CP Optimizer + 0.5 MB Concert)
+ ! Time spent in solve    : 600.02s (600.02s engine + 0.01s extraction)
+ ! Search speed (br. / s) : 1,836,202.3
+ ! ----------------------------------------------------------------------------
+main returns 0
+
+<<< main
+
+
+<<< done
+

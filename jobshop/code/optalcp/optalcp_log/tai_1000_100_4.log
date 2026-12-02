@@ -1,0 +1,259 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: tai_1000_100_4
+   0 integer variables, 100000 interval variables, 99100 constraints, 22.9MB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 100000 interval variables, 99100 constraints, 19.5MB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Large                          (auto: >= 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 3           (preset: Large)
+   noOverlapTransitionPropagationLevel = 3 (preset: Large)
+   cumulPropagationLevel = 2               (preset: Large)
+   lnsMode = Focused                       (preset: Large)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:01 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:01 ↑ Lower bound 59281 Worker 3
+   00:01 ↑ Lower bound 59282 Worker 0
+   00:01 ↑ Lower bound 59284 Worker 0
+   00:01 ↑ Lower bound 59287 Worker 0
+   00:01 ↑ Lower bound 59292 Worker 0
+   00:01 ↑ Lower bound 59301 Worker 0
+   00:01 ↑ Lower bound 59318 Worker 0
+   00:01 ↑ Lower bound 59351 Worker 0
+   00:01 ↑ Lower bound 59416 Worker 0
+   00:01 ↑ Lower bound 59545 Worker 0
+   00:01 ↑ Lower bound 59802 Worker 0
+   00:01 ↑ Lower bound 60315 Worker 0
+   00:01 ↑ Lower bound 61340 Worker 0
+   00:01 ↑ Lower bound 63389 Worker 0
+   00:01 ↑ Lower bound 67486 Worker 0
+   00:01 ↑ Lower bound 75679 Worker 0
+   00:01 ↑ Lower bound 92064 Worker 0
+   00:01 ↑ Lower bound 124833 Worker 0
+   00:01 ↑ Lower bound 190370 Worker 0
+   00:01 ↑ Lower bound 321443 Worker 0
+   00:01 ↑ Lower bound 452515 Worker 0
+   00:01 ↑ Lower bound 518051 Worker 0
+   00:01 ↑ Lower bound 522147 Worker 0
+   00:01 ↑ Lower bound 524195 Worker 0
+   00:02 ↑ Lower bound 524259 Worker 0
+   00:02 ↑ Lower bound 524267 Worker 0
+   00:02 ↑ Lower bound 524271 Worker 0
+   00:06 ↓ Solution 536735 Worker 1: LNS
+   00:13 ↓ Solution 536375 Worker 0: LNS
+   01:07 ↓ Solution 536374 Worker 1: LNS
+   01:54 ↓ Solution 536372 Worker 1: LNS
+   01:55 ↓ Solution 536369 Worker 0: LNS
+   02:03 ↓ Solution 536364 Worker 0: LNS
+   02:16 ↓ Solution 536363 Worker 1: LNS
+   02:16 ↓ Solution 536362 Worker 1: LNS
+   02:19 ↓ Solution 536361 Worker 0: LNS
+   02:23 ↓ Solution 536360 Worker 0: LNS
+   02:35 ↓ Solution 536359 Worker 1: LNS
+   02:36 ↓ Solution 536358 Worker 1: LNS
+   02:37 ↓ Solution 536355 Worker 1: LNS
+   02:39 ↓ Solution 536345 Worker 0: LNS
+   02:41 ↓ Solution 536340 Worker 1: LNS
+   02:47 ↓ Solution 536338 Worker 0: LNS
+   03:04 ↓ Solution 536336 Worker 0: LNS
+   03:05 ↓ Solution 536335 Worker 0: LNS
+   03:06 ↓ Solution 536332 Worker 0: LNS
+   03:09 ↓ Solution 536331 Worker 0: LNS
+   03:11 ↓ Solution 536330 Worker 0: LNS
+   03:15 ↓ Solution 536326 Worker 1: LNS
+   03:18 ↓ Solution 536325 Worker 1: LNS
+   03:19 ↓ Solution 536324 Worker 0: LNS
+   03:20 ↓ Solution 536322 Worker 1: LNS
+   03:20 ↓ Solution 536321 Worker 1: LNS
+   03:22 ↓ Solution 536320 Worker 0: LNS
+   03:22 ↓ Solution 536319 Worker 0: LNS
+   03:26 ↓ Solution 536318 Worker 0: LNS
+   03:27 ↓ Solution 536316 Worker 0: LNS
+   03:50 ↓ Solution 536313 Worker 1: LNS
+   03:50 ↓ Solution 536312 Worker 1: LNS
+   03:53 ↓ Solution 536296 Worker 0: LNS
+   03:54 ↓ Solution 536292 Worker 0: LNS
+   03:58 ↓ Solution 536291 Worker 1: LNS
+   03:59 ↓ Solution 536289 Worker 1: LNS
+   04:05 ↓ Solution 536288 Worker 1: LNS
+   04:13 ↓ Solution 536287 Worker 1: LNS
+   04:15 ↓ Solution 536286 Worker 1: LNS
+   04:18 ↓ Solution 536285 Worker 1: LNS
+   04:23 ↓ Solution 536284 Worker 1: LNS
+   04:46 ↓ Solution 536280 Worker 1: LNS
+   04:51 ↓ Solution 536279 Worker 0: LNS
+   04:52 ↓ Solution 536277 Worker 1: LNS
+   04:52 ↓ Solution 536276 Worker 0: LNS
+   04:55 ↓ Solution 536222 Worker 1: LNS
+   04:56 ↓ Solution 536209 Worker 1: LNS
+   04:58 ↓ Solution 536207 Worker 0: LNS
+   05:01 ↓ Solution 536202 Worker 1: LNS
+   05:02 ↓ Solution 536201 Worker 0: LNS
+   05:03 ↓ Solution 536199 Worker 1: LNS
+   05:04 ↓ Solution 536195 Worker 1: LNS
+   05:13 ↓ Solution 536193 Worker 1: LNS
+   05:16 ↓ Solution 536192 Worker 0: LNS
+   05:17 ↓ Solution 536190 Worker 0: LNS
+   05:20 ↓ Solution 536187 Worker 1: LNS
+   05:22 ↓ Solution 536186 Worker 0: LNS
+   05:24 ↓ Solution 536183 Worker 0: LNS
+   05:24 ↓ Solution 536182 Worker 0: LNS
+   05:26 ↓ Solution 536178 Worker 0: LNS
+   05:26 ↓ Solution 536177 Worker 0: LNS
+   05:27 ↓ Solution 536173 Worker 0: LNS
+   05:27 ↓ Solution 536165 Worker 1: LNS
+   05:28 ↓ Solution 536164 Worker 1: LNS
+   05:31 ↓ Solution 536163 Worker 0: LNS
+   05:32 ↓ Solution 536161 Worker 0: LNS
+   05:32 ↓ Solution 536157 Worker 0: LNS
+   05:33 ↓ Solution 536154 Worker 0: LNS
+   05:34 ↓ Solution 536153 Worker 0: LNS
+   05:38 ↓ Solution 536150 Worker 0: LNS
+   05:40 ↓ Solution 536149 Worker 0: LNS
+   05:43 ↓ Solution 536148 Worker 1: LNS
+   05:43 ↓ Solution 536147 Worker 1: LNS
+   05:47 ↓ Solution 536143 Worker 0: LNS
+   05:49 ↓ Solution 536142 Worker 0: LNS
+   05:49 ↓ Solution 536139 Worker 1: LNS
+   05:51 ↓ Solution 536138 Worker 1: LNS
+   05:52 ↓ Solution 536136 Worker 0: LNS
+   05:53 ↓ Solution 536135 Worker 0: LNS
+   05:54 ↓ Solution 536134 Worker 0: LNS
+   05:55 ↓ Solution 536132 Worker 0: LNS
+   05:55 ↓ Solution 536129 Worker 0: LNS
+   05:57 ↓ Solution 536127 Worker 0: LNS
+   05:60 ↓ Solution 536125 Worker 1: LNS
+   06:01 ↓ Solution 536123 Worker 1: LNS
+   06:04 ↓ Solution 536122 Worker 0: LNS
+   06:05 ↓ Solution 536121 Worker 1: LNS
+   06:06 ↓ Solution 536120 Worker 1: LNS
+   06:14 ↓ Solution 536119 Worker 0: LNS
+   06:22 ↓ Solution 536114 Worker 0: LNS
+   06:23 ↓ Solution 536105 Worker 0: LNS
+   06:23 ↓ Solution 536104 Worker 0: LNS
+   06:28 ↓ Solution 536103 Worker 0: LNS
+   06:33 ↓ Solution 536102 Worker 0: LNS
+   06:35 ↓ Solution 536096 Worker 0: LNS
+   06:37 ↓ Solution 536094 Worker 1: LNS
+   06:37 ↓ Solution 536093 Worker 1: LNS
+   06:40 ↓ Solution 536092 Worker 0: LNS
+   06:41 ↓ Solution 536089 Worker 0: LNS
+   06:41 ↓ Solution 536077 Worker 0: LNS
+   06:43 ↓ Solution 536076 Worker 1: LNS
+   06:45 ↓ Solution 536074 Worker 0: LNS
+   06:46 ↓ Solution 536073 Worker 0: LNS
+   06:54 ↓ Solution 536072 Worker 0: LNS
+   06:54 ↓ Solution 536071 Worker 1: LNS
+   07:02 ↓ Solution 536070 Worker 0: LNS
+   07:04 ↓ Solution 536069 Worker 0: LNS
+   07:05 ↓ Solution 536068 Worker 1: LNS
+   07:06 ↓ Solution 536066 Worker 1: LNS
+   07:07 ↓ Solution 536065 Worker 0: LNS
+   07:08 ↓ Solution 536062 Worker 0: LNS
+   07:09 ↓ Solution 536061 Worker 0: LNS
+   07:10 ↓ Solution 536060 Worker 1: LNS
+   07:12 ↓ Solution 536054 Worker 0: LNS
+   07:15 ↓ Solution 536052 Worker 0: LNS
+   07:16 ↓ Solution 536050 Worker 1: LNS
+   07:18 ↓ Solution 536046 Worker 0: LNS
+   07:19 ↓ Solution 536045 Worker 0: LNS
+   07:22 ↓ Solution 536044 Worker 0: LNS
+   07:32 ↓ Solution 536043 Worker 1: LNS
+   07:34 ↓ Solution 536042 Worker 0: LNS
+   07:35 ↓ Solution 536041 Worker 0: LNS
+   07:36 ↓ Solution 536039 Worker 1: LNS
+   07:39 ↓ Solution 536038 Worker 0: LNS
+   07:40 ↓ Solution 536037 Worker 0: LNS
+   07:41 ↓ Solution 536034 Worker 0: LNS
+   07:48 ↓ Solution 536032 Worker 1: LNS
+   07:49 ↓ Solution 536027 Worker 0: LNS
+   07:51 ↓ Solution 536025 Worker 0: LNS
+   07:51 ↓ Solution 536023 Worker 0: LNS
+   08:01 ↓ Solution 536022 Worker 1: LNS
+   08:04 ↓ Solution 536021 Worker 0: LNS
+   08:05 ↓ Solution 536020 Worker 1: LNS
+   08:06 ↓ Solution 536019 Worker 1: LNS
+   08:07 ↓ Solution 536018 Worker 1: LNS
+   08:08 ↓ Solution 536017 Worker 1: LNS
+   08:09 ↓ Solution 536016 Worker 1: LNS
+   08:14 ↓ Solution 536012 Worker 1: LNS
+   08:22 ↓ Solution 536010 Worker 1: LNS
+   08:23 ↓ Solution 536009 Worker 1: LNS
+   08:37 ↓ Solution 536006 Worker 1: LNS
+   08:37 ↓ Solution 536005 Worker 1: LNS
+   08:41 ↓ Solution 536004 Worker 1: LNS
+   08:43 ↓ Solution 535958 Worker 1: LNS
+   08:44 ↓ Solution 535956 Worker 1: LNS
+   08:45 ↓ Solution 535952 Worker 1: LNS
+   08:46 ↓ Solution 535950 Worker 1: LNS
+   08:47 ↓ Solution 535949 Worker 1: LNS
+   08:48 ↓ Solution 535947 Worker 0: LNS
+   08:48 ↓ Solution 535943 Worker 0: LNS
+   08:49 ↓ Solution 535940 Worker 0: LNS
+   08:50 ↓ Solution 535937 Worker 1: LNS
+   08:50 ↓ Solution 535936 Worker 0: LNS
+   08:51 ↓ Solution 535934 Worker 0: LNS
+   08:52 ↓ Solution 535927 Worker 0: LNS
+   08:53 ↓ Solution 535923 Worker 0: LNS
+   08:54 ↓ Solution 535903 Worker 0: LNS
+   08:54 ↓ Solution 535901 Worker 0: LNS
+   08:55 ↓ Solution 535898 Worker 0: LNS
+   08:56 ↓ Solution 535897 Worker 0: LNS
+   08:56 ↓ Solution 535895 Worker 0: LNS
+   08:57 ↓ Solution 535894 Worker 1: LNS
+   08:57 ↓ Solution 535881 Worker 0: LNS
+   08:58 ↓ Solution 535827 Worker 0: LNS
+   08:58 ↓ Solution 535824 Worker 1: LNS
+   08:59 ↓ Solution 535823 Worker 1: LNS
+   09:00 ↓ Solution 535822 Worker 1: LNS
+   09:03 ↓ Solution 535821 Worker 1: LNS
+   09:04 ↓ Solution 535820 Worker 0: LNS
+   09:04 ↓ Solution 535817 Worker 1: LNS
+   09:05 ↓ Solution 535815 Worker 1: LNS
+   09:06 ↓ Solution 535814 Worker 1: LNS
+   09:07 ↓ Solution 535812 Worker 0: LNS
+   09:07 ↓ Solution 535810 Worker 1: LNS
+   09:08 ↓ Solution 535806 Worker 1: LNS
+   09:11 ↓ Solution 535801 Worker 1: LNS
+   09:13 ↓ Solution 535800 Worker 1: LNS
+   09:14 ↓ Solution 535798 Worker 1: LNS
+   09:15 ↓ Solution 535796 Worker 1: LNS
+   09:15 ↓ Solution 535794 Worker 0: LNS
+   09:20 ↓ Solution 535793 Worker 1: LNS
+   09:20 ↓ Solution 535792 Worker 0: LNS
+   09:23 ↓ Solution 535791 Worker 1: LNS
+   09:24 ↓ Solution 535789 Worker 1: LNS
+   09:27 ↓ Solution 535787 Worker 0: LNS
+   09:28 ↓ Solution 535784 Worker 0: LNS
+   09:30 ↓ Solution 535780 Worker 0: LNS
+   09:33 ↓ Solution 535776 Worker 0: LNS
+   09:36 ↓ Solution 535772 Worker 1: LNS
+   09:36 ↓ Solution 535771 Worker 1: LNS
+   09:38 ↓ Solution 535769 Worker 0: LNS
+   09:42 ↓ Solution 535767 Worker 1: LNS
+   09:45 ↓ Solution 535766 Worker 0: LNS
+   09:46 ↓ Solution 535765 Worker 1: LNS
+   09:56 ↓ Solution 535764 Worker 0: LNS
+   10:00 Time limit reached (600 seconds).
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 535764
+       Lower bound: 524271
+         Solutions: 195
+         LNS steps: 2003 (3.34 per second)
+          Restarts: 15 (0.02 per second)
+          Branches: 23460035 (39095.67 per second)
+             Fails: 1067109 (1778.32 per second)
+    Total duration: 10:00.07
+            Memory: 1.31GB
+────────────────────────────────────────────────────────────────────────────────
+tai_1000_100_4: lb=524271 ub=535764 duration=600.0674078s

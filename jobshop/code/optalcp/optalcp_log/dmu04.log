@@ -1,0 +1,156 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dmu04
+   0 integer variables, 300 interval variables, 295 constraints, 82.3kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 300 interval variables, 295 constraints, 69.5kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 1908 Worker 2
+   00:00 ↑ Lower bound 1909 Worker 0
+   00:00 ↑ Lower bound 1911 Worker 0
+   00:00 ↑ Lower bound 1914 Worker 0
+   00:00 ↑ Lower bound 1919 Worker 0
+   00:00 ↑ Lower bound 1928 Worker 0
+   00:00 ↑ Lower bound 1945 Worker 0
+   00:00 ↑ Lower bound 1978 Worker 0
+   00:00 ↑ Lower bound 2043 Worker 0
+   00:00 ↑ Lower bound 2172 Worker 0
+   00:00 ↑ Lower bound 2429 Worker 0
+   00:00 ↑ Lower bound 2493 Worker 0
+   00:00 ↑ Lower bound 2509 Worker 0
+   00:00 ↑ Lower bound 2513 Worker 0
+   00:00 ↓ Solution 4246 Worker 0: LNS
+   00:00 ↓ Solution 3111 Worker 1: LNS
+   00:00 ↓ Solution 3109 Worker 2: FDS
+   00:00 ↓ Solution 3107 Worker 2: FDS
+   00:00 ↓ Solution 3080 Worker 1: LNS
+   00:00 ↓ Solution 3078 Worker 1: LNS
+   00:00 ↓ Solution 3065 Worker 1: LNS
+   00:00 ↓ Solution 3064 Worker 1: LNS
+   00:00 ↓ Solution 3060 Worker 1: LNS
+   00:00 ↓ Solution 3059 Worker 1: LNS
+   00:00 ↓ Solution 3055 Worker 1: LNS
+   00:00 ↓ Solution 3051 Worker 0: LNS
+   00:00 ↓ Solution 3048 Worker 0: LNS
+   00:00 ↓ Solution 3047 Worker 1: LNS
+   00:00 ↓ Solution 3044 Worker 1: LNS
+   00:00 ↓ Solution 3036 Worker 2: FDS
+   00:00 ↓ Solution 3035 Worker 2: FDS
+   00:00 ↓ Solution 3022 Worker 1: LNS
+   00:00 ↓ Solution 3018 Worker 1: LNS
+   00:00 ↓ Solution 3002 Worker 0: LNS
+   00:00 ↓ Solution 2997 Worker 0: LNS
+   00:00 ↓ Solution 2996 Worker 0: LNS
+   00:00 ↓ Solution 2992 Worker 1: LNS
+   00:00 ↓ Solution 2988 Worker 1: LNS
+   00:00 ↓ Solution 2987 Worker 1: LNS
+   00:00 ↓ Solution 2986 Worker 1: LNS
+   00:00 ↓ Solution 2984 Worker 1: LNS
+   00:00 ↓ Solution 2982 Worker 1: LNS
+   00:00 ↓ Solution 2971 Worker 1: LNS
+   00:00 ↓ Solution 2956 Worker 1: LNS
+   00:00 ↓ Solution 2955 Worker 1: LNS
+   00:00 ↓ Solution 2934 Worker 1: LNS
+   00:00 ↓ Solution 2933 Worker 1: LNS
+   00:00 ↓ Solution 2932 Worker 1: LNS
+   00:00 ↓ Solution 2924 Worker 0: LNS
+   00:00 ↓ Solution 2918 Worker 1: LNS
+   00:00 ↓ Solution 2913 Worker 1: LNS
+   00:00 ↓ Solution 2910 Worker 1: LNS
+   00:00 ↓ Solution 2901 Worker 0: LNS
+   00:00 ↓ Solution 2898 Worker 1: LNS
+   00:00 ↓ Solution 2885 Worker 1: LNS
+   00:00 ↓ Solution 2872 Worker 0: LNS
+   00:00 ↓ Solution 2865 Worker 1: LNS
+   00:00 ↓ Solution 2863 Worker 1: LNS
+   00:00 ↓ Solution 2852 Worker 1: LNS
+   00:00 ↓ Solution 2850 Worker 0: LNS
+   00:00 ↓ Solution 2848 Worker 1: LNS
+   00:00 ↓ Solution 2846 Worker 0: LNS
+   00:00 ↓ Solution 2836 Worker 1: LNS
+   00:00 ↓ Solution 2832 Worker 1: LNS
+   00:00 ↓ Solution 2831 Worker 0: LNS
+   00:00 ↓ Solution 2825 Worker 0: LNS
+   00:00 ↓ Solution 2818 Worker 1: LNS
+   00:00 ↓ Solution 2817 Worker 0: LNS
+   00:00 ↓ Solution 2815 Worker 0: LNS
+   00:00 ↓ Solution 2814 Worker 0: LNS
+   00:00 ↓ Solution 2811 Worker 1: LNS
+   00:00 ↓ Solution 2809 Worker 1: LNS
+   00:00 ↓ Solution 2804 Worker 0: LNS
+   00:00 ↓ Solution 2803 Worker 1: LNS
+   00:00 ↓ Solution 2792 Worker 0: LNS
+   00:00 ↓ Solution 2790 Worker 1: LNS
+   00:00 ↓ Solution 2788 Worker 1: LNS
+   00:01 ↓ Solution 2785 Worker 0: LNS
+   00:01 ↓ Solution 2784 Worker 0: LNS
+   00:01 ↓ Solution 2781 Worker 1: LNS
+   00:01 ↓ Solution 2768 Worker 1: LNS
+   00:01 ↓ Solution 2767 Worker 0: LNS
+   00:01 ↓ Solution 2765 Worker 0: LNS
+   00:01 ↓ Solution 2763 Worker 1: LNS
+   00:01 ↓ Solution 2760 Worker 1: LNS
+   00:01 ↓ Solution 2759 Worker 0: LNS
+   00:01 ↓ Solution 2758 Worker 0: LNS
+   00:01 ↓ Solution 2756 Worker 0: LNS
+   00:01 ↓ Solution 2754 Worker 0: LNS
+   00:01 ↓ Solution 2752 Worker 0: LNS
+   00:01 ↓ Solution 2747 Worker 0: LNS
+   00:01 ↓ Solution 2745 Worker 0: LNS
+   00:01 ↓ Solution 2738 Worker 0: LNS
+   00:01 ↓ Solution 2731 Worker 1: LNS
+   00:01 ↓ Solution 2730 Worker 1: LNS
+   00:01 ↑ Lower bound 2531 Worker 3
+   00:03 ↓ Solution 2729 Worker 1: LNS
+   00:03 ↓ Solution 2728 Worker 1: LNS
+   00:03 ↓ Solution 2727 Worker 1: LNS
+   00:08 ↑ Lower bound 2551 Worker 3
+   00:09 ↓ Solution 2719 Worker 1: LNS
+   00:09 ↓ Solution 2718 Worker 1: LNS
+   00:09 ↓ Solution 2713 Worker 1: LNS
+   00:09 ↓ Solution 2710 Worker 1: LNS
+   00:11 ↓ Solution 2708 Worker 0: LNS
+   00:11 ↓ Solution 2705 Worker 1: LNS
+   00:13 ↑ Lower bound 2563 Worker 3
+   00:22 ↑ Lower bound 2565 Worker 3
+   01:09 ↓ Solution 2700 Worker 0: LNS
+   01:09 ↓ Solution 2695 Worker 1: LNS
+   01:59 ↑ Lower bound 2580 Worker 3
+   02:28 ↑ Lower bound 2587 Worker 3
+   02:28 ↓ Solution 2694 Worker 1: LNS
+   02:28 ↓ Solution 2692 Worker 1: LNS
+   02:28 ↓ Solution 2691 Worker 1: LNS
+   03:39 ↓ Solution 2686 Worker 0: LNS
+   04:51 ↑ Lower bound 2597 Worker 3
+   04:54 ↓ Solution 2683 Worker 1: LNS
+   05:14 ↑ Lower bound 2598 Worker 3
+   10:00 Time limit reached (600 seconds).
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 2683
+       Lower bound: 2598
+         Solutions: 97
+         LNS steps: 1407513 (2345.69 per second)
+          Restarts: 355 (0.59 per second)
+          Branches: 266547933 (444215.67 per second)
+             Fails: 93986609 (156633.46 per second)
+    Total duration: 10:00.04
+            Memory: 51.1MB
+────────────────────────────────────────────────────────────────────────────────
+dmu04: lb=2598 ub=2683 duration=600.0417198s

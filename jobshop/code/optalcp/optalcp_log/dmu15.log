@@ -1,0 +1,290 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dmu15
+   0 integer variables, 450 interval variables, 435 constraints, 118kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 450 interval variables, 435 constraints, 98.1kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 1945 Worker 1
+   00:00 ↑ Lower bound 1946 Worker 0
+   00:00 ↑ Lower bound 1948 Worker 0
+   00:00 ↑ Lower bound 1951 Worker 0
+   00:00 ↑ Lower bound 1956 Worker 0
+   00:00 ↑ Lower bound 1965 Worker 0
+   00:00 ↑ Lower bound 1982 Worker 0
+   00:00 ↑ Lower bound 2015 Worker 0
+   00:00 ↑ Lower bound 2080 Worker 0
+   00:00 ↑ Lower bound 2209 Worker 0
+   00:00 ↑ Lower bound 2466 Worker 0
+   00:00 ↑ Lower bound 2979 Worker 0
+   00:00 ↑ Lower bound 3235 Worker 0
+   00:00 ↑ Lower bound 3299 Worker 0
+   00:00 ↑ Lower bound 3331 Worker 0
+   00:00 ↑ Lower bound 3339 Worker 0
+   00:00 ↑ Lower bound 3343 Worker 0
+   00:00 ↓ Solution 4611 Worker 0: LNS
+   00:00 ↓ Solution 4252 Worker 1: LNS
+   00:00 ↓ Solution 4217 Worker 1: LNS
+   00:00 ↓ Solution 4199 Worker 2: FDS
+   00:00 ↓ Solution 4197 Worker 0: LNS
+   00:00 ↓ Solution 4187 Worker 0: LNS
+   00:00 ↓ Solution 4182 Worker 2: FDS
+   00:00 ↓ Solution 4173 Worker 2: FDS
+   00:00 ↓ Solution 4172 Worker 2: FDS
+   00:00 ↓ Solution 4155 Worker 1: LNS
+   00:00 ↓ Solution 4127 Worker 1: LNS
+   00:00 ↓ Solution 4121 Worker 1: LNS
+   00:00 ↓ Solution 4112 Worker 1: LNS
+   00:00 ↓ Solution 4109 Worker 1: LNS
+   00:00 ↓ Solution 4067 Worker 0: LNS
+   00:00 ↓ Solution 4060 Worker 1: LNS
+   00:00 ↓ Solution 4025 Worker 1: LNS
+   00:00 ↓ Solution 4013 Worker 1: LNS
+   00:00 ↓ Solution 4012 Worker 1: LNS
+   00:00 ↓ Solution 4011 Worker 1: LNS
+   00:00 ↓ Solution 4008 Worker 0: LNS
+   00:00 ↓ Solution 4006 Worker 0: LNS
+   00:00 ↓ Solution 4005 Worker 1: LNS
+   00:00 ↓ Solution 3970 Worker 1: LNS
+   00:00 ↓ Solution 3968 Worker 1: LNS
+   00:00 ↓ Solution 3967 Worker 1: LNS
+   00:00 ↓ Solution 3954 Worker 1: LNS
+   00:00 ↓ Solution 3952 Worker 1: LNS
+   00:00 ↓ Solution 3951 Worker 0: LNS
+   00:00 ↓ Solution 3946 Worker 0: LNS
+   00:00 ↓ Solution 3945 Worker 0: LNS
+   00:00 ↓ Solution 3935 Worker 2: FDS
+   00:00 ↓ Solution 3931 Worker 1: LNS
+   00:00 ↓ Solution 3929 Worker 1: LNS
+   00:00 ↓ Solution 3922 Worker 2: FDS
+   00:00 ↓ Solution 3914 Worker 1: LNS
+   00:00 ↓ Solution 3911 Worker 0: LNS
+   00:00 ↓ Solution 3896 Worker 0: LNS
+   00:00 ↓ Solution 3892 Worker 0: LNS
+   00:00 ↓ Solution 3888 Worker 1: LNS
+   00:01 ↓ Solution 3875 Worker 0: LNS
+   00:01 ↓ Solution 3865 Worker 0: LNS
+   00:01 ↓ Solution 3857 Worker 0: LNS
+   00:01 ↓ Solution 3856 Worker 0: LNS
+   00:01 ↓ Solution 3852 Worker 0: LNS
+   00:01 ↓ Solution 3849 Worker 1: LNS
+   00:01 ↓ Solution 3847 Worker 0: LNS
+   00:01 ↓ Solution 3831 Worker 1: LNS
+   00:01 ↓ Solution 3828 Worker 1: LNS
+   00:01 ↓ Solution 3827 Worker 1: LNS
+   00:01 ↓ Solution 3825 Worker 1: LNS
+   00:01 ↓ Solution 3822 Worker 0: LNS
+   00:01 ↓ Solution 3821 Worker 0: LNS
+   00:01 ↓ Solution 3820 Worker 1: LNS
+   00:01 ↓ Solution 3818 Worker 1: LNS
+   00:01 ↓ Solution 3811 Worker 1: LNS
+   00:01 ↓ Solution 3794 Worker 1: LNS
+   00:01 ↓ Solution 3778 Worker 1: LNS
+   00:01 ↓ Solution 3776 Worker 0: LNS
+   00:01 ↓ Solution 3768 Worker 1: LNS
+   00:01 ↓ Solution 3761 Worker 0: LNS
+   00:01 ↓ Solution 3758 Worker 0: LNS
+   00:01 ↓ Solution 3756 Worker 1: LNS
+   00:01 ↓ Solution 3755 Worker 1: LNS
+   00:01 ↓ Solution 3744 Worker 1: LNS
+   00:01 ↓ Solution 3743 Worker 1: LNS
+   00:01 ↓ Solution 3742 Worker 0: LNS
+   00:01 ↓ Solution 3740 Worker 0: LNS
+   00:01 ↓ Solution 3736 Worker 0: LNS
+   00:01 ↓ Solution 3734 Worker 0: LNS
+   00:01 ↓ Solution 3732 Worker 0: LNS
+   00:01 ↓ Solution 3729 Worker 0: LNS
+   00:01 ↓ Solution 3727 Worker 1: LNS
+   00:01 ↓ Solution 3726 Worker 0: LNS
+   00:01 ↓ Solution 3721 Worker 0: LNS
+   00:01 ↓ Solution 3720 Worker 0: LNS
+   00:01 ↓ Solution 3717 Worker 0: LNS
+   00:01 ↓ Solution 3716 Worker 0: LNS
+   00:01 ↓ Solution 3708 Worker 0: LNS
+   00:01 ↓ Solution 3707 Worker 1: LNS
+   00:01 ↓ Solution 3701 Worker 1: LNS
+   00:01 ↓ Solution 3700 Worker 1: LNS
+   00:01 ↓ Solution 3698 Worker 1: LNS
+   00:01 ↓ Solution 3695 Worker 1: LNS
+   00:01 ↓ Solution 3689 Worker 1: LNS
+   00:01 ↓ Solution 3684 Worker 0: LNS
+   00:01 ↓ Solution 3683 Worker 0: LNS
+   00:01 ↓ Solution 3682 Worker 1: LNS
+   00:01 ↓ Solution 3681 Worker 1: LNS
+   00:01 ↓ Solution 3672 Worker 1: LNS
+   00:01 ↓ Solution 3671 Worker 0: LNS
+   00:01 ↓ Solution 3670 Worker 0: LNS
+   00:01 ↓ Solution 3668 Worker 0: LNS
+   00:01 ↓ Solution 3667 Worker 0: LNS
+   00:01 ↓ Solution 3662 Worker 1: LNS
+   00:01 ↓ Solution 3659 Worker 1: LNS
+   00:01 ↓ Solution 3658 Worker 0: LNS
+   00:01 ↓ Solution 3653 Worker 0: LNS
+   00:01 ↓ Solution 3651 Worker 0: LNS
+   00:01 ↓ Solution 3650 Worker 0: LNS
+   00:01 ↓ Solution 3647 Worker 0: LNS
+   00:01 ↓ Solution 3645 Worker 0: LNS
+   00:01 ↓ Solution 3642 Worker 0: LNS
+   00:01 ↓ Solution 3631 Worker 0: LNS
+   00:01 ↓ Solution 3629 Worker 0: LNS
+   00:01 ↓ Solution 3628 Worker 0: LNS
+   00:01 ↓ Solution 3626 Worker 1: LNS
+   00:01 ↓ Solution 3621 Worker 0: LNS
+   00:01 ↓ Solution 3620 Worker 0: LNS
+   00:01 ↓ Solution 3619 Worker 0: LNS
+   00:01 ↓ Solution 3618 Worker 1: LNS
+   00:01 ↓ Solution 3611 Worker 1: LNS
+   00:01 ↓ Solution 3609 Worker 1: LNS
+   00:01 ↓ Solution 3606 Worker 1: LNS
+   00:01 ↓ Solution 3605 Worker 1: LNS
+   00:01 ↓ Solution 3604 Worker 1: LNS
+   00:01 ↓ Solution 3603 Worker 1: LNS
+   00:01 ↓ Solution 3594 Worker 1: LNS
+   00:01 ↓ Solution 3590 Worker 0: LNS
+   00:01 ↓ Solution 3588 Worker 1: LNS
+   00:01 ↓ Solution 3586 Worker 1: LNS
+   00:01 ↓ Solution 3585 Worker 1: LNS
+   00:01 ↓ Solution 3583 Worker 1: LNS
+   00:01 ↓ Solution 3581 Worker 0: LNS
+   00:01 ↓ Solution 3578 Worker 1: LNS
+   00:01 ↓ Solution 3577 Worker 0: LNS
+   00:01 ↓ Solution 3576 Worker 1: LNS
+   00:01 ↓ Solution 3572 Worker 0: LNS
+   00:01 ↓ Solution 3563 Worker 1: LNS
+   00:01 ↓ Solution 3557 Worker 0: LNS
+   00:01 ↓ Solution 3556 Worker 0: LNS
+   00:01 ↓ Solution 3555 Worker 1: LNS
+   00:01 ↓ Solution 3553 Worker 1: LNS
+   00:01 ↓ Solution 3552 Worker 1: LNS
+   00:01 ↓ Solution 3544 Worker 1: LNS
+   00:01 ↓ Solution 3543 Worker 0: LNS
+   00:01 ↓ Solution 3542 Worker 0: LNS
+   00:01 ↓ Solution 3541 Worker 1: LNS
+   00:01 ↓ Solution 3539 Worker 1: LNS
+   00:01 ↓ Solution 3535 Worker 0: LNS
+   00:01 ↓ Solution 3534 Worker 1: LNS
+   00:01 ↓ Solution 3529 Worker 0: LNS
+   00:01 ↓ Solution 3528 Worker 0: LNS
+   00:01 ↓ Solution 3522 Worker 0: LNS
+   00:01 ↓ Solution 3520 Worker 0: LNS
+   00:01 ↓ Solution 3515 Worker 0: LNS
+   00:01 ↓ Solution 3513 Worker 0: LNS
+   00:01 ↓ Solution 3512 Worker 1: LNS
+   00:01 ↓ Solution 3511 Worker 0: LNS
+   00:01 ↓ Solution 3508 Worker 0: LNS
+   00:01 ↓ Solution 3506 Worker 1: LNS
+   00:01 ↓ Solution 3504 Worker 0: LNS
+   00:01 ↓ Solution 3500 Worker 1: LNS
+   00:01 ↓ Solution 3499 Worker 1: LNS
+   00:01 ↓ Solution 3495 Worker 0: LNS
+   00:01 ↓ Solution 3494 Worker 0: LNS
+   00:01 ↓ Solution 3493 Worker 0: LNS
+   00:01 ↓ Solution 3490 Worker 0: LNS
+   00:01 ↓ Solution 3487 Worker 1: LNS
+   00:02 ↓ Solution 3483 Worker 1: LNS
+   00:02 ↓ Solution 3482 Worker 1: LNS
+   00:02 ↓ Solution 3481 Worker 0: LNS
+   00:02 ↓ Solution 3480 Worker 0: LNS
+   00:02 ↓ Solution 3479 Worker 0: LNS
+   00:02 ↓ Solution 3478 Worker 0: LNS
+   00:02 ↓ Solution 3474 Worker 0: LNS
+   00:02 ↓ Solution 3473 Worker 0: LNS
+   00:02 ↓ Solution 3472 Worker 0: LNS
+   00:02 ↓ Solution 3471 Worker 0: LNS
+   00:02 ↓ Solution 3468 Worker 0: LNS
+   00:02 ↓ Solution 3466 Worker 0: LNS
+   00:02 ↓ Solution 3463 Worker 1: LNS
+   00:02 ↓ Solution 3461 Worker 0: LNS
+   00:02 ↓ Solution 3460 Worker 0: LNS
+   00:02 ↓ Solution 3459 Worker 0: LNS
+   00:02 ↓ Solution 3456 Worker 0: LNS
+   00:02 ↓ Solution 3455 Worker 0: LNS
+   00:02 ↓ Solution 3454 Worker 0: LNS
+   00:02 ↓ Solution 3451 Worker 1: LNS
+   00:02 ↓ Solution 3450 Worker 0: LNS
+   00:02 ↓ Solution 3449 Worker 1: LNS
+   00:02 ↓ Solution 3448 Worker 1: LNS
+   00:02 ↓ Solution 3447 Worker 0: LNS
+   00:02 ↓ Solution 3445 Worker 1: LNS
+   00:02 ↓ Solution 3444 Worker 0: LNS
+   00:02 ↓ Solution 3442 Worker 1: LNS
+   00:02 ↓ Solution 3441 Worker 0: LNS
+   00:02 ↓ Solution 3439 Worker 0: LNS
+   00:02 ↓ Solution 3437 Worker 0: LNS
+   00:02 ↓ Solution 3428 Worker 0: LNS
+   00:02 ↓ Solution 3426 Worker 0: LNS
+   00:02 ↓ Solution 3425 Worker 1: LNS
+   00:02 ↓ Solution 3424 Worker 1: LNS
+   00:02 ↓ Solution 3423 Worker 0: LNS
+   00:02 ↓ Solution 3418 Worker 0: LNS
+   00:03 ↓ Solution 3412 Worker 0: LNS
+   00:03 ↓ Solution 3411 Worker 0: LNS
+   00:03 ↓ Solution 3407 Worker 0: LNS
+   00:03 ↓ Solution 3406 Worker 0: LNS
+   00:03 ↓ Solution 3405 Worker 0: LNS
+   00:11 ↓ Solution 3403 Worker 0: LNS
+   00:11 ↓ Solution 3402 Worker 0: LNS
+   00:11 ↓ Solution 3401 Worker 0: LNS
+   00:11 ↓ Solution 3399 Worker 0: LNS
+   00:11 ↓ Solution 3398 Worker 0: LNS
+   00:11 ↓ Solution 3396 Worker 1: LNS
+   00:11 ↓ Solution 3395 Worker 1: LNS
+   00:11 ↓ Solution 3394 Worker 1: LNS
+   00:11 ↓ Solution 3390 Worker 1: LNS
+   00:11 ↓ Solution 3388 Worker 0: LNS
+   00:11 ↓ Solution 3385 Worker 0: LNS
+   00:11 ↓ Solution 3384 Worker 1: LNS
+   00:11 ↓ Solution 3383 Worker 0: LNS
+   00:12 ↓ Solution 3379 Worker 0: LNS
+   00:12 ↓ Solution 3378 Worker 1: LNS
+   00:12 ↓ Solution 3377 Worker 1: LNS
+   00:12 ↓ Solution 3375 Worker 1: LNS
+   00:12 ↓ Solution 3373 Worker 1: LNS
+   00:12 ↓ Solution 3369 Worker 1: LNS
+   00:12 ↓ Solution 3368 Worker 0: LNS
+   00:12 ↓ Solution 3367 Worker 0: LNS
+   00:12 ↓ Solution 3365 Worker 0: LNS
+   00:12 ↓ Solution 3363 Worker 0: LNS
+   00:12 ↓ Solution 3361 Worker 0: LNS
+   00:12 ↓ Solution 3359 Worker 0: LNS
+   00:12 ↓ Solution 3358 Worker 0: LNS
+   00:12 ↓ Solution 3354 Worker 0: LNS
+   00:12 ↓ Solution 3353 Worker 0: LNS
+   00:12 ↓ Solution 3352 Worker 1: LNS
+   00:12 ↓ Solution 3351 Worker 0: LNS
+   00:13 ↓ Solution 3349 Worker 1: LNS
+   00:13 ↓ Solution 3348 Worker 1: LNS
+   00:13 ↓ Solution 3346 Worker 1: LNS
+   00:13 ↓ Solution 3345 Worker 0: LNS
+   00:13 ↓ Solution 3344 Worker 0: LNS
+   00:13 ↓ Solution 3343 Worker 1: LNS
+   00:13 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 3343 (optimal)
+       Lower bound: 3343
+         Solutions: 236
+         LNS steps: 20880 (1598.72 per second)
+          Restarts: 99 (7.58 per second)
+          Branches: 6145305 (470526.63 per second)
+             Fails: 1840002 (140883.15 per second)
+    Total duration: 00:13.06
+            Memory: 53.2MB
+────────────────────────────────────────────────────────────────────────────────
+dmu15: lb=3343 ub=3343 duration=13.060483s

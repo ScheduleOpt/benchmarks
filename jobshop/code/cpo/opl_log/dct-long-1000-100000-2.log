@@ -1,0 +1,61 @@
+
+<<< setup
+
+ ! --------------------------------------------------- CP Optimizer 22.2.0.0 --
+ ! Minimization problem - 101,000 variables, 100,000 constraints
+ ! TimeLimit            = 600
+ ! LogPeriod            = 100,000,000
+ ! OptimalityTolerance  = 0
+ ! RelativeOptimalityTolerance = 0
+ ! Initial process time : 1.31s (1.30s extraction + 0.02s propagation)
+ !  . Log search space  : 1,660,964.0 (before), 1,660,964.0 (after)
+ !  . Memory usage      : 252.9 MB (before), 252.9 MB (after)
+ ! Using parallel search with 8 workers.
+ ! ----------------------------------------------------------------------------
+ !          Best Branches  Non-fixed    W       Branch decision
+                        0    101,000                 -
+ + New bound is 599,625
+ ! Using iterative diving.
+ *     1,922,366     100k  3.82s        7      (gap is 68.81%)
+ *     1,861,555     200k  5.23s        7      (gap is 67.79%)
+ *     1,757,074     300k  6.62s        7      (gap is 65.87%)
+ *     1,361,038     400k  8.00s        7      (gap is 55.94%)
+ *       828,842     500k  9.38s        7      (gap is 27.66%)
+ *       822,515   1,959k  34.74s       7      (gap is 27.10%)
+ *       822,232     200k  43.29s       2      (gap is 27.07%)
+ *       819,877   8,295k  95.39s       8      (gap is 26.86%)
+ *       819,128   8,895k  99.43s       8      (gap is 26.80%)
+ *       818,855  10,994k  119.32s      8      (gap is 26.77%)
+ *       818,355  11,991k  128.30s      8      (gap is 26.73%)
+ *       818,243  15,339k  150.20s      7      (gap is 26.72%)
+ *       817,903  19,739k  189.99s      7      (gap is 26.69%)
+ *       817,814  21,388k  198.91s      8      (gap is 26.68%)
+ *       817,181  21,935k  204.96s      7      (gap is 26.62%)
+ *       816,868  24,384k  216.77s      8      (gap is 26.59%)
+ *       816,367  24,035k  217.70s      7      (gap is 26.55%)
+ *       815,708  25,076k  224.87s      8      (gap is 26.49%)
+ *       815,703  25,376k  228.17s      8      (gap is 26.49%)
+ ! Time = 228.17s, Average fail depth = 2, Memory usage = 2.4 GB
+ ! Current bound is 599,625 (gap is 26.49%)
+ !          Best Branches  Non-fixed    W       Branch decision
+ *       815,659  29,432k  267.66s      7      (gap is 26.49%)
+ *       815,627  49,560k  445.20s      8      (gap is 26.48%)
+ *       815,615  50,960k  496.26s      8      (gap is 26.48%)
+ ! ----------------------------------------------------------------------------
+ ! Search terminated by limit, 22 solutions found.
+ ! Best objective         : 815,615 (gap is 26.48%)
+ ! Best bound             : 599,625
+ ! ----------------------------------------------------------------------------
+ ! Number of branches     : 112,905,239
+ ! Number of fails        : 1,255
+ ! Total memory usage     : 4.9 GB (4.9 GB CP Optimizer + 0.0 GB Concert)
+ ! Time spent in solve    : 601.63s (600.33s engine + 1.30s extraction)
+ ! Search speed (br. / s) : 188,072.6
+ ! ----------------------------------------------------------------------------
+main returns 0
+
+<<< main
+
+
+<<< done
+

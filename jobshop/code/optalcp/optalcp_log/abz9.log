@@ -1,0 +1,142 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: abz9
+   0 integer variables, 300 interval variables, 295 constraints, 82.3kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 300 interval variables, 295 constraints, 69.5kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 467 Worker 1
+   00:00 ↑ Lower bound 468 Worker 0
+   00:00 ↑ Lower bound 470 Worker 0
+   00:00 ↑ Lower bound 473 Worker 0
+   00:00 ↑ Lower bound 478 Worker 0
+   00:00 ↑ Lower bound 487 Worker 0
+   00:00 ↑ Lower bound 504 Worker 0
+   00:00 ↑ Lower bound 537 Worker 0
+   00:00 ↑ Lower bound 602 Worker 0
+   00:00 ↑ Lower bound 608 Worker 0
+   00:00 ↑ Lower bound 621 Worker 0
+   00:00 ↑ Lower bound 627 Worker 0
+   00:00 ↑ Lower bound 630 Worker 0
+   00:00 ↓ Solution 860 Worker 1: LNS
+   00:00 ↑ Lower bound 631 Worker 3
+   00:00 ↑ Lower bound 632 Worker 3
+   00:00 ↑ Lower bound 633 Worker 3
+   00:00 ↑ Lower bound 634 Worker 3
+   00:00 ↑ Lower bound 635 Worker 3
+   00:00 ↓ Solution 857 Worker 0: LNS
+   00:00 ↑ Lower bound 636 Worker 3
+   00:00 ↓ Solution 835 Worker 2: FDS
+   00:00 ↑ Lower bound 637 Worker 3
+   00:00 ↓ Solution 834 Worker 0: LNS
+   00:00 ↓ Solution 833 Worker 0: LNS
+   00:00 ↓ Solution 830 Worker 1: LNS
+   00:00 ↓ Solution 826 Worker 0: LNS
+   00:00 ↓ Solution 825 Worker 1: LNS
+   00:00 ↓ Solution 824 Worker 0: LNS
+   00:00 ↓ Solution 823 Worker 0: LNS
+   00:00 ↓ Solution 821 Worker 0: LNS
+   00:00 ↓ Solution 815 Worker 0: LNS
+   00:00 ↓ Solution 814 Worker 0: LNS
+   00:00 ↓ Solution 811 Worker 1: LNS
+   00:00 ↓ Solution 810 Worker 1: LNS
+   00:00 ↓ Solution 809 Worker 1: LNS
+   00:00 ↓ Solution 805 Worker 1: LNS
+   00:00 ↓ Solution 804 Worker 1: LNS
+   00:00 ↓ Solution 803 Worker 1: LNS
+   00:00 ↓ Solution 802 Worker 1: LNS
+   00:00 ↓ Solution 801 Worker 0: LNS
+   00:00 ↓ Solution 799 Worker 0: LNS
+   00:00 ↓ Solution 798 Worker 0: LNS
+   00:00 ↓ Solution 797 Worker 0: LNS
+   00:00 ↓ Solution 795 Worker 0: LNS
+   00:00 ↓ Solution 794 Worker 0: LNS
+   00:00 ↓ Solution 792 Worker 0: LNS
+   00:00 ↓ Solution 790 Worker 0: LNS
+   00:00 ↓ Solution 787 Worker 0: LNS
+   00:00 ↓ Solution 786 Worker 1: LNS
+   00:00 ↓ Solution 785 Worker 1: LNS
+   00:00 ↓ Solution 732 Worker 3: FDSDual
+   00:00 ↓ Solution 731 Worker 0: LNS
+   00:00 ↓ Solution 730 Worker 0: LNS
+   00:00 ↓ Solution 729 Worker 1: LNS
+   00:00 ↓ Solution 728 Worker 1: LNS
+   00:00 ↓ Solution 727 Worker 0: LNS
+   00:00 ↓ Solution 726 Worker 1: LNS
+   00:00 ↓ Solution 724 Worker 1: LNS
+   00:00 ↓ Solution 723 Worker 1: LNS
+   00:00 ↓ Solution 722 Worker 1: LNS
+   00:00 ↓ Solution 721 Worker 0: LNS
+   00:00 ↓ Solution 720 Worker 0: LNS
+   00:00 ↓ Solution 718 Worker 0: LNS
+   00:00 ↓ Solution 716 Worker 0: LNS
+   00:00 ↓ Solution 715 Worker 0: LNS
+   00:01 ↓ Solution 714 Worker 0: LNS
+   00:01 ↓ Solution 712 Worker 0: LNS
+   00:03 ↓ Solution 711 Worker 2: FDS
+   00:03 ↓ Solution 710 Worker 2: FDS
+   00:03 ↓ Solution 709 Worker 1: LNS
+   00:03 ↓ Solution 708 Worker 2: FDS
+   00:03 ↓ Solution 707 Worker 1: LNS
+   00:03 ↓ Solution 706 Worker 1: LNS
+   00:03 ↓ Solution 705 Worker 1: LNS
+   00:03 ↓ Solution 704 Worker 1: LNS
+   00:03 ↓ Solution 703 Worker 1: LNS
+   00:03 ↓ Solution 702 Worker 1: LNS
+   00:03 ↓ Solution 700 Worker 0: LNS
+   00:03 ↓ Solution 699 Worker 1: LNS
+   00:03 ↓ Solution 698 Worker 0: LNS
+   00:04 ↑ Lower bound 650 Worker 3
+   00:04 ↓ Solution 697 Worker 0: LNS
+   00:04 ↓ Solution 696 Worker 1: LNS
+   00:04 ↓ Solution 695 Worker 1: LNS
+   00:04 ↓ Solution 694 Worker 1: LNS
+   00:04 ↓ Solution 693 Worker 1: LNS
+   00:04 ↓ Solution 691 Worker 1: LNS
+   00:04 ↓ Solution 690 Worker 1: LNS
+   00:04 ↓ Solution 689 Worker 0: LNS
+   00:04 ↓ Solution 687 Worker 1: LNS
+   00:05 ↓ Solution 686 Worker 1: LNS
+   00:50 ↑ Lower bound 657 Worker 3
+   01:03 ↓ Solution 685 Worker 2: FDS
+   01:20 ↑ Lower bound 658 Worker 3
+   02:34 ↑ Lower bound 661 Worker 3
+   05:56 ↓ Solution 684 Worker 2: FDS
+   05:56 ↓ Solution 683 Worker 2: FDS
+   05:56 ↓ Solution 682 Worker 2: FDS
+   05:56 ↓ Solution 680 Worker 1: LNS
+   05:56 ↓ Solution 679 Worker 1: LNS
+   05:58 ↓ Solution 678 Worker 0: LNS
+   06:42 ↑ Lower bound 663 Worker 3
+   06:45 ↑ Lower bound 664 Worker 3
+   07:43 ↑ Lower bound 666 Worker 3
+   10:00 Time limit reached (600 seconds).
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 678
+       Lower bound: 666
+         Solutions: 78
+         LNS steps: 1444424 (2407.21 per second)
+          Restarts: 288 (0.48 per second)
+          Branches: 244656149 (407732.07 per second)
+             Fails: 93142414 (155226.63 per second)
+    Total duration: 10:00.04
+            Memory: 51.1MB
+────────────────────────────────────────────────────────────────────────────────
+abz9: lb=666 ub=678 duration=600.0414601s

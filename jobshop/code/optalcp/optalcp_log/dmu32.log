@@ -1,0 +1,57 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: dmu32
+   0 integer variables, 750 interval variables, 715 constraints, 186kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 750 interval variables, 715 constraints, 155kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 2134 Worker 1
+   00:00 ↑ Lower bound 2135 Worker 0
+   00:00 ↑ Lower bound 2137 Worker 0
+   00:00 ↑ Lower bound 2140 Worker 0
+   00:00 ↑ Lower bound 2145 Worker 0
+   00:00 ↑ Lower bound 2154 Worker 0
+   00:00 ↑ Lower bound 2171 Worker 0
+   00:00 ↑ Lower bound 2204 Worker 0
+   00:00 ↑ Lower bound 2269 Worker 0
+   00:00 ↑ Lower bound 2398 Worker 0
+   00:00 ↑ Lower bound 2655 Worker 0
+   00:00 ↑ Lower bound 3168 Worker 0
+   00:00 ↑ Lower bound 4193 Worker 0
+   00:00 ↑ Lower bound 5217 Worker 0
+   00:00 ↑ Lower bound 5729 Worker 0
+   00:00 ↑ Lower bound 5857 Worker 0
+   00:00 ↑ Lower bound 5921 Worker 0
+   00:00 ↑ Lower bound 5925 Worker 0
+   00:00 ↑ Lower bound 5927 Worker 0
+   00:00 ↓ Solution 5927 Worker 1: LNS
+   00:00 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 5927 (optimal)
+       Lower bound: 5927
+         Solutions: 1
+         LNS steps: 2 (27.46 per second)
+          Restarts: 0 (0.00 per second)
+          Branches: 1482 (20348.62 per second)
+             Fails: 860 (11808.24 per second)
+    Total duration: 00:00.07
+            Memory: 54.1MB
+────────────────────────────────────────────────────────────────────────────────
+dmu32: lb=5927 ub=5927 duration=0.0728305s

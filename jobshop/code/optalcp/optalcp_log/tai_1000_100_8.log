@@ -1,0 +1,146 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: tai_1000_100_8
+   0 integer variables, 100000 interval variables, 99100 constraints, 22.9MB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 100000 interval variables, 99100 constraints, 19.5MB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Large                          (auto: >= 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 3           (preset: Large)
+   noOverlapTransitionPropagationLevel = 3 (preset: Large)
+   cumulPropagationLevel = 2               (preset: Large)
+   lnsMode = Focused                       (preset: Large)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:01 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:01 ↑ Lower bound 60782 Worker 3
+   00:01 ↑ Lower bound 60783 Worker 0
+   00:01 ↑ Lower bound 60785 Worker 0
+   00:01 ↑ Lower bound 60788 Worker 0
+   00:01 ↑ Lower bound 60793 Worker 0
+   00:01 ↑ Lower bound 60802 Worker 0
+   00:01 ↑ Lower bound 60819 Worker 0
+   00:01 ↑ Lower bound 60852 Worker 0
+   00:01 ↑ Lower bound 60917 Worker 0
+   00:01 ↑ Lower bound 61046 Worker 0
+   00:01 ↑ Lower bound 61303 Worker 0
+   00:01 ↑ Lower bound 61816 Worker 0
+   00:01 ↑ Lower bound 62841 Worker 0
+   00:01 ↑ Lower bound 64890 Worker 0
+   00:01 ↑ Lower bound 68987 Worker 0
+   00:01 ↑ Lower bound 77180 Worker 0
+   00:01 ↑ Lower bound 93565 Worker 0
+   00:01 ↑ Lower bound 126334 Worker 0
+   00:01 ↑ Lower bound 191871 Worker 0
+   00:01 ↑ Lower bound 322944 Worker 0
+   00:01 ↑ Lower bound 454016 Worker 0
+   00:01 ↑ Lower bound 486784 Worker 0
+   00:01 ↑ Lower bound 503168 Worker 0
+   00:01 ↑ Lower bound 511360 Worker 0
+   00:01 ↑ Lower bound 515456 Worker 0
+   00:01 ↑ Lower bound 517504 Worker 0
+   00:01 ↑ Lower bound 518528 Worker 0
+   00:01 ↑ Lower bound 519040 Worker 0
+   00:01 ↑ Lower bound 519296 Worker 0
+   00:02 ↑ Lower bound 519424 Worker 0
+   00:02 ↑ Lower bound 519488 Worker 0
+   00:02 ↑ Lower bound 519520 Worker 0
+   00:02 ↑ Lower bound 519524 Worker 0
+   00:06 ↓ Solution 534070 Worker 1: LNS
+   00:12 ↓ Solution 533962 Worker 0: LNS
+   01:26 ↓ Solution 533961 Worker 0: LNS
+   02:17 ↓ Solution 533959 Worker 1: LNS
+   02:18 ↓ Solution 533958 Worker 0: LNS
+   02:19 ↓ Solution 533957 Worker 1: LNS
+   02:21 ↓ Solution 533956 Worker 0: LNS
+   02:47 ↓ Solution 533955 Worker 0: LNS
+   02:60 ↓ Solution 533953 Worker 1: LNS
+   03:01 ↓ Solution 533952 Worker 0: LNS
+   03:02 ↓ Solution 533951 Worker 1: LNS
+   03:13 ↓ Solution 533948 Worker 0: LNS
+   03:16 ↓ Solution 533947 Worker 0: LNS
+   03:25 ↓ Solution 533946 Worker 1: LNS
+   03:28 ↓ Solution 533945 Worker 0: LNS
+   03:36 ↓ Solution 533940 Worker 1: LNS
+   04:03 ↓ Solution 533939 Worker 1: LNS
+   04:08 ↓ Solution 533938 Worker 1: LNS
+   04:08 ↓ Solution 533937 Worker 1: LNS
+   04:20 ↓ Solution 533936 Worker 1: LNS
+   04:23 ↓ Solution 533935 Worker 0: LNS
+   04:23 ↓ Solution 533934 Worker 0: LNS
+   04:25 ↓ Solution 533933 Worker 1: LNS
+   04:26 ↓ Solution 533932 Worker 0: LNS
+   05:14 ↓ Solution 533930 Worker 1: LNS
+   05:24 ↓ Solution 533929 Worker 1: LNS
+   05:26 ↓ Solution 533928 Worker 0: LNS
+   05:30 ↓ Solution 533927 Worker 1: LNS
+   05:34 ↓ Solution 533926 Worker 1: LNS
+   05:39 ↓ Solution 533925 Worker 0: LNS
+   05:46 ↓ Solution 533924 Worker 1: LNS
+   05:47 ↓ Solution 533923 Worker 0: LNS
+   05:47 ↓ Solution 533921 Worker 1: LNS
+   05:48 ↓ Solution 533919 Worker 0: LNS
+   05:52 ↓ Solution 533918 Worker 0: LNS
+   05:55 ↓ Solution 533917 Worker 0: LNS
+   05:56 ↓ Solution 533914 Worker 0: LNS
+   05:57 ↓ Solution 533913 Worker 1: LNS
+   06:02 ↓ Solution 533912 Worker 0: LNS
+   06:03 ↓ Solution 533911 Worker 1: LNS
+   06:05 ↓ Solution 533910 Worker 1: LNS
+   06:14 ↓ Solution 533908 Worker 1: LNS
+   06:18 ↓ Solution 533906 Worker 0: LNS
+   06:21 ↓ Solution 533905 Worker 0: LNS
+   06:32 ↓ Solution 533903 Worker 1: LNS
+   06:33 ↓ Solution 533902 Worker 0: LNS
+   06:33 ↓ Solution 533901 Worker 1: LNS
+   06:36 ↓ Solution 533897 Worker 0: LNS
+   06:39 ↓ Solution 533896 Worker 1: LNS
+   06:40 ↓ Solution 533895 Worker 0: LNS
+   06:47 ↓ Solution 533894 Worker 0: LNS
+   06:50 ↓ Solution 533891 Worker 1: LNS
+   06:51 ↓ Solution 533890 Worker 0: LNS
+   06:53 ↓ Solution 533889 Worker 0: LNS
+   06:56 ↓ Solution 533888 Worker 1: LNS
+   07:14 ↓ Solution 533887 Worker 0: LNS
+   07:22 ↓ Solution 533886 Worker 0: LNS
+   07:23 ↓ Solution 533885 Worker 0: LNS
+   08:01 ↓ Solution 533883 Worker 0: LNS
+   08:12 ↓ Solution 533882 Worker 0: LNS
+   08:21 ↓ Solution 533880 Worker 1: LNS
+   08:34 ↓ Solution 533879 Worker 0: LNS
+   08:40 ↓ Solution 533876 Worker 1: LNS
+   08:47 ↓ Solution 533875 Worker 1: LNS
+   08:47 ↓ Solution 533874 Worker 1: LNS
+   08:59 ↓ Solution 533873 Worker 1: LNS
+   09:17 ↓ Solution 533872 Worker 1: LNS
+   09:18 ↓ Solution 533871 Worker 1: LNS
+   09:30 ↓ Solution 533870 Worker 0: LNS
+   09:30 ↓ Solution 533862 Worker 0: LNS
+   09:33 ↓ Solution 533861 Worker 1: LNS
+   09:35 ↓ Solution 533858 Worker 0: LNS
+   09:39 ↓ Solution 533857 Worker 1: LNS
+   09:47 ↓ Solution 533856 Worker 1: LNS
+   09:48 ↓ Solution 533847 Worker 1: LNS
+   09:59 ↓ Solution 533846 Worker 1: LNS
+   10:00 Time limit reached (600 seconds).
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 533846
+       Lower bound: 519524
+         Solutions: 76
+         LNS steps: 2120 (3.53 per second)
+          Restarts: 17 (0.03 per second)
+          Branches: 23919325 (39861.24 per second)
+             Fails: 1150202 (1916.80 per second)
+    Total duration: 10:00.06
+            Memory: 1.3GB
+────────────────────────────────────────────────────────────────────────────────
+tai_1000_100_8: lb=519524 ub=533846 duration=600.0647271s

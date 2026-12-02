@@ -1,0 +1,55 @@
+────────────────────────────────────────────────────────────────────────────────
+                               OptalCP [Academic]
+                          Version 2026.11.0 (Windows)
+             CPU: Intel 11th Gen Core i7-1185G7 (4 physical cores)
+────────────────────────────────────────────────────────────────────────────────
+Input parse time: 00:00
+Input: swv16
+   0 integer variables, 500 interval variables, 460 constraints, 126kB
+   00:00 Presolving..
+Presolved:
+   0 integer variables, 500 interval variables, 460 constraints, 106kB
+   nbWorkers = 4                           (auto: 4 physical cores)
+   preset = Default                        (auto: < 100,000 variables)
+   logPeriod = 100000 seconds
+   timeLimit = 600 seconds
+   noOverlapPropagationLevel = 4           (preset: Default)
+   noOverlapTransitionPropagationLevel = 4 (preset: Default)
+   cumulPropagationLevel = 3               (preset: Default)
+   lnsMode = Robust                        (preset: Default)
+   Workers 0-1: searchType = LNS
+      Worker 2: searchType = FDS
+      Worker 3: searchType = FDSDual
+   00:00 Presolve complete, starting search.
+────────────────────────────────────────────────────────────────────────────────
+   00:00 ↑ Lower bound 664 Worker 1
+   00:00 ↑ Lower bound 665 Worker 0
+   00:00 ↑ Lower bound 667 Worker 0
+   00:00 ↑ Lower bound 670 Worker 0
+   00:00 ↑ Lower bound 675 Worker 0
+   00:00 ↑ Lower bound 684 Worker 0
+   00:00 ↑ Lower bound 701 Worker 0
+   00:00 ↑ Lower bound 734 Worker 0
+   00:00 ↑ Lower bound 799 Worker 0
+   00:00 ↑ Lower bound 928 Worker 0
+   00:00 ↑ Lower bound 1185 Worker 0
+   00:00 ↑ Lower bound 1698 Worker 0
+   00:00 ↑ Lower bound 2723 Worker 0
+   00:00 ↑ Lower bound 2851 Worker 0
+   00:00 ↑ Lower bound 2915 Worker 0
+   00:00 ↑ Lower bound 2923 Worker 0
+   00:00 ↑ Lower bound 2924 Worker 0
+   00:00 ↓ Solution 2924 Worker 1: LNS
+   00:00 The current best solution is optimal.
+────────────────────────────────────────────────────────────────────────────────
+   Objective value: 2924 (optimal)
+       Lower bound: 2924
+         Solutions: 1
+         LNS steps: 2 (31.59 per second)
+          Restarts: 0 (0.00 per second)
+          Branches: 1290 (20377.34 per second)
+             Fails: 1158 (18292.22 per second)
+    Total duration: 00:00.06
+            Memory: 51.2MB
+────────────────────────────────────────────────────────────────────────────────
+swv16: lb=2924 ub=2924 duration=0.0633056s
