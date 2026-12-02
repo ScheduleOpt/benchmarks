@@ -97,9 +97,9 @@ $$GAP = \exp\left(\frac{1}{N} \sum_k\log\left(1 + \frac{UB_k - LB_k}{UB_k}\right
 | Engine | Family | Version tested | Release date |
 |---|---|---|---|
 | IBM ILOG Cplex | MIP | 22.1.1.0 | 2022-12 |
-| IBM ILOG CP Optimizer (CPO) | CP scheduling | 22.1.1.0 | 2022-12 |
 | Google OR-Tools CP-SAT | Lazy clause generation | 9.15.6755 | 2026-01 |
-| OptalCP | CP scheduling | 2026.4.0 | 2026-04 |
+| IBM ILOG CP Optimizer (CPO) | CP scheduling | 22.2.0 | 2026-05 |
+| OptalCP | CP scheduling | 2026.11.0 | 2026-11 |
 
 [Engine history](#history-of-the-engines) in the appendix.
 
@@ -112,9 +112,9 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <table>
 <tr><th>solver</th><th>ran</th><th>nontrivial</th><th>optimal</th><th>opt</th><th>lb_dev</th><th>ub_dev</th><th>gap</th></tr>
 <tr><td>Cplex</td><td>231</td><td style="color:red">147</td><td>0</td><td>0%</td><td style="color:red">0.55</td><td style="color:red">1.33</td><td style="color:red">55%</td></tr>
-<tr><td>CPO</td><td>231</td><td >231</td><td>52</td><td>23%</td><td >0.83</td><td >1.06</td><td >13%</td></tr>
 <tr><td>CP-SAT</td><td>231</td><td style="color:red">205</td><td>46</td><td>20%</td><td style="color:red">0.99</td><td style="color:red">1.05</td><td style="color:red">7%</td></tr>
-<tr><td>OptalCP</td><td>231</td><td >231</td><td>80</td><td>35%</td><td >0.99</td><td >1.03</td><td >5%</td></tr>
+<tr><td>OptalCP</td><td>231</td><td >231</td><td>80</td><td>35%</td><td >0.99</td><td >1.03</td><td >6%</td></tr>
+<tr><td>CP Optimizer</td><td>231</td><td >231</td><td>51</td><td>22%</td><td >0.83</td><td >1.06</td><td >13%</td></tr>
 </table>
 
 
@@ -125,17 +125,17 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <table>
 <tr><th>group</th><th>solver</th><th>ran</th><th>nontrivial</th><th>optimal</th><th>opt</th><th>lb_dev</th><th>ub_dev</th><th>gap</th></tr>
 <tr><td rowspan="4">industrial</td><td>Cplex</td><td>44</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
-<tr><td>CPO</td><td>44</td><td >44</td><td>26</td><td>59%</td><td >0.70</td><td >1.10</td><td >16%</td></tr>
 <tr><td>CP-SAT</td><td>44</td><td style="color:red">38</td><td>26</td><td>59%</td><td style="color:red">1.00</td><td style="color:red">1.07</td><td style="color:red">5%</td></tr>
-<tr><td>OptalCP</td><td>44</td><td >44</td><td>38</td><td>86%</td><td >1.00</td><td >1.04</td><td >2%</td></tr>
+<tr><td>OptalCP</td><td>44</td><td >44</td><td>36</td><td>82%</td><td >1.00</td><td >1.06</td><td >4%</td></tr>
+<tr><td>CP Optimizer</td><td>44</td><td >44</td><td>26</td><td>59%</td><td >0.70</td><td >1.09</td><td >16%</td></tr>
 <tr><td rowspan="4">random</td><td>Cplex</td><td>157</td><td style="color:red">147</td><td>0</td><td>0%</td><td style="color:red">0.55</td><td style="color:red">1.33</td><td style="color:red">55%</td></tr>
-<tr><td>CPO</td><td>157</td><td >157</td><td>26</td><td>17%</td><td >0.85</td><td >1.03</td><td >11%</td></tr>
 <tr><td>CP-SAT</td><td>157</td><td style="color:red">147</td><td>20</td><td>13%</td><td style="color:red">0.98</td><td style="color:red">1.04</td><td style="color:red">6%</td></tr>
-<tr><td>OptalCP</td><td>157</td><td >157</td><td>42</td><td>27%</td><td >0.99</td><td >1.02</td><td >3%</td></tr>
+<tr><td>OptalCP</td><td>157</td><td >157</td><td>44</td><td>28%</td><td >0.99</td><td >1.02</td><td >3%</td></tr>
+<tr><td>CP Optimizer</td><td>157</td><td >157</td><td>25</td><td>16%</td><td >0.85</td><td >1.03</td><td >10%</td></tr>
 <tr><td rowspan="4">stress-test</td><td>Cplex</td><td>30</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
-<tr><td>CPO</td><td>30</td><td >30</td><td>0</td><td>0%</td><td >0.99</td><td >1.15</td><td >26%</td></tr>
 <tr><td>CP-SAT</td><td>30</td><td style="color:red">20</td><td>0</td><td>0%</td><td style="color:red">0.99</td><td style="color:red">1.12</td><td style="color:red">18%</td></tr>
-<tr><td>OptalCP</td><td>30</td><td >30</td><td>0</td><td>0%</td><td >1.00</td><td >1.07</td><td >20%</td></tr>
+<tr><td>OptalCP</td><td>30</td><td >30</td><td>0</td><td>0%</td><td >1.00</td><td >1.06</td><td >20%</td></tr>
+<tr><td>CP Optimizer</td><td>30</td><td >30</td><td>0</td><td>0%</td><td >0.99</td><td >1.15</td><td >25%</td></tr>
 </table>
 </details>
 
@@ -144,51 +144,39 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <table>
 <tr><th>group</th><th>solver</th><th>ran</th><th>nontrivial</th><th>optimal</th><th>opt</th><th>lb_dev</th><th>ub_dev</th><th>gap</th></tr>
 <tr><td rowspan="4">abz</td><td>Cplex</td><td>3</td><td >3</td><td>0</td><td>0%</td><td >0.71</td><td >1.13</td><td >38%</td></tr>
-<tr><td>CPO</td><td>3</td><td >3</td><td>0</td><td>0%</td><td >0.94</td><td >1.01</td><td >7%</td></tr>
 <tr><td>CP-SAT</td><td>3</td><td >3</td><td>0</td><td>0%</td><td >0.97</td><td >1.01</td><td >4%</td></tr>
 <tr><td>OptalCP</td><td>3</td><td >3</td><td>1</td><td>33%</td><td >0.98</td><td >1.00</td><td >2%</td></tr>
+<tr><td>CP Optimizer</td><td>3</td><td >3</td><td>0</td><td>0%</td><td >0.94</td><td >1.01</td><td >7%</td></tr>
 <tr><td rowspan="4">swv</td><td>Cplex</td><td>20</td><td >20</td><td>0</td><td>0%</td><td >0.38</td><td >1.22</td><td >65%</td></tr>
-<tr><td>CPO</td><td>20</td><td >20</td><td>7</td><td>35%</td><td >0.98</td><td >1.02</td><td >4%</td></tr>
 <tr><td>CP-SAT</td><td>20</td><td >20</td><td>6</td><td>30%</td><td >0.99</td><td >1.02</td><td >4%</td></tr>
-<tr><td>OptalCP</td><td>20</td><td >20</td><td>10</td><td>50%</td><td >0.99</td><td >1.01</td><td >2%</td></tr>
+<tr><td>OptalCP</td><td>20</td><td >20</td><td>11</td><td>55%</td><td >0.99</td><td >1.01</td><td >2%</td></tr>
+<tr><td>CP Optimizer</td><td>20</td><td >20</td><td>7</td><td>35%</td><td >0.98</td><td >1.02</td><td >4%</td></tr>
 <tr><td rowspan="4">yn</td><td>Cplex</td><td>4</td><td >4</td><td>0</td><td>0%</td><td >0.79</td><td >1.13</td><td >30%</td></tr>
-<tr><td>CPO</td><td>4</td><td >4</td><td>0</td><td>0%</td><td >0.90</td><td >1.02</td><td >11%</td></tr>
 <tr><td>CP-SAT</td><td>4</td><td >4</td><td>0</td><td>0%</td><td >0.94</td><td >1.03</td><td >8%</td></tr>
 <tr><td>OptalCP</td><td>4</td><td >4</td><td>0</td><td>0%</td><td >0.95</td><td >1.01</td><td >6%</td></tr>
+<tr><td>CP Optimizer</td><td>4</td><td >4</td><td>0</td><td>0%</td><td >0.90</td><td >1.02</td><td >12%</td></tr>
 <tr><td rowspan="4">dmu</td><td>Cplex</td><td>80</td><td >80</td><td>0</td><td>0%</td><td >0.52</td><td >1.41</td><td >60%</td></tr>
-<tr><td>CPO</td><td>80</td><td >80</td><td>16</td><td>20%</td><td >0.97</td><td >1.04</td><td >7%</td></tr>
 <tr><td>CP-SAT</td><td>80</td><td >80</td><td>10</td><td>13%</td><td >0.99</td><td >1.05</td><td >7%</td></tr>
 <tr><td>OptalCP</td><td>80</td><td >80</td><td>23</td><td>29%</td><td >0.99</td><td >1.02</td><td >4%</td></tr>
+<tr><td>CP Optimizer</td><td>80</td><td >80</td><td>15</td><td>19%</td><td >0.97</td><td >1.04</td><td >7%</td></tr>
 <tr><td rowspan="4">ta</td><td>Cplex</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >0.68</td><td >1.27</td><td >45%</td></tr>
-<tr><td>CPO</td><td>40</td><td >40</td><td>3</td><td>8%</td><td >0.96</td><td >1.02</td><td >6%</td></tr>
 <tr><td>CP-SAT</td><td>40</td><td >40</td><td>4</td><td>10%</td><td >0.98</td><td >1.02</td><td >4%</td></tr>
-<tr><td>OptalCP</td><td>40</td><td >40</td><td>8</td><td>20%</td><td >0.99</td><td >1.01</td><td >3%</td></tr>
+<tr><td>OptalCP</td><td>40</td><td >40</td><td>9</td><td>23%</td><td >0.99</td><td >1.01</td><td >3%</td></tr>
+<tr><td>CP Optimizer</td><td>40</td><td >40</td><td>3</td><td>8%</td><td >0.96</td><td >1.02</td><td >6%</td></tr>
 <tr><td rowspan="4">tai</td><td>Cplex</td><td>40</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
-<tr><td>CPO</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >0.58</td><td >1.12</td><td >39%</td></tr>
 <tr><td>CP-SAT</td><td>40</td><td style="color:red">20</td><td>0</td><td>0%</td><td style="color:red">0.99</td><td style="color:red">1.12</td><td style="color:red">18%</td></tr>
 <tr><td>OptalCP</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >1.00</td><td >1.05</td><td >15%</td></tr>
+<tr><td>CP Optimizer</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >0.58</td><td >1.12</td><td >39%</td></tr>
 <tr><td rowspan="4">dct</td><td>Cplex</td><td>24</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
-<tr><td>CPO</td><td>24</td><td >24</td><td>6</td><td>25%</td><td >0.52</td><td >1.19</td><td >32%</td></tr>
 <tr><td>CP-SAT</td><td>24</td><td style="color:red">18</td><td>6</td><td>25%</td><td style="color:red">1.00</td><td style="color:red">1.16</td><td style="color:red">11%</td></tr>
-<tr><td>OptalCP</td><td>24</td><td >24</td><td>18</td><td>75%</td><td >1.00</td><td >1.07</td><td >5%</td></tr>
+<tr><td>OptalCP</td><td>24</td><td >24</td><td>16</td><td>67%</td><td >1.00</td><td >1.12</td><td >8%</td></tr>
+<tr><td>CP Optimizer</td><td>24</td><td >24</td><td>6</td><td>25%</td><td >0.52</td><td >1.18</td><td >31%</td></tr>
 <tr><td rowspan="4">bel</td><td>Cplex</td><td>20</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
-<tr><td>CPO</td><td>20</td><td >20</td><td>20</td><td>100%</td><td >1.00</td><td >1.00</td><td >0%</td></tr>
 <tr><td>CP-SAT</td><td>20</td><td >20</td><td>20</td><td>100%</td><td >1.00</td><td >1.00</td><td >0%</td></tr>
 <tr><td>OptalCP</td><td>20</td><td >20</td><td>20</td><td>100%</td><td >1.00</td><td >1.00</td><td >0%</td></tr>
+<tr><td>CP Optimizer</td><td>20</td><td >20</td><td>20</td><td>100%</td><td >1.00</td><td >1.00</td><td >0%</td></tr>
 </table>
 </details>
-
-<details  markdown="1">
-<summary>Legacy</summary>
-<table>
-<tr><th>group</th><th>solver</th><th>ran</th><th>nontrivial</th><th>optimal</th><th>opt</th><th>lb_dev</th><th>ub_dev</th><th>gap</th></tr>
-<tr><td rowspan="4">legacy</td><td>Cplex</td><td>145</td><td style="color:red">111</td><td>27</td><td>19%</td><td style="color:red">0.71</td><td style="color:red">1.19</td><td style="color:red">29%</td></tr>
-<tr><td>CPO</td><td>145</td><td >145</td><td>140</td><td>97%</td><td >1.00</td><td >1.00</td><td >0%</td></tr>
-<tr><td>CP-SAT</td><td>145</td><td >145</td><td>119</td><td>82%</td><td >0.94</td><td >1.00</td><td >2%</td></tr>
-<tr><td>OptalCP</td><td>145</td><td >145</td><td>143</td><td>99%</td><td >1.00</td><td >1.00</td><td >0%</td></tr>
-</table>
-</details>
-
 
 ### Caveats
 
@@ -862,7 +850,6 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 
 <details  markdown="1">
 <summary>Da Col and Teppan 2022 - tai</summary>
-
 <table>
 <tr><th>Instance</th><th>Size</th><th>Problem</th><th>LB</th><th>UB</th><th>Type</th><th>Solved by</th></tr>
 <tr><td>tai_1000_100_1</td><td>1000 x 100</td><td>random</td><td>525343</td><td>525343</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
@@ -876,7 +863,6 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>tai_1000_100_9</td><td>1000 x 100</td><td>random</td><td>520889</td><td>520889</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 3h</td></tr>
 <tr><td>tai_1000_100_10</td><td>1000 x 100</td><td>random</td><td>529112</td><td>529112</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 3h</td></tr>
 </table>
-
 </details>
 
 
@@ -944,7 +930,7 @@ The upper and lower bounds come from:
 
 - DOFP2026 (19 bounds in dmu and tai) : **Diego Olivier Fernandez Pons** (2026) [Personal communication] The best-known upper-bounds were provided as starting solution to OptalCP, and ran for 10 minutes
 
-- Diaz2026 (2 bounds - dmu16 and dmu61) : **Hernan Diaz Rodriguez** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/9) A memetic algorithm with path-relinking crossover between elite schedules, tabu search on the N7 neighbourhood (Zhang et al. tenure) with GTA-style guided tenure, and restarts; The initial population holds good solutions already.
+- Diaz2026 (2 bounds - dmu16 and dmu61) : **Hernan Diaz Rodriguez** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/9) A memetic algorithm with path-relinking crossover between elite schedules, tabu search on the N7 neighbourhood (Zhang et al. tenure) with GTA-style guided tenure, and restarts; The initial population contains good solutions already.
 
 - Schwemin2026 (11 bounds in dmu and tai) : **Marcel Schwemin** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/15) N7 Tabu with time-slabs from initial population, on GPU
 
