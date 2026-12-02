@@ -1070,9 +1070,11 @@ Jelke J. van Hoorn observed that published bounds were sometimes stale, misattri
 <details markdown="1">
 <summary>Structured repositories (2014–)</summary>
 
-- **Kim** (2014) — [JSPLIB](https://github.com/tamy0612/JSPLIB) supplied classical instances in machine-readable formats with metadata.
+- **Yasumasa Tamura** (2014) — [JSPLIB](https://github.com/tamy0612/JSPLIB) supplied classical instances in machine-readable formats with metadata.
 - **Weise** (2019–2020) — [jsspInstancesAndResults](https://github.com/thomasWeise/jsspInstancesAndResults) aggregated instances, published computational results, and bibliographic references, enabling state-of-the-art tables.
 - **SchedulingLab** (2022–) — [jsp-instances](https://github.com/SchedulingLab/jsp-instances) consolidates existing collections and large-scale benchmarks.
+
+> **Attribution note on JSPLIB:** We attribute JSPLIB to Tamura (2014). Some later papers attribute it to "Taemyung Kim (2016)." The former page of Tamura (https://ytamura.netlify.app/index.html) identifies tamy0612 as being his GitHub handle.
 
 </details>
 
