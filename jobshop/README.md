@@ -63,6 +63,19 @@ This page is also the README.md of the [jobshop folder](https://github.com/Sched
   - [History of jsplib](#history-of-jsplib)
   - [History of the engines](#history-of-the-engines)
  
+### How to cite JSPLib
+
+Please cite the library using the following reference. Please also cite the publications that produced the specific results you use (instances, bounds, etc)
+```bibtex
+@misc{fernandezpons_jsplib,
+  author = {Fernandez Pons, Diego Olivier},
+  title  = {{JSPLib}: Job Shop Scheduling Problem Library},
+  year   = {2023},
+  url    = {https://jsplib.org/},
+  note   = {Accessed YYYY-MM-DD}
+}
+```
+
 <br/>
 
 ## Engines: the reproducible state of the art
