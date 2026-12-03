@@ -69,7 +69,7 @@ Please cite the library using the following reference. Please also cite the publ
 ```bibtex
 @misc{fernandezpons_jsplib,
   author = {Fernandez Pons, Diego Olivier},
-  title  = {{JSPLib}: Job Shop Scheduling Problem Library},
+  title  = { {JSPLib}: Job Shop Scheduling Problem Library },
   year   = {2023},
   url    = {https://jsplib.org/},
   note   = {Accessed YYYY-MM-DD}
