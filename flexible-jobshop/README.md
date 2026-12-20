@@ -207,6 +207,8 @@ The `behnke` instances, from Behnke and Geiger (2012), model a flexible job shop
 
 #### Behnke and Geiger (2012)
 
+*** _Behnke17 is believed to have an erroneous lower bound. Under investigation_
+
 <table>
 <tr><th>Instance</th><th>Size</th><th>Problem</th><th>LB</th><th>UB</th><th>Type</th><th>Solved by</th></tr>
 <tr><td>behnke1</td><td>10 x 20</td><td>flexible jobshop</td><td>90</td><td>90</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
@@ -225,7 +227,7 @@ The `behnke` instances, from Behnke and Geiger (2012), model a flexible job shop
 <tr><td>behnke14</td><td>50 x 20</td><td>flexible jobshop</td><td>222</td><td>228</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Peng2026 | ub AMFCV2026</td></tr>
 <tr><td>behnke15</td><td>50 x 20</td><td>flexible jobshop</td><td>221</td><td>226</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Peng2026 | ub Schewemin2026</td></tr>
 <tr><td>behnke16</td><td>100 x 20</td><td>flexible jobshop</td><td>393</td><td>399</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Peng2026 | ub Schewemin2026</td></tr>
-<tr><td>behnke17</td><td>100 x 20</td><td>flexible jobshop</td><td>393</td><td>396</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Peng2026 | ub Schewemin2026</td></tr>
+<tr><td>behnke17</td><td>100 x 20</td><td>flexible jobshop</td><td>393***</td><td>396</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Peng2026 | ub Schewemin2026</td></tr>
 <tr><td>behnke18</td><td>100 x 20</td><td>flexible jobshop</td><td>391</td><td>394</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Peng2026 | ub Schewemin2026</td></tr>
 <tr><td>behnke19</td><td>100 x 20</td><td>flexible jobshop</td><td>396</td><td>398</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Peng2026 | ub Schewemin2026</td></tr>
 <tr><td>behnke20</td><td>100 x 20</td><td>flexible jobshop</td><td>392</td><td>394</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Peng2026 | ub Schewemin2026</td></tr>
@@ -316,14 +318,6 @@ The upper and lower bounds come from
 - ToukoUrsin2026a (1 bounds - mk13) : **Touko Ursin** (2026) [Issue report \#11] Assignment relaxation of the flexible jobshop combined with one well chosen energy constraint
 
 - ToukoUrsin2026b (3 bounds in mk and behnke) : **Touko Ursin** (2026) [Issue reports \#10, \#12, \#13] Method unknown
-
-- CP-SAT (33 bounds in mk, car, la and behnke) : **Google OR-Tools** (2026) [CP-SAT solver]
-
-- OptalCP (237 bounds in mk, abz, car, la, ft, dpp and behnke) : **OptalCP** (2025) [OptalCP](https://optalcp.com)
-
-- Cplex (50 bounds in yfjs and dafjs) : **IBM** (2014) [IBM ILOG CPLEX]
-
-- BFR2015 (50 bounds in yfjs and dafjs) : **Birgin, E. G. et al.** (2015) [Related work on flexible assembly job shop] Upper bounds for yfjs/dafjs instances
 
 - Peng2026 (25 bounds in behnke) : **Zixin Peng** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/17) 2026-11-10
 
