@@ -1381,9 +1381,9 @@
     "family": "abz",
     "family_long": "Hurink, Jurisch and Thole 1994",
     "type": "machine-independent flexible jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 506,
-    "upper_bound": 507,
+    "upper_bound": 506,
     "history": {
       "lb": [
         {
@@ -1404,6 +1404,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 506,
+          "date": "2026-12-01",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 507,
           "date": "2026-01-01",
@@ -13495,7 +13503,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 2195,
-    "upper_bound": 2199,
+    "upper_bound": 2197,
     "history": {
       "lb": [
         {
@@ -13516,6 +13524,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 2197,
+          "date": "2026-12-01",
+          "solver": "valeriy2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 2199,
           "date": "2025-01-01",
@@ -13911,7 +13927,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 2206,
-    "upper_bound": 2230,
+    "upper_bound": 2227,
     "history": {
       "lb": [
         {
@@ -13932,6 +13948,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 2227,
+          "date": "2026-12-10",
+          "solver": "Haotian2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 2230,
           "date": "2026-11-12",
@@ -16238,18 +16262,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 121,
+    "lower_bound": 117,
     "upper_bound": 124,
     "history": {
       "lb": [
-        {
-          "value": 121,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 117,
           "date": "2025-08-29",
@@ -16414,18 +16430,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 224,
-    "upper_bound": 227,
+    "lower_bound": 223,
+    "upper_bound": 224,
     "history": {
       "lb": [
-        {
-          "value": 224,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 223,
           "date": "2026-08-01",
@@ -16436,6 +16444,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 224,
+          "date": "2026-11-26",
+          "solver": "Hein2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 227,
           "date": "2026-11-12",
@@ -16462,18 +16478,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 214,
-    "upper_bound": 218,
+    "lower_bound": 213,
+    "upper_bound": 214,
     "history": {
       "lb": [
-        {
-          "value": 214,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 213,
           "date": "2026-08-01",
@@ -16484,6 +16492,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 214,
+          "date": "2026-11-26",
+          "solver": "Hein2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 218,
           "date": "2026-11-12",
@@ -16510,18 +16526,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 224,
-    "upper_bound": 226,
+    "lower_bound": 223,
+    "upper_bound": 224,
     "history": {
       "lb": [
-        {
-          "value": 224,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 223,
           "date": "2026-01-12",
@@ -16532,6 +16540,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 224,
+          "date": "2026-12-04",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 226,
           "date": "2026-11-12",
@@ -16558,18 +16574,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 222,
-    "upper_bound": 228,
+    "lower_bound": 221,
+    "upper_bound": 225,
     "history": {
       "lb": [
-        {
-          "value": 222,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 221,
           "date": "2026-01-12",
@@ -16580,6 +16588,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 225,
+          "date": "2026-11-26",
+          "solver": "Hein2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 228,
           "date": "2026-11-13",
@@ -16614,18 +16630,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 221,
-    "upper_bound": 226,
+    "lower_bound": 220,
+    "upper_bound": 223,
     "history": {
       "lb": [
-        {
-          "value": 221,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 220,
           "date": "2026-01-12",
@@ -16636,6 +16644,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 223,
+          "date": "2026-11-26",
+          "solver": "Hein2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 226,
           "date": "2026-11-12",
@@ -16662,18 +16678,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 393,
-    "upper_bound": 399,
+    "lower_bound": 392,
+    "upper_bound": 393,
     "history": {
       "lb": [
-        {
-          "value": 393,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 392,
           "date": "2026-01-12",
@@ -16684,6 +16692,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 393,
+          "date": "2026-11-26",
+          "solver": "Hein2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 399,
           "date": "2026-11-12",
@@ -16709,19 +16725,11 @@
     "family": "behnke",
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
-    "status": "open",
-    "lower_bound": 393,
-    "upper_bound": 396,
+    "status": "closed",
+    "lower_bound": 392,
+    "upper_bound": 392,
     "history": {
       "lb": [
-        {
-          "value": 393,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 392,
           "date": "2026-08-01",
@@ -16732,6 +16740,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 392,
+          "date": "2026-11-26",
+          "solver": "Hein2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 396,
           "date": "2026-11-12",
@@ -16758,18 +16774,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 391,
-    "upper_bound": 394,
+    "lower_bound": 390,
+    "upper_bound": 391,
     "history": {
       "lb": [
-        {
-          "value": 391,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 390,
           "date": "2026-08-01",
@@ -16780,6 +16788,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 391,
+          "date": "2026-11-26",
+          "solver": "Hein2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 394,
           "date": "2026-11-12",
@@ -16806,18 +16822,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 396,
-    "upper_bound": 398,
+    "lower_bound": 395,
+    "upper_bound": 396,
     "history": {
       "lb": [
-        {
-          "value": 396,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 395,
           "date": "2026-08-01",
@@ -16828,6 +16836,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 396,
+          "date": "2026-11-26",
+          "solver": "Hein2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 398,
           "date": "2026-11-12",
@@ -16854,18 +16870,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 392,
-    "upper_bound": 394,
+    "lower_bound": 391,
+    "upper_bound": 393,
     "history": {
       "lb": [
-        {
-          "value": 392,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 391,
           "date": "2026-08-01",
@@ -16876,6 +16884,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 393,
+          "date": "2026-11-26",
+          "solver": "Hein2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 394,
           "date": "2026-11-12",
@@ -17437,19 +17453,11 @@
     "family": "behnke",
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
-    "status": "closed",
-    "lower_bound": 212,
+    "status": "open",
+    "lower_bound": 211,
     "upper_bound": 212,
     "history": {
       "lb": [
-        {
-          "value": 212,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 211,
           "date": "2026-08-01",
@@ -17486,18 +17494,10 @@
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
     "status": "open",
-    "lower_bound": 382,
-    "upper_bound": 384,
+    "lower_bound": 381,
+    "upper_bound": 382,
     "history": {
       "lb": [
-        {
-          "value": 382,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 381,
           "date": "2026-01-12",
@@ -17508,6 +17508,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 382,
+          "date": "2026-12-04",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 384,
           "date": "2026-11-12",
@@ -17533,9 +17541,9 @@
     "family": "behnke",
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 387,
-    "upper_bound": 388,
+    "upper_bound": 387,
     "history": {
       "lb": [
         {
@@ -17548,6 +17556,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 387,
+          "date": "2026-12-04",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 388,
           "date": "2026-11-12",
@@ -17621,9 +17637,9 @@
     "family": "behnke",
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 384,
-    "upper_bound": 386,
+    "upper_bound": 384,
     "history": {
       "lb": [
         {
@@ -17636,6 +17652,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 384,
+          "date": "2026-12-04",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 386,
           "date": "2026-11-12",
@@ -18069,19 +18093,11 @@
     "family": "behnke",
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
-    "status": "closed",
-    "lower_bound": 216,
+    "status": "open",
+    "lower_bound": 215,
     "upper_bound": 216,
     "history": {
       "lb": [
-        {
-          "value": 216,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 215,
           "date": "2026-01-12",
@@ -18197,19 +18213,11 @@
     "family": "behnke",
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
-    "status": "closed",
-    "lower_bound": 222,
+    "status": "open",
+    "lower_bound": 221,
     "upper_bound": 222,
     "history": {
       "lb": [
-        {
-          "value": 222,
-          "date": "2026-11-10",
-          "solver": "Peng2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 221,
           "date": "2026-01-12",
@@ -18381,9 +18389,9 @@
     "family": "behnke",
     "family_long": "Behnke and Geiger 2012",
     "type": "flexible jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 392,
-    "upper_bound": 394,
+    "upper_bound": 392,
     "history": {
       "lb": [
         {
@@ -18396,6 +18404,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 392,
+          "date": "2026-12-04",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
         {
           "value": 394,
           "date": "2026-11-12",
