@@ -67,7 +67,7 @@ This page is also the README.md of the [jobshop folder](https://github.com/Sched
 
 Please cite the library using the following reference. Please also cite the publications that produced the specific results you use (instances, bounds, etc)
 ```bibtex
-@misc{fernandezpons_jsplib,
+@misc{jsplib_dofp,
   author = {Fernandez Pons, Diego Olivier},
   title  = { {JSPLib}: Job Shop Scheduling Problem Library },
   year   = {2023},
@@ -797,7 +797,7 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>dmu17</td><td>30 x 20</td><td>random</td><td>3733</td><td>3811</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
 <tr><td>dmu18</td><td>30 x 20</td><td>random</td><td>3844</td><td>3844</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 10h</td></tr>
 <tr><td>dmu19</td><td>30 x 20</td><td>random</td><td>3707</td><td>3764</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub CS2022</td></tr>
-<tr><td>dmu20</td><td>30 x 20</td><td>random</td><td>3632</td><td>3696</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
+<tr><td>dmu20</td><td>30 x 20</td><td>random</td><td>3632</td><td>3696</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>dmu21</td><td>40 x 15</td><td>random</td><td>4380</td><td>4380</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dmu22</td><td>40 x 15</td><td>random</td><td>4725</td><td>4725</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dmu23</td><td>40 x 15</td><td>random</td><td>4668</td><td>4668</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
@@ -844,19 +844,19 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>dmu64</td><td>40 x 15</td><td>random</td><td>5155</td><td>5225</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub LLG2026</td></tr>
 <tr><td>dmu65</td><td>40 x 15</td><td>random</td><td>5122</td><td>5158</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
 <tr><td>dmu66</td><td>40 x 20</td><td>random</td><td>5526</td><td>5685</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
-<tr><td>dmu67</td><td>40 x 20</td><td>random</td><td>5661</td><td>5768</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
+<tr><td>dmu67</td><td>40 x 20</td><td>random</td><td>5661</td><td>5768</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>dmu68</td><td>40 x 20</td><td>random</td><td>5513</td><td>5733</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
 <tr><td>dmu69</td><td>40 x 20</td><td>random</td><td>5511</td><td>5682</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
-<tr><td>dmu70</td><td>40 x 20</td><td>random</td><td>5633</td><td>5855</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
-<tr><td>dmu71</td><td>50 x 15</td><td>random</td><td>6129</td><td>6201</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
+<tr><td>dmu70</td><td>40 x 20</td><td>random</td><td>5633</td><td>5855</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>dmu71</td><td>50 x 15</td><td>random</td><td>6129</td><td>6201</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>dmu72</td><td>50 x 15</td><td>random</td><td>6434</td><td>6448</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub LLG2026</td></tr>
-<tr><td>dmu73</td><td>50 x 15</td><td>random</td><td>6107</td><td>6125</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
+<tr><td>dmu73</td><td>50 x 15</td><td>random</td><td>6107</td><td>6125</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>dmu74</td><td>50 x 15</td><td>random</td><td>6168</td><td>6196</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub SS2018</td></tr>
-<tr><td>dmu75</td><td>50 x 15</td><td>random</td><td>6123</td><td>6162</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
-<tr><td>dmu76</td><td>50 x 20</td><td>random</td><td>6479</td><td>6705</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
-<tr><td>dmu77</td><td>50 x 20</td><td>random</td><td>6520</td><td>6723</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
-<tr><td>dmu78</td><td>50 x 20</td><td>random</td><td>6643</td><td>6723</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
-<tr><td>dmu79</td><td>50 x 20</td><td>random</td><td>6720</td><td>6876</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub KZC2026</td></tr>
+<tr><td>dmu75</td><td>50 x 15</td><td>random</td><td>6123</td><td>6162</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>dmu76</td><td>50 x 20</td><td>random</td><td>6479</td><td>6705</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>dmu77</td><td>50 x 20</td><td>random</td><td>6520</td><td>6723</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>dmu78</td><td>50 x 20</td><td>random</td><td>6643</td><td>6723</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>dmu79</td><td>50 x 20</td><td>random</td><td>6720</td><td>6876</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>dmu80</td><td>50 x 20</td><td>random</td><td>6460</td><td>6621</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
 </table>
 </details>
@@ -923,19 +923,19 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 ### Publications (best known solutions)
 The upper and lower bounds come from: 
 
-- NS2005 (1 bounds - ta30js) : **Nowicki, E., & Smutnicki, C.** (2002). Some new tools to solve the job shop problem. Raport serii: Preprinty, 60.
+- NS2005 (1 bounds - ta30js) : **Eugeniusz Nowicki and Czesław Smutnicki** (2002). Some new tools to solve the job shop problem. Raport serii: Preprinty, 60.
 
-- GR2014 (5 bounds in swv, ta and dmu) : **Gonçalves, J. F., & Resende, M. G.** (2014). An extended Akers graphical method with a biased random‐key genetic algorithm for job‐shop scheduling. International Transactions in Operational Research, 21(2), 215-246.
+- GR2014 (5 bounds in swv, ta and dmu) : **José Fernando Gonçalves and Mauricio G. C. Resende** (2014). An extended Akers graphical method with a biased random‐key genetic algorithm for job‐shop scheduling. International Transactions in Operational Research, 21(2), 215-246.
 
-- Murovec2015 (1 bounds - swv08) : Personal communication to Optimizizer probably based on **Murovec, B.** (2015). Job-shop local-search move evaluation without direct consideration of the criterion’s value. European Journal of Operational Research, 241(2), 320-329.
+- Murovec2015 (1 bounds - swv08) : Personal communication to Optimizizer probably based on **Borut Murovec** (2015). Job-shop local-search move evaluation without direct consideration of the criterion’s value. European Journal of Operational Research, 241(2), 320-329.
 
-- CPO2015 (4 bounds in ta and dmu) : **Vilím, P., Laborie, P., & Shaw, P.** (2015). [Failure-directed search for constraint-based scheduling](https://vilim.eu/petr/cpaior2015.pdf). In CPAIOR 2015 proceedings. [Detailed experimental results](https://vilim.eu/petr/cpaior2015-results.pdf).
+- CPO2015 (4 bounds in ta and dmu) : **Petr Vilím, Philippe Laborie and Paul Shaw** (2015). [Failure-directed search for constraint-based scheduling](https://vilim.eu/petr/cpaior2015.pdf). In CPAIOR 2015 proceedings. [Detailed experimental results](https://vilim.eu/petr/cpaior2015-results.pdf).
 
-- PLC2015 (6 bounds in ta and dmu) : **Peng, B., Lü, Z., & Cheng, T. C. E.** (2015). [A tabu search/path relinking algorithm to solve the job shop scheduling problem](https://arxiv.org/abs/1402.5613). Computers & Operations Research, 53, 154-164.
+- PLC2015 (6 bounds in ta and dmu) : **Bo Peng, Zhipeng Lü and T. C. E. Cheng** (2015). [A tabu search/path relinking algorithm to solve the job shop scheduling problem](https://arxiv.org/abs/1402.5613). Computers & Operations Research, 53, 154-164.
 
-- SS2018 (7 bounds in swv, ta and dmu) : **Shylo, O. V., & Shams, H.** (2018). [Boosting binary optimization via binary classification: A case study of job shop scheduling](https://arxiv.org/abs/1808.10813).
+- SS2018 (7 bounds in swv, ta and dmu) : **Oleg V. Shylo and Hesam Shams** (2018). [Boosting binary optimization via binary classification: A case study of job shop scheduling](https://arxiv.org/abs/1808.10813).
 
-- CS2022 (5 bounds in dmu) : **Constantino, O. H., & Segura, C.** (2022). A parallel memetic algorithm with explicit management of diversity for the job shop scheduling problem. Applied Intelligence, 52(1), 141-153. [available online](https://doi.org/10.1007/s10489-021-02406-2)
+- CS2022 (5 bounds in dmu) : **Oscar Hernández Constantino and Carlos Segura** (2022). A parallel memetic algorithm with explicit management of diversity for the job shop scheduling problem. Applied Intelligence, 52(1), 141-153. [available online](https://doi.org/10.1007/s10489-021-02406-2)
 
 - LHW2024 (5 bounds in ta and dmu) : **Mingjie Li, Jin-Kao Hao & Qinghua Wu** (2025). Combining Hash-based Tabu Search and Frequent Pattern Mining for Job-Shop Scheduling. IISE Transactions.
 
@@ -945,13 +945,13 @@ The upper and lower bounds come from:
 
 - Diaz2026 (2 bounds - dmu16 and dmu61) : **Hernan Diaz Rodriguez** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/9) A memetic algorithm with path-relinking crossover between elite schedules, tabu search on the N7 neighbourhood (Zhang et al. tenure) with GTA-style guided tenure, and restarts; The initial population contains good solutions already.
 
-- AMFCV2026 (9 bounds in tai) : **Andre Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/19) AI generated heuristics
+- Schwemin2026b (9 bounds in tai) : **Marcel Schwemin** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/18) OptalCP on CPU and N7 Tabu on GPU
 
-- Schwemin2026b (9 bounds in tai) : **Marcel Schwemin** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/15) OptalCP on CPU and N7 Tabu on GPU
+- AMFCV2026 (9 bounds in tai) : **André Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) [arXiv preprint arXiv:2611.17682](https://arxiv.org/abs/2611.17682) Agent-written heuristics versus commercial solvers on unsolved job-shop benchmark instances AI generated heuristics; also reported at https://github.com/ScheduleOpt/benchmarks/issues/19
+
+- XZC2026 (10 bounds in dmu) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/21)
 
 - Jang2026 (10 bounds in tai) : **Jee Hwan Jang** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/31)
-
-- KZC2026 (10 bounds in dmu) : **Kuan Ku, Ni Zhang, Zhiguang Cao** (2026) [Personal communication] Reported to Optimizizer.com
 
 - OptalCP_warmstart (8 bounds in dmu and tai) : **OptalCP** (2026) The best-known upper-bounds were provided as starting solution to OptalCP, and ran for 10 minutes
 

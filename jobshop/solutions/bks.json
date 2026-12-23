@@ -9007,7 +9007,7 @@
             {
                "value": 3696,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"
@@ -11575,7 +11575,7 @@
             {
                "value": 5768,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"
@@ -11799,7 +11799,7 @@
             {
                "value": 5855,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"
@@ -11863,7 +11863,7 @@
             {
                "value": 6201,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"
@@ -12007,7 +12007,7 @@
             {
                "value": 6125,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"
@@ -12135,7 +12135,7 @@
             {
                "value": 6162,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"
@@ -12215,7 +12215,7 @@
             {
                "value": 6705,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"
@@ -12287,7 +12287,7 @@
             {
                "value": 6723,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"
@@ -12359,7 +12359,7 @@
             {
                "value": 6723,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"
@@ -12431,7 +12431,7 @@
             {
                "value": 6876,
                "date": "2026-12-12",
-               "solver": "KZC2026",
+               "solver": "XZC2026",
                "hardware": null,
                "time": null,
                "certificate": "no"

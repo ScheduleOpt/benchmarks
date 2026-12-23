@@ -47,6 +47,20 @@ We use the following criteria to classify instances by difficulty
     - [Flexible jobshop JSON format](#flexible-jobshop-json-format)
     - [Best known solutions JSON format](#best-known-solutions-json-format)
 
+
+### How to cite FJSPLib
+
+Please cite the library using the following reference. Please also cite the publications that produced the specific results you use (instances, bounds, etc)
+```bibtex
+@misc{fjsplib_dofp,
+  author = {Fernandez Pons, Diego Olivier},
+  title  = { {FJSPLib}: Flexible Job Shop Scheduling Problem Library },
+  year   = {2023},
+  url    = {https://fjsplib.org/},
+  note   = {Accessed YYYY-MM-DD}
+}
+```
+
 <br/>
 
 ## Machine flexibility
@@ -177,7 +191,7 @@ Despite their modest size many of these instances are still open.
 <tr><td>dpp04a</td><td>10 x 5</td><td>flexible jobshop</td><td>2503</td><td>2503</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dpp05a</td><td>10 x 5</td><td>flexible jobshop</td><td>2195</td><td>2197</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub valeriy2026</td></tr>
 <tr><td>dpp06a</td><td>10 x 5</td><td>flexible jobshop</td><td>2164</td><td>2169</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>CdGKGC2025</td></tr>
-<tr><td>dpp07a</td><td>15 x 8</td><td>flexible jobshop</td><td>2216</td><td>2249</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2013 | ub Schewemin2026</td></tr>
+<tr><td>dpp07a</td><td>15 x 8</td><td>flexible jobshop</td><td>2216</td><td>2249</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2013 | ub Schwemin2026</td></tr>
 <tr><td>dpp08a</td><td>15 x 8</td><td>flexible jobshop</td><td>2061</td><td>2061</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 10h</td></tr>
 <tr><td>dpp09a</td><td>15 x 8</td><td>flexible jobshop</td><td>2061</td><td>2061</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
 <tr><td>dpp10a</td><td>15 x 8</td><td>flexible jobshop</td><td>2212</td><td>2241</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2013 | ub Quintiq</td></tr>
@@ -186,7 +200,7 @@ Despite their modest size many of these instances are still open.
 <tr><td>dpp13a</td><td>20 x 10</td><td>flexible jobshop</td><td>2206</td><td>2227</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Haotian2026</td></tr>
 <tr><td>dpp14a</td><td>20 x 10</td><td>flexible jobshop</td><td>2161</td><td>2161</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub Quintiq</td></tr>
 <tr><td>dpp15a</td><td>20 x 10</td><td>flexible jobshop</td><td>2161</td><td>2161</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub Quintiq</td></tr>
-<tr><td>dpp16a</td><td>20 x 10</td><td>flexible jobshop</td><td>2202</td><td>2224</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Schewemin2026</td></tr>
+<tr><td>dpp16a</td><td>20 x 10</td><td>flexible jobshop</td><td>2202</td><td>2224</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Schwemin2026</td></tr>
 <tr><td>dpp17a</td><td>20 x 10</td><td>flexible jobshop</td><td>2089</td><td>2105</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Quintiq</td></tr>
 <tr><td>dpp18a</td><td>20 x 10</td><td>flexible jobshop</td><td>2057</td><td>2070</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Quintiq</td></tr>
 </table>
@@ -302,13 +316,13 @@ The instances come from the following publications
 
 The upper and lower bounds come from
 
-- MG2000 (4 bounds in la) : **Mastrolilli, M., & Gambardella, L.** (2000). Effective neighbourhood functions for the flexible job shop problem. Journal of Scheduling, 3, 3-20.
+- MG2000 (4 bounds in la) : **Monaldo Mastrolilli and Luca Maria Gambardella** (2000). Effective neighbourhood functions for the flexible job shop problem. Journal of Scheduling, 3, 3-20.
 
 - Quintiq (27 bounds in mk, abz, la and dpp) : **Quintiq** (2013) [FJSSP world records](http://www.quintiq.com/optimization/fjssp-world-records.html) Archived by the Internet Wayback Machine
 
 - CPO2013 (14 bounds in abz, la and dpp) : **Jean-François Puget** (2013) [Solving flexible job shop scheduling problems (CP Optimizer 12.6)](https://www.ibm.com/developerworks/community/blogs/jfp/entry/solving_flexible_job_shop_scheduling_problems?lang=en) Archived by the Internet Wayback Machine
 
-- DLLSXG2019 (6 bounds in abz and la) : **Ding, J., Lu, Z., Li, C.-M., Shen, L., Xu, L., & Glover, F.** (2019). [A two-individual based evolutionary algorithm for the flexible job shop scheduling problem](https://dl.acm.org/doi/pdf/10.1609/aaai.v33i01.33012262). In Proceedings of the AAAI Conference on Artificial Intelligence.
+- DLLSXG2019 (6 bounds in abz and la) : **Junwen Ding, Zhipeng Lü, Chu-Min Li, Liji Shen, Liping Xu and Fred Glover** (2019). [A two-individual based evolutionary algorithm for the flexible job shop scheduling problem](https://dl.acm.org/doi/pdf/10.1609/aaai.v33i01.33012262). In Proceedings of the AAAI Conference on Artificial Intelligence.
 
 - CdGKGC2025 (15 bounds in abz, car, la and dpp) : **Marc-Emmanuel Coupvent des Graviers, Lotfi Kobrosly, Christophe Guettier, and Tristan Cazenave** (2025). [Updating Lower and Upper Bounds for the Job-Shop Scheduling Problem Test Instances](https://arxiv.org/abs/2504.16106).
 
@@ -318,19 +332,19 @@ The upper and lower bounds come from
 
 - ToukoUrsin2026b (3 bounds in mk and behnke) : **Touko Ursin** (2026) [Issue reports \#10, \#12, \#13] Method unknown
 
-- Peng2026 (10 bounds in behnke) : **Zixin Peng** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/17) 2026-11-10
+- Schwemin2026 (2 bounds - dpp07a and dpp16a) : **Marcel Schwemin** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/15) N7 Tabu with time-slabs from initial population, on GPU
 
-- Schewemin2026 (2 bounds - dpp07a and dpp16a) : **Marcel Schewemin** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/18) 2026-11-12
+- Peng2026 (10 bounds in behnke) : **Zixin Peng** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/17) 2026-11-09
 
-- AMFCV2026 (2 bounds - behnke38 and behnke56) : **Andre Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/20) 2026-11-13
+- AMFCV2026 (2 bounds - behnke38 and behnke56) : **André Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) [arXiv preprint arXiv:2611.17682](https://arxiv.org/abs/2611.17682) Agent-written heuristics versus commercial solvers on unsolved job-shop benchmark instances; also reported at https://github.com/ScheduleOpt/benchmarks/issues/19
 
-- XZC2026 (6 bounds in abz and behnke) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/21) 
+- XZC2026 (6 bounds in abz and behnke) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/21)
 
-- valeriy2026 (1 bounds - dpp05a) : **Valeriy** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/22) dpp05a upper bound 2197
+- valeriy2026 (1 bounds - dpp05a) : **Valeriy** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/22)
 
-- Haotian2026 (1 bounds - dpp13a) : **Zhang Haotian** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/27) dpp13a upper bound 2227
+- Haotian2026 (1 bounds - dpp13a) : **Haotian Zhang** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/27)
 
-- Hein2026 (9 bounds in behnke) : **Andreas M. Hein** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/29) Improved Behnke upper bounds with Lean 4 proofs
+- Hein2026 (9 bounds in behnke) : **Andreas M. Hein** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/29)
 
 
 
