@@ -1,0 +1,36 @@
+name: New upper bounds
+description: Submit solutions of jobshop or flexible jobshop instances. They are validated automatically.
+title: "New upper bounds: "
+# The labels are read by tools/validate_ub.mjs, and the last one by the workflow
+body:
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+      description: Names as they should be cited. They will be public.
+      placeholder: Diego Olivier Fernandez Pons
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Code
+      description: Short name for your results, letters A to Z only. We add the year, for instance DOFP becomes DOFP2026.
+      placeholder: DOFP
+    validations:
+      required: true
+  - type: textarea
+    id: solutions
+    attributes:
+      label: Solutions (instance m0 op op op m1 op op op)
+      description: >-
+        **You can submit several instances at once**, one after the other.
+        For each instance, write its name, then each machine followed by its operations in order, numbered
+        from 0 as in the JSON file of the instance.
+        Paste the text, or attach .txt files if it is long (over 60000 characters).
+        [Format](https://scheduleopt.github.io/benchmarks/validated-ub#solution-format)
+      placeholder: |-
+        ft06 m0 1 19 15 33 10 28 m1 6 18 30 2 25 16 m2 ...
+        la01 m0 ...
+    validations:
+      required: true
