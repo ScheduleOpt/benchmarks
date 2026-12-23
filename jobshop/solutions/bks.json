@@ -8839,7 +8839,7 @@
             {
                "value": 3811,
                "date": "2026-06-28",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -8975,7 +8975,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 3632,
-      "upper_bound": 3699,
+      "upper_bound": 3696,
       "history": {
          "lb": [
             {
@@ -9004,6 +9004,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 3696,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
             {
                "value": 3699,
                "date": "2024-01-01",
@@ -11151,7 +11159,7 @@
             {
                "value": 5166,
                "date": "2026-06-28",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -11415,7 +11423,7 @@
             {
                "value": 5158,
                "date": "2026-06-28",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -11487,7 +11495,7 @@
             {
                "value": 5685,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -11495,7 +11503,7 @@
             {
                "value": 5692,
                "date": "2026-06-28",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -11535,7 +11543,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 5661,
-      "upper_bound": 5774,
+      "upper_bound": 5768,
       "history": {
          "lb": [
             {
@@ -11564,6 +11572,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 5768,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
             {
                "value": 5774,
                "date": "2026-06-22",
@@ -11631,7 +11647,7 @@
             {
                "value": 5733,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -11639,7 +11655,7 @@
             {
                "value": 5749,
                "date": "2026-06-28",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -11711,7 +11727,7 @@
             {
                "value": 5682,
                "date": "2026-06-28",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -11751,7 +11767,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 5633,
-      "upper_bound": 5868,
+      "upper_bound": 5855,
       "history": {
          "lb": [
             {
@@ -11781,6 +11797,14 @@
          ],
          "ub": [
             {
+               "value": 5855,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
+            {
                "value": 5868,
                "date": "2019-01-01",
                "solver": "CS2022",
@@ -11807,7 +11831,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 6129,
-      "upper_bound": 6204,
+      "upper_bound": 6201,
       "history": {
          "lb": [
             {
@@ -11836,6 +11860,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 6201,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
             {
                "value": 6204,
                "date": "2026-11-13",
@@ -11943,7 +11975,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 6107,
-      "upper_bound": 6132,
+      "upper_bound": 6125,
       "history": {
          "lb": [
             {
@@ -11972,6 +12004,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 6125,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
             {
                "value": 6132,
                "date": "2026-06-22",
@@ -12063,7 +12103,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 6123,
-      "upper_bound": 6186,
+      "upper_bound": 6162,
       "history": {
          "lb": [
             {
@@ -12093,9 +12133,17 @@
          ],
          "ub": [
             {
+               "value": 6162,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
+            {
                "value": 6186,
                "date": "2026-06-28",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -12135,7 +12183,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 6479,
-      "upper_bound": 6708,
+      "upper_bound": 6705,
       "history": {
          "lb": [
             {
@@ -12165,9 +12213,17 @@
          ],
          "ub": [
             {
+               "value": 6705,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
+            {
                "value": 6708,
                "date": "2026-06-28",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -12199,7 +12255,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 6520,
-      "upper_bound": 6739,
+      "upper_bound": 6723,
       "history": {
          "lb": [
             {
@@ -12228,6 +12284,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 6723,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
             {
                "value": 6739,
                "date": "2026-06-22",
@@ -12263,7 +12327,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 6643,
-      "upper_bound": 6744,
+      "upper_bound": 6723,
       "history": {
          "lb": [
             {
@@ -12292,6 +12356,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 6723,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
             {
                "value": 6744,
                "date": "2026-06-22",
@@ -12327,7 +12399,7 @@
       "type": "random",
       "status": "open",
       "lower_bound": 6720,
-      "upper_bound": 6899,
+      "upper_bound": 6876,
       "history": {
          "lb": [
             {
@@ -12356,6 +12428,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 6876,
+               "date": "2026-12-12",
+               "solver": "KZC2026",
+               "hardware": null,
+               "time": null,
+               "certificate": "no"
+            },
             {
                "value": 6899,
                "date": "2026-06-22",
@@ -12415,7 +12495,7 @@
             {
                "value": 6621,
                "date": "2026-06-28",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "yes"
@@ -14375,7 +14455,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 62843,
-      "upper_bound": 76118,
+      "upper_bound": 76114,
       "history": {
          "lb": [
             {
@@ -14389,9 +14469,17 @@
          ],
          "ub": [
             {
+               "value": 76114,
+               "date": "2026-12-04",
+               "solver": "Schwemin2026b",
+               "hardware": "Ryzen 7 5700X + RX 6700 X",
+               "time": 36,
+               "certificate": "no"
+            },
+            {
                "value": 76118,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14423,7 +14511,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 62814,
-      "upper_bound": 75478,
+      "upper_bound": 75145,
       "history": {
          "lb": [
             {
@@ -14437,9 +14525,17 @@
          ],
          "ub": [
             {
+               "value": 75145,
+               "date": "2026-12-04",
+               "solver": "Schwemin2026b",
+               "hardware": "Ryzen 7 5700X + RX 6700 X",
+               "time": 111,
+               "certificate": "no"
+            },
+            {
                "value": 75478,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14447,7 +14543,7 @@
             {
                "value": 76613,
                "date": "2026-10-08",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14487,7 +14583,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 61533,
-      "upper_bound": 75366,
+      "upper_bound": 75244,
       "history": {
          "lb": [
             {
@@ -14501,9 +14597,17 @@
          ],
          "ub": [
             {
+               "value": 75244,
+               "date": "2026-12-04",
+               "solver": "Schwemin2026b",
+               "hardware": "Ryzen 7 5700X + RX 6700 X",
+               "time": 43,
+               "certificate": "no"
+            },
+            {
                "value": 75366,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14511,7 +14615,7 @@
             {
                "value": 76607,
                "date": "2026-10-08",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14551,7 +14655,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 64742,
-      "upper_bound": 77307,
+      "upper_bound": 76885,
       "history": {
          "lb": [
             {
@@ -14565,9 +14669,17 @@
          ],
          "ub": [
             {
+               "value": 76885,
+               "date": "2026-12-04",
+               "solver": "Schwemin2026b",
+               "hardware": "Ryzen 7 5700X + RX 6700 X",
+               "time": 40,
+               "certificate": "no"
+            },
+            {
                "value": 77307,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14599,7 +14711,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 61766,
-      "upper_bound": 76403,
+      "upper_bound": 76123,
       "history": {
          "lb": [
             {
@@ -14613,9 +14725,17 @@
          ],
          "ub": [
             {
+               "value": 76123,
+               "date": "2026-12-04",
+               "solver": "Schwemin2026b",
+               "hardware": "Ryzen 7 5700X + RX 6700 X",
+               "time": 63,
+               "certificate": "no"
+            },
+            {
                "value": 76403,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14623,7 +14743,7 @@
             {
                "value": 77297,
                "date": "2026-10-08",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14663,7 +14783,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 61360,
-      "upper_bound": 76060,
+      "upper_bound": 75890,
       "history": {
          "lb": [
             {
@@ -14677,9 +14797,17 @@
          ],
          "ub": [
             {
+               "value": 75890,
+               "date": "2026-12-04",
+               "solver": "OptalCP_warmstart",
+               "hardware": "Intel 11th Gen Core i7-1185G7",
+               "time": null,
+               "certificate": "no"
+            },
+            {
                "value": 76060,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14687,7 +14815,7 @@
             {
                "value": 77258,
                "date": "2026-10-08",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14727,7 +14855,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 64040,
-      "upper_bound": 76713,
+      "upper_bound": 76446,
       "history": {
          "lb": [
             {
@@ -14741,9 +14869,17 @@
          ],
          "ub": [
             {
+               "value": 76446,
+               "date": "2026-12-04",
+               "solver": "Schwemin2026b",
+               "hardware": "Ryzen 7 5700X + RX 6700 X",
+               "time": 55,
+               "certificate": "no"
+            },
+            {
                "value": 76713,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14775,7 +14911,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 63224,
-      "upper_bound": 76767,
+      "upper_bound": 76548,
       "history": {
          "lb": [
             {
@@ -14789,9 +14925,17 @@
          ],
          "ub": [
             {
+               "value": 76548,
+               "date": "2026-12-04",
+               "solver": "Schwemin2026b",
+               "hardware": "Ryzen 7 5700X + RX 6700 X",
+               "time": 45,
+               "certificate": "no"
+            },
+            {
                "value": 76767,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14799,7 +14943,7 @@
             {
                "value": 76956,
                "date": "2026-10-08",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14839,7 +14983,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 62631,
-      "upper_bound": 77337,
+      "upper_bound": 76832,
       "history": {
          "lb": [
             {
@@ -14853,9 +14997,17 @@
          ],
          "ub": [
             {
+               "value": 76832,
+               "date": "2026-12-04",
+               "solver": "Schwemin2026b",
+               "hardware": "Ryzen 7 5700X + RX 6700 X",
+               "time": 58,
+               "certificate": "no"
+            },
+            {
                "value": 77337,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14863,7 +15015,7 @@
             {
                "value": 78219,
                "date": "2026-10-08",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14903,7 +15055,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 64866,
-      "upper_bound": 75827,
+      "upper_bound": 75558,
       "history": {
          "lb": [
             {
@@ -14917,9 +15069,17 @@
          ],
          "ub": [
             {
+               "value": 75558,
+               "date": "2026-12-04",
+               "solver": "Schwemin2026b",
+               "hardware": "Ryzen 7 5700X + RX 6700 X",
+               "time": 95,
+               "certificate": "no"
+            },
+            {
                "value": 75827,
                "date": "2026-11-13",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -14927,7 +15087,7 @@
             {
                "value": 76869,
                "date": "2026-10-08",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -15175,7 +15335,7 @@
             {
                "value": 523876,
                "date": "2026-11-15",
-               "solver": "DOFP2026",
+               "solver": "OptalCP_warmstart",
                "hardware": "Intel 11th Gen Core i7-1185G7",
                "time": null,
                "certificate": "no"
@@ -16327,7 +16487,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 549392,
-      "upper_bound": 796759,
+      "upper_bound": 796571,
       "history": {
          "lb": [
             {
@@ -16340,6 +16500,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 796571,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 796759,
                "date": "2026-11-07",
@@ -16391,7 +16559,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 549043,
-      "upper_bound": 797337,
+      "upper_bound": 797228,
       "history": {
          "lb": [
             {
@@ -16404,6 +16572,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 797228,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 797337,
                "date": "2026-11-07",
@@ -16447,7 +16623,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 552580,
-      "upper_bound": 798050,
+      "upper_bound": 797806,
       "history": {
          "lb": [
             {
@@ -16460,6 +16636,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 797806,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 798050,
                "date": "2026-11-07",
@@ -16511,7 +16695,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 547670,
-      "upper_bound": 795789,
+      "upper_bound": 795451,
       "history": {
          "lb": [
             {
@@ -16524,6 +16708,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 795451,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 795789,
                "date": "2026-11-07",
@@ -16567,7 +16759,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 545193,
-      "upper_bound": 798296,
+      "upper_bound": 798095,
       "history": {
          "lb": [
             {
@@ -16580,6 +16772,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 798095,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 798296,
                "date": "2026-11-07",
@@ -16623,7 +16823,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 547286,
-      "upper_bound": 795615,
+      "upper_bound": 795431,
       "history": {
          "lb": [
             {
@@ -16636,6 +16836,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 795431,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 795615,
                "date": "2026-11-07",
@@ -16679,7 +16887,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 545877,
-      "upper_bound": 796445,
+      "upper_bound": 796370,
       "history": {
          "lb": [
             {
@@ -16692,6 +16900,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 796370,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 796445,
                "date": "2026-11-07",
@@ -16735,7 +16951,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 549220,
-      "upper_bound": 797763,
+      "upper_bound": 797689,
       "history": {
          "lb": [
             {
@@ -16748,6 +16964,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 797689,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 797763,
                "date": "2026-11-07",
@@ -16791,7 +17015,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 543559,
-      "upper_bound": 796605,
+      "upper_bound": 796387,
       "history": {
          "lb": [
             {
@@ -16804,6 +17028,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 796387,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 796605,
                "date": "2026-11-07",
@@ -16847,7 +17079,7 @@
       "type": "stress-test",
       "status": "open",
       "lower_bound": 549075,
-      "upper_bound": 795154,
+      "upper_bound": 795062,
       "history": {
          "lb": [
             {
@@ -16860,6 +17092,14 @@
             }
          ],
          "ub": [
+            {
+               "value": 795062,
+               "date": "2026-12-21",
+               "solver": "Jang2026",
+               "hardware": "AMD Ryzen Threadripper PRO 3975WX",
+               "time": 10,
+               "certificate": "no"
+            },
             {
                "value": 795154,
                "date": "2026-11-07",
