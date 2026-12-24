@@ -9030,14 +9030,6 @@
       "ub": [
         {
           "value": 3696,
-          "date": "2026-12-15",
-          "solver": "EvolveOR",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
-        {
-          "value": 3696,
           "date": "2026-12-12",
           "solver": "XZC2026",
           "hardware": null,
@@ -11527,7 +11519,7 @@
         {
           "value": 5683,
           "date": "2026-12-15",
-          "solver": "EvolveOR",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -11612,14 +11604,6 @@
         }
       ],
       "ub": [
-        {
-          "value": 5768,
-          "date": "2026-12-15",
-          "solver": "EvolveOR",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 5768,
           "date": "2026-12-12",
@@ -12007,7 +11991,7 @@
         {
           "value": 6446,
           "date": "2026-12-15",
-          "solver": "EvolveOR",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "no"
