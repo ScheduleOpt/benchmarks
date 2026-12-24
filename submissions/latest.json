@@ -1,1 +1,155 @@
-[]
+[
+  {
+    "issue": 35,
+    "library": "flexible-jobshop",
+    "instance": "abz7_rdata",
+    "upper_bound": 521,
+    "previous_upper_bound": 522,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "dct-short-1000-100000-1",
+    "upper_bound": 600000,
+    "previous_upper_bound": 600019,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "dmu73",
+    "upper_bound": 6121,
+    "previous_upper_bound": 6125,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "flexible-jobshop",
+    "instance": "dpp11a",
+    "upper_bound": 2034,
+    "previous_upper_bound": 2037,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "flexible-jobshop",
+    "instance": "dpp16a",
+    "upper_bound": 2222,
+    "previous_upper_bound": 2224,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "flexible-jobshop",
+    "instance": "la30_rdata",
+    "upper_bound": 1070,
+    "previous_upper_bound": 1071,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "ta49js",
+    "upper_bound": 1958,
+    "previous_upper_bound": 1960,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_1",
+    "upper_bound": 75452,
+    "previous_upper_bound": 76114,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_2",
+    "upper_bound": 75046,
+    "previous_upper_bound": 75145,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_3",
+    "upper_bound": 75020,
+    "previous_upper_bound": 75244,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_4",
+    "upper_bound": 76552,
+    "previous_upper_bound": 76885,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_5",
+    "upper_bound": 75852,
+    "previous_upper_bound": 76123,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_6",
+    "upper_bound": 75771,
+    "previous_upper_bound": 75890,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_7",
+    "upper_bound": 76234,
+    "previous_upper_bound": 76446,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_8",
+    "upper_bound": 76316,
+    "previous_upper_bound": 76548,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_9",
+    "upper_bound": 76755,
+    "previous_upper_bound": 76832,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  },
+  {
+    "issue": 35,
+    "library": "jobshop",
+    "instance": "tai_100_100_10",
+    "upper_bound": 75391,
+    "previous_upper_bound": 75558,
+    "code": "XZC2026",
+    "validated": "2026-12-24T06:19:25Z"
+  }
+]
