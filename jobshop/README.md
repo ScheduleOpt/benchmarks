@@ -178,7 +178,7 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <tr><td>CP Optimizer</td><td>40</td><td >40</td><td>3</td><td>8%</td><td >0.96</td><td >1.02</td><td >6%</td></tr>
 <tr><td rowspan="4">tai</td><td>Cplex</td><td>40</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
 <tr><td>CP-SAT</td><td>40</td><td style="color:red">20</td><td>0</td><td>0%</td><td style="color:red">0.99</td><td style="color:red">1.12</td><td style="color:red">18%</td></tr>
-<tr><td>OptalCP</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >1.00</td><td >1.05</td><td >15%</td></tr>
+<tr><td>OptalCP</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >1.00</td><td >1.06</td><td >15%</td></tr>
 <tr><td>CP Optimizer</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >0.58</td><td >1.12</td><td >39%</td></tr>
 <tr><td rowspan="4">dct</td><td>Cplex</td><td>24</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
 <tr><td>CP-SAT</td><td>24</td><td style="color:red">18</td><td>6</td><td>25%</td><td style="color:red">1.00</td><td style="color:red">1.16</td><td style="color:red">11%</td></tr>
@@ -249,7 +249,7 @@ Random (157)
 - `tai`: 2 medium, 8 hard
 
 Industrial (44)
-- `dct`: 21 trivial, 2 medium, 1 open
+- `dct`: 21 trivial, 2 medium, 1 closed
 - `bel`: 20 trivial
 
 Stress-test (30)
@@ -632,7 +632,7 @@ Hardware and running times are hard to compare. When a reference engine reproduc
 <tr><td>dct-short-1000-10000-1</td><td>2882 x 1000</td><td>industrial</td><td>600000</td><td>600000</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dct-short-1000-10000-2</td><td>2863 x 1000</td><td>industrial</td><td>600000</td><td>600000</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dct-short-1000-10000-3</td><td>2897 x 1000</td><td>industrial</td><td>600000</td><td>600000</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
-<tr><td>dct-short-1000-100000-1</td><td>21280 x 1000</td><td>industrial</td><td>600000</td><td>600019</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>OptalCP</td></tr>
+<tr><td>dct-short-1000-100000-1</td><td>21280 x 1000</td><td>industrial</td><td>600000</td><td>600000</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>dct-short-1000-100000-2</td><td>21349 x 1000</td><td>industrial</td><td>600000</td><td>600000</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
 <tr><td>dct-short-1000-100000-3</td><td>21338 x 1000</td><td>industrial</td><td>600000</td><td>600000</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
 </table>
@@ -696,7 +696,7 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>swv04</td><td>20 x 10</td><td>random</td><td>1464</td><td>1464</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
 <tr><td>swv05</td><td>20 x 10</td><td>random</td><td>1424</td><td>1424</td><td style="background-color:green;color:white;font-weight:bold">easy</td><td>OptalCP in < 10m</td></tr>
 <tr><td>swv06</td><td>20 x 15</td><td>random</td><td>1667</td><td>1667</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 40h</td></tr>
-<tr><td>swv07</td><td>20 x 15</td><td>random</td><td>1541</td><td>1594</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2014</td></tr>
+<tr><td>swv07</td><td>20 x 15</td><td>random</td><td>1541</td><td>1594</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2011</td></tr>
 <tr><td>swv08</td><td>20 x 15</td><td>random</td><td>1694</td><td>1751</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Murovec2015</td></tr>
 <tr><td>swv09</td><td>20 x 15</td><td>random</td><td>1655</td><td>1655</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 15h</td></tr>
 <tr><td>swv10</td><td>20 x 15</td><td>random</td><td>1692</td><td>1743</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub SS2018</td></tr>
@@ -750,7 +750,7 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>ta27js</td><td>20 x 20</td><td>random</td><td>1680</td><td>1680</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
 <tr><td>ta28js</td><td>20 x 20</td><td>random</td><td>1603</td><td>1603</td><td style="background-color:green;color:white;font-weight:bold">easy</td><td>OptalCP in < 10m</td></tr>
 <tr><td>ta29js</td><td>20 x 20</td><td>random</td><td>1625</td><td>1625</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 2h</td></tr>
-<tr><td>ta30js</td><td>20 x 20</td><td>random</td><td>1562</td><td>1584</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub NS2005</td></tr>
+<tr><td>ta30js</td><td>20 x 20</td><td>random</td><td>1562</td><td>1584</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub NS2002</td></tr>
 <tr><td>ta31js</td><td>30 x 15</td><td>random</td><td>1764</td><td>1764</td><td style="background-color:green;color:white;font-weight:bold">easy</td><td>OptalCP in < 10m</td></tr>
 <tr><td>ta32js</td><td>30 x 15</td><td>random</td><td>1774</td><td>1783</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2015 | ub LLG2026</td></tr>
 <tr><td>ta33js</td><td>30 x 15</td><td>random</td><td>1791</td><td>1791</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 10h</td></tr>
@@ -760,17 +760,17 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>ta37js</td><td>30 x 15</td><td>random</td><td>1771</td><td>1771</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 2h</td></tr>
 <tr><td>ta38js</td><td>30 x 15</td><td>random</td><td>1673</td><td>1673</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 7h</td></tr>
 <tr><td>ta39js</td><td>30 x 15</td><td>random</td><td>1795</td><td>1795</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
-<tr><td>ta40js</td><td>30 x 15</td><td>random</td><td>1658</td><td>1669</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2014</td></tr>
+<tr><td>ta40js</td><td>30 x 15</td><td>random</td><td>1658</td><td>1669</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2011</td></tr>
 <tr><td>ta41js</td><td>30 x 20</td><td>random</td><td>1926</td><td>2005</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub CPO2015</td></tr>
-<tr><td>ta42js</td><td>30 x 20</td><td>random</td><td>1900</td><td>1937</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2014</td></tr>
-<tr><td>ta43js</td><td>30 x 20</td><td>random</td><td>1809</td><td>1846</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2015 | ub PLC2015</td></tr>
-<tr><td>ta44js</td><td>30 x 20</td><td>random</td><td>1961</td><td>1978</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub LLG2026</td></tr>
+<tr><td>ta42js</td><td>30 x 20</td><td>random</td><td>1900</td><td>1937</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2011</td></tr>
+<tr><td>ta43js</td><td>30 x 20</td><td>random</td><td>1809</td><td>1846</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2015 | ub PLC2014</td></tr>
+<tr><td>ta44js</td><td>30 x 20</td><td>random</td><td>1961</td><td>1977</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub EvolveOR2026</td></tr>
 <tr><td>ta45js</td><td>30 x 20</td><td>random</td><td>1997</td><td>1997</td><td style="background-color:green;color:white;font-weight:bold">easy</td><td>CP-SAT in < 10m</td></tr>
 <tr><td>ta46js</td><td>30 x 20</td><td>random</td><td>1976</td><td>2002</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub LLG2026</td></tr>
-<tr><td>ta47js</td><td>30 x 20</td><td>random</td><td>1827</td><td>1889</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2015</td></tr>
-<tr><td>ta48js</td><td>30 x 20</td><td>random</td><td>1921</td><td>1937</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub SS2018</td></tr>
-<tr><td>ta49js</td><td>30 x 20</td><td>random</td><td>1938</td><td>1960</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub LHW2024</td></tr>
-<tr><td>ta50js</td><td>30 x 20</td><td>random</td><td>1848</td><td>1923</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2015</td></tr>
+<tr><td>ta47js</td><td>30 x 20</td><td>random</td><td>1827</td><td>1889</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2014</td></tr>
+<tr><td>ta48js</td><td>30 x 20</td><td>random</td><td>1921</td><td>1936</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub EvolveOR2026</td></tr>
+<tr><td>ta49js</td><td>30 x 20</td><td>random</td><td>1938</td><td>1958</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>ta50js</td><td>30 x 20</td><td>random</td><td>1848</td><td>1923</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2014</td></tr>
 </table>
 </details>
 
@@ -788,16 +788,16 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>dmu08</td><td>20 x 20</td><td>random</td><td>3188</td><td>3188</td><td style="background-color:green;color:white;font-weight:bold">easy</td><td>OptalCP in < 10m</td></tr>
 <tr><td>dmu09</td><td>20 x 20</td><td>random</td><td>3092</td><td>3092</td><td style="background-color:green;color:white;font-weight:bold">easy</td><td>OptalCP in < 10m</td></tr>
 <tr><td>dmu10</td><td>20 x 20</td><td>random</td><td>2984</td><td>2984</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
-<tr><td>dmu11</td><td>30 x 15</td><td>random</td><td>3402</td><td>3430</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2015</td></tr>
+<tr><td>dmu11</td><td>30 x 15</td><td>random</td><td>3402</td><td>3430</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2014</td></tr>
 <tr><td>dmu12</td><td>30 x 15</td><td>random</td><td>3481</td><td>3492</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub SS2018</td></tr>
 <tr><td>dmu13</td><td>30 x 15</td><td>random</td><td>3681</td><td>3681</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 3h</td></tr>
 <tr><td>dmu14</td><td>30 x 15</td><td>random</td><td>3394</td><td>3394</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>CP-SAT in < 1m</td></tr>
 <tr><td>dmu15</td><td>30 x 15</td><td>random</td><td>3343</td><td>3343</td><td style="background-color:green;color:white;font-weight:bold">easy</td><td>OptalCP in < 10m</td></tr>
 <tr><td>dmu16</td><td>30 x 20</td><td>random</td><td>3734</td><td>3744</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2015 | ub Diaz2026</td></tr>
-<tr><td>dmu17</td><td>30 x 20</td><td>random</td><td>3733</td><td>3811</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>dmu17</td><td>30 x 20</td><td>random</td><td>3733</td><td>3809</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub EvolveOR2026</td></tr>
 <tr><td>dmu18</td><td>30 x 20</td><td>random</td><td>3844</td><td>3844</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 10h</td></tr>
 <tr><td>dmu19</td><td>30 x 20</td><td>random</td><td>3707</td><td>3764</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub CS2022</td></tr>
-<tr><td>dmu20</td><td>30 x 20</td><td>random</td><td>3632</td><td>3696</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>dmu20</td><td>30 x 20</td><td>random</td><td>3632</td><td>3696</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub EvolveOR2026</td></tr>
 <tr><td>dmu21</td><td>40 x 15</td><td>random</td><td>4380</td><td>4380</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dmu22</td><td>40 x 15</td><td>random</td><td>4725</td><td>4725</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dmu23</td><td>40 x 15</td><td>random</td><td>4668</td><td>4668</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
@@ -818,16 +818,16 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>dmu38</td><td>50 x 20</td><td>random</td><td>5713</td><td>5713</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dmu39</td><td>50 x 20</td><td>random</td><td>5747</td><td>5747</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dmu40</td><td>50 x 20</td><td>random</td><td>5577</td><td>5577</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
-<tr><td>dmu41</td><td>20 x 15</td><td>random</td><td>3176</td><td>3248</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2015</td></tr>
+<tr><td>dmu41</td><td>20 x 15</td><td>random</td><td>3176</td><td>3248</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2014</td></tr>
 <tr><td>dmu42</td><td>20 x 15</td><td>random</td><td>3339</td><td>3390</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub SS2018</td></tr>
 <tr><td>dmu43</td><td>20 x 15</td><td>random</td><td>3441</td><td>3441</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 7h</td></tr>
 <tr><td>dmu44</td><td>20 x 15</td><td>random</td><td>3414</td><td>3475</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub SS2018</td></tr>
 <tr><td>dmu45</td><td>20 x 15</td><td>random</td><td>3217</td><td>3266</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub CS2022</td></tr>
-<tr><td>dmu46</td><td>20 x 20</td><td>random</td><td>3780</td><td>4035</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2014</td></tr>
-<tr><td>dmu47</td><td>20 x 20</td><td>random</td><td>3714</td><td>3939</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2014</td></tr>
+<tr><td>dmu46</td><td>20 x 20</td><td>random</td><td>3780</td><td>4035</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2011</td></tr>
+<tr><td>dmu47</td><td>20 x 20</td><td>random</td><td>3714</td><td>3939</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2011</td></tr>
 <tr><td>dmu48</td><td>20 x 20</td><td>random</td><td>3628</td><td>3763</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub SS2018</td></tr>
 <tr><td>dmu49</td><td>20 x 20</td><td>random</td><td>3543</td><td>3706</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub LHW2024</td></tr>
-<tr><td>dmu50</td><td>20 x 20</td><td>random</td><td>3618</td><td>3729</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2015</td></tr>
+<tr><td>dmu50</td><td>20 x 20</td><td>random</td><td>3618</td><td>3729</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub PLC2014</td></tr>
 <tr><td>dmu51</td><td>30 x 15</td><td>random</td><td>4070</td><td>4151</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub LLG2026</td></tr>
 <tr><td>dmu52</td><td>30 x 15</td><td>random</td><td>4203</td><td>4297</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub LHW2024</td></tr>
 <tr><td>dmu53</td><td>30 x 15</td><td>random</td><td>4248</td><td>4378</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub CS2022</td></tr>
@@ -843,17 +843,17 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>dmu63</td><td>40 x 15</td><td>random</td><td>5245</td><td>5296</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub LLG2026</td></tr>
 <tr><td>dmu64</td><td>40 x 15</td><td>random</td><td>5155</td><td>5225</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub LLG2026</td></tr>
 <tr><td>dmu65</td><td>40 x 15</td><td>random</td><td>5122</td><td>5158</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
-<tr><td>dmu66</td><td>40 x 20</td><td>random</td><td>5526</td><td>5685</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
-<tr><td>dmu67</td><td>40 x 20</td><td>random</td><td>5661</td><td>5768</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>dmu68</td><td>40 x 20</td><td>random</td><td>5513</td><td>5733</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>dmu66</td><td>40 x 20</td><td>random</td><td>5526</td><td>5683</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub EvolveOR2026</td></tr>
+<tr><td>dmu67</td><td>40 x 20</td><td>random</td><td>5661</td><td>5768</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub EvolveOR2026</td></tr>
+<tr><td>dmu68</td><td>40 x 20</td><td>random</td><td>5513</td><td>5733</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub EvolveOR2026</td></tr>
 <tr><td>dmu69</td><td>40 x 20</td><td>random</td><td>5511</td><td>5682</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
 <tr><td>dmu70</td><td>40 x 20</td><td>random</td><td>5633</td><td>5855</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>dmu71</td><td>50 x 15</td><td>random</td><td>6129</td><td>6201</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>dmu72</td><td>50 x 15</td><td>random</td><td>6434</td><td>6448</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub LLG2026</td></tr>
-<tr><td>dmu73</td><td>50 x 15</td><td>random</td><td>6107</td><td>6125</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>dmu71</td><td>50 x 15</td><td>random</td><td>6129</td><td>6201</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub EvolveOR2026</td></tr>
+<tr><td>dmu72</td><td>50 x 15</td><td>random</td><td>6434</td><td>6446</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub EvolveOR2026</td></tr>
+<tr><td>dmu73</td><td>50 x 15</td><td>random</td><td>6107</td><td>6121</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>dmu74</td><td>50 x 15</td><td>random</td><td>6168</td><td>6196</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub SS2018</td></tr>
 <tr><td>dmu75</td><td>50 x 15</td><td>random</td><td>6123</td><td>6162</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>dmu76</td><td>50 x 20</td><td>random</td><td>6479</td><td>6705</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>dmu76</td><td>50 x 20</td><td>random</td><td>6479</td><td>6703</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub EvolveOR2026</td></tr>
 <tr><td>dmu77</td><td>50 x 20</td><td>random</td><td>6520</td><td>6723</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>dmu78</td><td>50 x 20</td><td>random</td><td>6643</td><td>6723</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>dmu79</td><td>50 x 20</td><td>random</td><td>6720</td><td>6876</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
@@ -885,16 +885,16 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <summary>Da Col and Teppan 2022 - tai</summary>
 <table>
 <tr><th>Instance</th><th>Size</th><th>Problem</th><th>LB</th><th>UB</th><th>Type</th><th>Solved by</th></tr>
-<tr><td>tai_100_100_1</td><td>100 x 100</td><td>stress-test</td><td>62843</td><td>76114</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Schwemin2026b</td></tr>
-<tr><td>tai_100_100_2</td><td>100 x 100</td><td>stress-test</td><td>62814</td><td>75145</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Schwemin2026b</td></tr>
-<tr><td>tai_100_100_3</td><td>100 x 100</td><td>stress-test</td><td>61533</td><td>75244</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Schwemin2026b</td></tr>
-<tr><td>tai_100_100_4</td><td>100 x 100</td><td>stress-test</td><td>64742</td><td>76885</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Schwemin2026b</td></tr>
-<tr><td>tai_100_100_5</td><td>100 x 100</td><td>stress-test</td><td>61766</td><td>76123</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Schwemin2026b</td></tr>
-<tr><td>tai_100_100_6</td><td>100 x 100</td><td>stress-test</td><td>61360</td><td>75890</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
-<tr><td>tai_100_100_7</td><td>100 x 100</td><td>stress-test</td><td>64040</td><td>76446</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Schwemin2026b</td></tr>
-<tr><td>tai_100_100_8</td><td>100 x 100</td><td>stress-test</td><td>63224</td><td>76548</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Schwemin2026b</td></tr>
-<tr><td>tai_100_100_9</td><td>100 x 100</td><td>stress-test</td><td>62631</td><td>76832</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Schwemin2026b</td></tr>
-<tr><td>tai_100_100_10</td><td>100 x 100</td><td>stress-test</td><td>64866</td><td>75558</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Schwemin2026b</td></tr>
+<tr><td>tai_100_100_1</td><td>100 x 100</td><td>stress-test</td><td>62843</td><td>75452</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_2</td><td>100 x 100</td><td>stress-test</td><td>62814</td><td>75046</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_3</td><td>100 x 100</td><td>stress-test</td><td>61533</td><td>75020</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_4</td><td>100 x 100</td><td>stress-test</td><td>64742</td><td>76552</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_5</td><td>100 x 100</td><td>stress-test</td><td>61766</td><td>75852</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_6</td><td>100 x 100</td><td>stress-test</td><td>61360</td><td>75771</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_7</td><td>100 x 100</td><td>stress-test</td><td>64040</td><td>76234</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_8</td><td>100 x 100</td><td>stress-test</td><td>63224</td><td>76316</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_9</td><td>100 x 100</td><td>stress-test</td><td>62631</td><td>76755</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_10</td><td>100 x 100</td><td>stress-test</td><td>64866</td><td>75391</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>tai_100_1000_1</td><td>100 x 1000</td><td>stress-test</td><td>522298</td><td>525389</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_2</td><td>100 x 1000</td><td>stress-test</td><td>530375</td><td>530375</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_3</td><td>100 x 1000</td><td>stress-test</td><td>530560</td><td>530560</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
@@ -918,43 +918,40 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 </table>
 </details>
 
-<br/>*AI assistant noticed the lower bound reported for `tai_1000_1000_10` by Hexaly2026 is exactly the Calier lower bound for `tai_1000_1000_1` and warns it may be a data manipulation mistake*
-
 ### Publications (best known solutions)
 The upper and lower bounds come from: 
 
-- NS2005 (1 bounds - ta30js) : **Eugeniusz Nowicki and Czesław Smutnicki** (2002). Some new tools to solve the job shop problem. Raport serii: Preprinty, 60.
+- NS2002 (1 bounds - ta30js) : **Eugeniusz Nowicki and Czesław Smutnicki** (2002). Some new tools to solve the job shop problem. Raport serii: Preprinty, 60.
 
-- GR2014 (5 bounds in swv, ta and dmu) : **José Fernando Gonçalves and Mauricio G. C. Resende** (2014). An extended Akers graphical method with a biased random‐key genetic algorithm for job‐shop scheduling. International Transactions in Operational Research, 21(2), 215-246.
+- GR2011 (5 bounds in swv, ta and dmu) : **José Fernando Gonçalves and Mauricio G. C. Resende** (2011). [An extended Akers graphical method with a biased random‐key genetic algorithm for job‐shop scheduling](https://doi.org/10.1111/itor.12044). International Transactions in Operational Research, 21(2), 215-246. AT&T Labs Research Technical Report, February 2011, rev. July 2013; journal version 2014
 
-- Murovec2015 (1 bounds - swv08) : Personal communication to Optimizizer probably based on **Borut Murovec** (2015). Job-shop local-search move evaluation without direct consideration of the criterion’s value. European Journal of Operational Research, 241(2), 320-329.
+- PLC2014 (6 bounds in ta and dmu) : **Bo Peng, Zhipeng Lü and T. C. E. Cheng** (2014). [A tabu search/path relinking algorithm to solve the job shop scheduling problem](https://arxiv.org/abs/1402.5613). Computers & Operations Research, 53, 154-164. arXiv:1402.5613, submitted 23 February 2014; journal version 2015
+
+- Murovec2015 (1 bounds - swv08) : Personal communication to Optimizizer probably based on **Borut Murovec** (2015). [Job-shop local-search move evaluation without direct consideration of the criterion’s value](https://doi.org/10.1016/j.ejor.2014.08.044). European Journal of Operational Research, 241(2), 320-329.
 
 - CPO2015 (4 bounds in ta and dmu) : **Petr Vilím, Philippe Laborie and Paul Shaw** (2015). [Failure-directed search for constraint-based scheduling](https://vilim.eu/petr/cpaior2015.pdf). In CPAIOR 2015 proceedings. [Detailed experimental results](https://vilim.eu/petr/cpaior2015-results.pdf).
 
-- PLC2015 (6 bounds in ta and dmu) : **Bo Peng, Zhipeng Lü and T. C. E. Cheng** (2015). [A tabu search/path relinking algorithm to solve the job shop scheduling problem](https://arxiv.org/abs/1402.5613). Computers & Operations Research, 53, 154-164.
+- SS2018 (6 bounds in swv and dmu) : **Oleg V. Shylo and Hesam Shams** (2018). [Boosting binary optimization via binary classification: A case study of job shop scheduling](https://arxiv.org/abs/1808.10813).
 
-- SS2018 (7 bounds in swv, ta and dmu) : **Oleg V. Shylo and Hesam Shams** (2018). [Boosting binary optimization via binary classification: A case study of job shop scheduling](https://arxiv.org/abs/1808.10813).
+- CS2022 (5 bounds in dmu) : **Oscar Hernández Constantino and Carlos Segura** (2022). [A parallel memetic algorithm with explicit management of diversity for the job shop scheduling problem](https://doi.org/10.1007/s10489-021-02406-2). Applied Intelligence, 52(1), 141-153.
 
-- CS2022 (5 bounds in dmu) : **Oscar Hernández Constantino and Carlos Segura** (2022). A parallel memetic algorithm with explicit management of diversity for the job shop scheduling problem. Applied Intelligence, 52(1), 141-153. [available online](https://doi.org/10.1007/s10489-021-02406-2)
+- LHW2024 (4 bounds in dmu) : **Mingjie Li, Jin-Kao Hao and Qinghua Wu** (2024). [Combining Hash-based Tabu Search and Frequent Pattern Mining for Job-Shop Scheduling](https://doi.org/10.1080/24725854.2025.2532071). IISE Transactions. Manuscript circulated 2024; published online 7 October 2025, IISE Transactions 58(6), 722-737, issue 2026
 
-- LHW2024 (5 bounds in ta and dmu) : **Mingjie Li, Jin-Kao Hao & Qinghua Wu** (2025). Combining Hash-based Tabu Search and Frequent Pattern Mining for Job-Shop Scheduling. IISE Transactions.
+- CdGKGC2025 (1 bounds - dmu72) : **Marc-Emmanuel Coupvent des Graviers, Lotfi Kobrosly, Christophe Guettier, and Tristan Cazenave** (2025). [Updating Lower and Upper Bounds for the Job-Shop Scheduling Problem Test Instances](https://arxiv.org/abs/2504.16106). arXiv:2504.16106, submitted 17 April 2025
 
-- CdGKGC2025 (1 bounds - dmu72) : **Marc-Emmanuel Coupvent des Graviers, Lotfi Kobrosly, Christophe Guettier, and Tristan Cazenave** (2025). [Updating Lower and Upper Bounds for the Job-Shop Scheduling Problem Test Instances](https://arxiv.org/abs/2504.16106).
+- LLG2026 (9 bounds in ta and dmu) : **Qihao Liu, Xinyu Li, and Liang Gao** (2026) A Knowledge-Driven Decoupling and Coordinated Optimization Framework Based on Decision-Variable Parameterization and Release for the Job-Shop Scheduling Problem
 
-- LLG2026 (11 bounds in ta and dmu) : **Qihao Liu, Xinyu Li, and Liang Gao** (2026) A Knowledge-Driven Decoupling and Coordinated Optimization Framework Based on Decision-Variable Parameterization and Release for the Job-Shop Scheduling Problem
+- Diaz2026 (2 bounds - dmu16 and dmu61) : **Hernan Diaz Rodriguez** (2026) [Issue report \#9](https://github.com/ScheduleOpt/benchmarks/issues/9) A memetic algorithm with path-relinking crossover between elite schedules, tabu search on the N7 neighbourhood (Zhang et al. tenure) with GTA-style guided tenure, and restarts; The initial population contains good solutions already.
 
-- Diaz2026 (2 bounds - dmu16 and dmu61) : **Hernan Diaz Rodriguez** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/9) A memetic algorithm with path-relinking crossover between elite schedules, tabu search on the N7 neighbourhood (Zhang et al. tenure) with GTA-style guided tenure, and restarts; The initial population contains good solutions already.
+- AMFCV2026 (9 bounds in tai) : **André Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) Agent-written heuristics versus commercial solvers on unsolved job-shop benchmark instances arXiv:2611.17682; also reported in [issue \#19](https://github.com/ScheduleOpt/benchmarks/issues/19)
 
-- Schwemin2026b (9 bounds in tai) : **Marcel Schwemin** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/18) OptalCP on CPU and N7 Tabu on GPU
+- XZC2026 (18 bounds in ta, dmu, tai and dct) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents arXiv:2612.38480, submitted 23 December 2026; bounds first reported in [issue \#21](https://github.com/ScheduleOpt/benchmarks/issues/21) on 2026-11-26 and in a second issue report on 2026-12-12
 
-- AMFCV2026 (9 bounds in tai) : **André Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) [arXiv preprint arXiv:2611.17682](https://arxiv.org/abs/2611.17682) Agent-written heuristics versus commercial solvers on unsolved job-shop benchmark instances AI generated heuristics; also reported at https://github.com/ScheduleOpt/benchmarks/issues/19
+- EvolveOR (10 bounds in ta and dmu) : **EvolveOR** (2026) [EvolveOR](https://evolveor.github.io/) Bounds reported 2026-12-15
 
-- XZC2026 (10 bounds in dmu) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/21)
+- Jang2026 (10 bounds in tai) : **Jee Hwan Jang** (2026) [Issue report \#31](https://github.com/ScheduleOpt/benchmarks/issues/31) 2026-12-21
 
-- Jang2026 (10 bounds in tai) : **Jee Hwan Jang** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/31)
-
-- OptalCP_warmstart (8 bounds in dmu and tai) : **OptalCP** (2026) The best-known upper-bounds were provided as starting solution to OptalCP, and ran for 10 minutes
-
+- OptalCP_warmstart (4 bounds in dmu and tai) : **OptalCP** (2026) [Personal communication] The best-known upper-bounds were provided as starting solution to OptalCP, and ran for 10 minutes
 
 All other bounds were found by OptalCP except 4 bounds by CP-SAT and 1 by Hexaly. The cited papers may use an engine directly like [CPO2015] or as part of an algorithm like [CdGKGC2025].
 

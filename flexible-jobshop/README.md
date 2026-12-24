@@ -91,7 +91,7 @@ Currently the instances are distributed as follows
 Machine-independent flexible jobshop
 - `abz` : 1 easy, 1 hard, 5 closed, 5 open
 - `car` : 16 trivial, 2 easy, 1 medium, 1 closed
-- `la` : 25 trivial, 5 easy, 7 medium, 2 hard, 12 closed, 9 open
+- `la` : 25 trivial, 5 easy, 7 medium, 2 hard, 16 closed, 5 open
 
 ### Standardized 10 minutes benchmark
 
@@ -102,9 +102,9 @@ Machine-independent flexible jobshop
 
 <table>
 <tr><th>Instance</th><th>Size</th><th>sdata</th><th>edata</th><th>rdata</th><th>vdata</th><th>Solved by</th></tr>
-<tr><td>abz7</td><td>20 x 15</td><td style="background-color:green;color:white;font-weight:bold">656</td><td style="background-color:gray;color:white;font-weight:bold">604 / 610</td><td style="background-color:gray;color:white;font-weight:bold">497 / 522</td><td style="background-color:purple;color:white;font-weight:bold">492</td><td>OptalCP | CPO2013 / Quintiq | CdGKGC2025 / DLLSXG2019 | Quintiq</td></tr>
-<tr><td>abz8</td><td>20 x 15</td><td style="background-color:purple;color:white;font-weight:bold">667</td><td style="background-color:gray;color:white;font-weight:bold">625 / 636</td><td style="background-color:gray;color:white;font-weight:bold">509 / 535</td><td style="background-color:purple;color:white;font-weight:bold">506</td><td>OptalCP | CPO2013 | CdGKGC2025 / DLLSXG2019 | OptalCP / XZC2026</td></tr>
-<tr><td>abz9</td><td>20 x 15</td><td style="background-color:purple;color:white;font-weight:bold">678</td><td style="background-color:red;color:white;font-weight:bold">644</td><td style="background-color:gray;color:white;font-weight:bold">517 / 536</td><td style="background-color:purple;color:white;font-weight:bold">497</td><td>OptalCP | CPO2013 | CPO2013 / Quintiq | OptalCP / Quintiq</td></tr>
+<tr><td>abz7</td><td>20 x 15</td><td style="background-color:green;color:white;font-weight:bold">656</td><td style="background-color:gray;color:white;font-weight:bold">604 / 610</td><td style="background-color:gray;color:white;font-weight:bold">497 / 520</td><td style="background-color:purple;color:white;font-weight:bold">492</td><td>OptalCP | CPO2013 / Quintiq | CdGKGC2025 / Chen2026 | Quintiq</td></tr>
+<tr><td>abz8</td><td>20 x 15</td><td style="background-color:purple;color:white;font-weight:bold">667</td><td style="background-color:gray;color:white;font-weight:bold">625 / 636</td><td style="background-color:gray;color:white;font-weight:bold">509 / 533</td><td style="background-color:purple;color:white;font-weight:bold">506</td><td>OptalCP | CPO2013 | CdGKGC2025 / Chen2026 | OptalCP / XZC2026</td></tr>
+<tr><td>abz9</td><td>20 x 15</td><td style="background-color:purple;color:white;font-weight:bold">678</td><td style="background-color:red;color:white;font-weight:bold">644</td><td style="background-color:gray;color:white;font-weight:bold">517 / 534</td><td style="background-color:purple;color:white;font-weight:bold">497</td><td>OptalCP | CPO2013 | CPO2013 / Chen2026 | OptalCP / Quintiq</td></tr>
 </table>
 
 <br/>
@@ -123,15 +123,15 @@ Machine-independent flexible jobshop
 <table>
 <tr><th>Instance</th><th>Size</th><th>sdata</th><th>edata</th><th>rdata</th><th>vdata</th><th>Solved by</th></tr>
 <tr><td>la21</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1046</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1009</td><td style="background-color:gray;color:white;font-weight:bold">809 / 825</td><td style="background-color:orange;color:white;font-weight:bold">800</td><td>OptalCP | CdGKGC2025 / Quintiq | OptalCP</td></tr>
-<tr><td>la22</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">927</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">880</td><td style="background-color:gray;color:white;font-weight:bold">745 / 753</td><td style="background-color:purple;color:white;font-weight:bold">733</td><td>OptalCP | CdGKGC2025 / DLLSXG2019 | OptalCP / CPO2013</td></tr>
+<tr><td>la22</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">927</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">880</td><td style="background-color:gray;color:white;font-weight:bold">745 / 753</td><td style="background-color:purple;color:white;font-weight:bold">733</td><td>OptalCP | CdGKGC2025 / CPO2013 | OptalCP / CPO2013</td></tr>
 <tr><td>la23</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1032</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">950</td><td style="background-color:gray;color:white;font-weight:bold">820 / 831</td><td style="background-color:orange;color:white;font-weight:bold">809</td><td>OptalCP | CdGKGC2025 / DLLSXG2019 | OptalCP</td></tr>
 <tr><td>la24</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">935</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">908</td><td style="background-color:gray;color:white;font-weight:bold">780 / 795</td><td style="background-color:purple;color:white;font-weight:bold">773</td><td>OptalCP | CdGKGC2025 / DLLSXG2019 | OptalCP</td></tr>
 <tr><td>la25</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">977</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">936</td><td style="background-color:gray;color:white;font-weight:bold">771 / 779</td><td style="background-color:purple;color:white;font-weight:bold">751</td><td>OptalCP | CdGKGC2025 / DLLSXG2019 | OptalCP / Quintiq</td></tr>
-<tr><td>la26</td><td>20 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1218</td><td style="background-color:green;color:white;font-weight:bold">1106</td><td style="background-color:gray;color:white;font-weight:bold">1056 / 1057</td><td style="background-color:orange;color:white;font-weight:bold">1052</td><td>OptalCP | MG2000 / Quintiq | OptalCP</td></tr>
+<tr><td>la26</td><td>20 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1218</td><td style="background-color:green;color:white;font-weight:bold">1106</td><td style="background-color:purple;color:white;font-weight:bold">1056</td><td style="background-color:orange;color:white;font-weight:bold">1052</td><td>OptalCP | MG2000 / Chen2026 | OptalCP</td></tr>
 <tr><td>la27</td><td>20 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1235</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1181</td><td style="background-color:purple;color:white;font-weight:bold">1085</td><td style="background-color:orange;color:white;font-weight:bold">1084</td><td>OptalCP | MG2000 / Quintiq | OptalCP</td></tr>
-<tr><td>la28</td><td>20 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1216</td><td style="background-color:red;color:white;font-weight:bold">1142</td><td style="background-color:gray;color:white;font-weight:bold">1075 / 1076</td><td style="background-color:orange;color:white;font-weight:bold">1069</td><td>OptalCP | CPO2013 | MG2000 / Quintiq | OptalCP</td></tr>
-<tr><td>la29</td><td>20 x 10</td><td style="background-color:green;color:white;font-weight:bold">1152</td><td style="background-color:green;color:white;font-weight:bold">1107</td><td style="background-color:gray;color:white;font-weight:bold">993 / 994</td><td style="background-color:purple;color:white;font-weight:bold">993</td><td>OptalCP | OptalCP / Quintiq</td></tr>
-<tr><td>la30</td><td>20 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1355</td><td style="background-color:red;color:white;font-weight:bold">1188</td><td style="background-color:gray;color:white;font-weight:bold">1068 / 1071</td><td style="background-color:purple;color:white;font-weight:bold">1068</td><td>OptalCP | CPO2013 | OptalCP / Quintiq</td></tr>
+<tr><td>la28</td><td>20 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1216</td><td style="background-color:red;color:white;font-weight:bold">1142</td><td style="background-color:purple;color:white;font-weight:bold">1075</td><td style="background-color:orange;color:white;font-weight:bold">1069</td><td>OptalCP | CPO2013 | MG2000 / Chen2026 | OptalCP</td></tr>
+<tr><td>la29</td><td>20 x 10</td><td style="background-color:green;color:white;font-weight:bold">1152</td><td style="background-color:green;color:white;font-weight:bold">1107</td><td style="background-color:purple;color:white;font-weight:bold">993</td><td style="background-color:purple;color:white;font-weight:bold">993</td><td>OptalCP | OptalCP / Chen2026 | OptalCP / Quintiq</td></tr>
+<tr><td>la30</td><td>20 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1355</td><td style="background-color:red;color:white;font-weight:bold">1188</td><td style="background-color:purple;color:white;font-weight:bold">1068</td><td style="background-color:purple;color:white;font-weight:bold">1068</td><td>OptalCP | CPO2013 | OptalCP / Chen2026 | OptalCP / Quintiq</td></tr>
 <tr><td>la31</td><td>30 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1784</td><td style="background-color:green;color:white;font-weight:bold">1532</td><td style="background-color:orange;color:white;font-weight:bold">1520</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1520</td><td>OptalCP | CP-SAT</td></tr>
 <tr><td>la32</td><td>30 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1850</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1698</td><td style="background-color:purple;color:white;font-weight:bold">1657</td><td style="background-color:purple;color:white;font-weight:bold">1657</td><td>OptalCP | OptalCP / Quintiq</td></tr>
 <tr><td>la33</td><td>30 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1719</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1547</td><td style="background-color:purple;color:white;font-weight:bold">1497</td><td style="background-color:purple;color:white;font-weight:bold">1497</td><td>OptalCP | OptalCP / Quintiq | OptalCP / MG2000</td></tr>
@@ -173,13 +173,15 @@ Despite their modest size many of these instances are still open.
 <tr><td>mk07</td><td>20 x 5</td><td>flexible jobshop</td><td>139</td><td>139</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
 <tr><td>mk08</td><td>20 x 10</td><td>flexible jobshop</td><td>523</td><td>523</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>mk09</td><td>20 x 10</td><td>flexible jobshop</td><td>307</td><td>307</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
-<tr><td>mk10</td><td>20 x 15</td><td>flexible jobshop</td><td>189</td><td>193</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>Quintiq</td></tr>
+<tr><td>mk10</td><td>20 x 15</td><td>flexible jobshop</td><td>189</td><td>192</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Quintiq | ub tightbound2026</td></tr>
 <tr><td>mk11</td><td>30 x 5</td><td>flexible jobshop</td><td>609</td><td>609</td><td style="background-color:green;color:white;font-weight:bold">easy</td><td>CP-SAT in < 2m</td></tr>
 <tr><td>mk12</td><td>30 x 10</td><td>flexible jobshop</td><td>508</td><td>508</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>mk13</td><td>30 x 10</td><td>flexible jobshop</td><td>383</td><td>383</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb ToukoUrsin2026a | ub ToukoUrsin2026b</td></tr>
 <tr><td>mk14</td><td>30 x 15</td><td>flexible jobshop</td><td>694</td><td>694</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>mk15</td><td>30 x 15</td><td>flexible jobshop</td><td>333</td><td>333</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 2h</td></tr>
 </table>
+
+*lower bound of 192 for mk10 is under review*
 
 #### Dauzère-Pérès and Paulli (1994)
 
@@ -190,19 +192,19 @@ Despite their modest size many of these instances are still open.
 <tr><td>dpp03a</td><td>10 x 5</td><td>flexible jobshop</td><td>2228</td><td>2228</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dpp04a</td><td>10 x 5</td><td>flexible jobshop</td><td>2503</td><td>2503</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">trivial</td><td>OptalCP in < 1m</td></tr>
 <tr><td>dpp05a</td><td>10 x 5</td><td>flexible jobshop</td><td>2195</td><td>2197</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub valeriy2026</td></tr>
-<tr><td>dpp06a</td><td>10 x 5</td><td>flexible jobshop</td><td>2164</td><td>2169</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>CdGKGC2025</td></tr>
-<tr><td>dpp07a</td><td>15 x 8</td><td>flexible jobshop</td><td>2216</td><td>2249</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2013 | ub Schwemin2026</td></tr>
+<tr><td>dpp06a</td><td>10 x 5</td><td>flexible jobshop</td><td>2164</td><td>2165</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Chen2026</td></tr>
+<tr><td>dpp07a</td><td>15 x 8</td><td>flexible jobshop</td><td>2216</td><td>2246</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2013 | ub Chen2026</td></tr>
 <tr><td>dpp08a</td><td>15 x 8</td><td>flexible jobshop</td><td>2061</td><td>2061</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 10h</td></tr>
 <tr><td>dpp09a</td><td>15 x 8</td><td>flexible jobshop</td><td>2061</td><td>2061</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
 <tr><td>dpp10a</td><td>15 x 8</td><td>flexible jobshop</td><td>2212</td><td>2241</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CPO2013 | ub Quintiq</td></tr>
-<tr><td>dpp11a</td><td>15 x 8</td><td>flexible jobshop</td><td>2019</td><td>2037</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Quintiq</td></tr>
-<tr><td>dpp12a</td><td>15 x 8</td><td>flexible jobshop</td><td>1969</td><td>1984</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Quintiq</td></tr>
-<tr><td>dpp13a</td><td>20 x 10</td><td>flexible jobshop</td><td>2206</td><td>2227</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Haotian2026</td></tr>
+<tr><td>dpp11a</td><td>15 x 8</td><td>flexible jobshop</td><td>2019</td><td>2025</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Chen2026</td></tr>
+<tr><td>dpp12a</td><td>15 x 8</td><td>flexible jobshop</td><td>1969</td><td>1973</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Chen2026</td></tr>
+<tr><td>dpp13a</td><td>20 x 10</td><td>flexible jobshop</td><td>2206</td><td>2223</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Chen2026</td></tr>
 <tr><td>dpp14a</td><td>20 x 10</td><td>flexible jobshop</td><td>2161</td><td>2161</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub Quintiq</td></tr>
 <tr><td>dpp15a</td><td>20 x 10</td><td>flexible jobshop</td><td>2161</td><td>2161</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub Quintiq</td></tr>
-<tr><td>dpp16a</td><td>20 x 10</td><td>flexible jobshop</td><td>2202</td><td>2224</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Schwemin2026</td></tr>
-<tr><td>dpp17a</td><td>20 x 10</td><td>flexible jobshop</td><td>2089</td><td>2105</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Quintiq</td></tr>
-<tr><td>dpp18a</td><td>20 x 10</td><td>flexible jobshop</td><td>2057</td><td>2070</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Quintiq</td></tr>
+<tr><td>dpp16a</td><td>20 x 10</td><td>flexible jobshop</td><td>2202</td><td>2217</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Chen2026</td></tr>
+<tr><td>dpp17a</td><td>20 x 10</td><td>flexible jobshop</td><td>2089</td><td>2093</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CdGKGC2025 | ub Chen2026</td></tr>
+<tr><td>dpp18a</td><td>20 x 10</td><td>flexible jobshop</td><td>2057</td><td>2059</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Chen2026</td></tr>
 </table>
 
 ## Routing
@@ -237,8 +239,8 @@ The `behnke` instances, from Behnke and Geiger (2012), model a flexible job shop
 <tr><td>behnke11</td><td>50 x 20</td><td>flexible jobshop</td><td>223</td><td>224</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb DOFP2026a | ub Hein2026</td></tr>
 <tr><td>behnke12</td><td>50 x 20</td><td>flexible jobshop</td><td>213</td><td>214</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb DOFP2026a | ub Hein2026</td></tr>
 <tr><td>behnke13</td><td>50 x 20</td><td>flexible jobshop</td><td>223</td><td>224</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub XZC2026</td></tr>
-<tr><td>behnke14</td><td>50 x 20</td><td>flexible jobshop</td><td>221</td><td>225</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub Hein2026</td></tr>
-<tr><td>behnke15</td><td>50 x 20</td><td>flexible jobshop</td><td>220</td><td>223</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub Hein2026</td></tr>
+<tr><td>behnke14</td><td>50 x 20</td><td>flexible jobshop</td><td>221</td><td>223</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub Chen2026</td></tr>
+<tr><td>behnke15</td><td>50 x 20</td><td>flexible jobshop</td><td>220</td><td>222</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub Chen2026</td></tr>
 <tr><td>behnke16</td><td>100 x 20</td><td>flexible jobshop</td><td>392</td><td>393</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub Hein2026</td></tr>
 <tr><td>behnke17</td><td>100 x 20</td><td>flexible jobshop</td><td>392</td><td>392</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb DOFP2026a | ub Hein2026</td></tr>
 <tr><td>behnke18</td><td>100 x 20</td><td>flexible jobshop</td><td>390</td><td>391</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb DOFP2026a | ub Hein2026</td></tr>
@@ -286,6 +288,7 @@ The `behnke` instances, from Behnke and Geiger (2012), model a flexible job shop
 <tr><td>behnke60</td><td>100 x 60</td><td>flexible jobshop</td><td>397</td><td>397</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb DOFP2026a | ub ToukoUrsin2026b</td></tr>
 </table>
 
+*Many lower bounds are currently under verification : Behnke 7, 11-20, 35-36, 51, 54 and lower bounds by CP-SAT may be incorrect*
 
 ## Publications 
 
@@ -316,35 +319,35 @@ The instances come from the following publications
 
 The upper and lower bounds come from
 
-- MG2000 (4 bounds in la) : **Monaldo Mastrolilli and Luca Maria Gambardella** (2000). Effective neighbourhood functions for the flexible job shop problem. Journal of Scheduling, 3, 3-20.
+- MG2000 (4 bounds in la) : **Monaldo Mastrolilli and Luca Maria Gambardella** (2000). [Effective neighbourhood functions for the flexible job shop problem](https://doi.org/10.1002/(SICI)1099-1425(200001/02)3:1%3C3::AID-JOS32%3E3.0.CO;2-Y). Journal of Scheduling, 3, 3-20.
 
-- Quintiq (27 bounds in mk, abz, la and dpp) : **Quintiq** (2013) [FJSSP world records](http://www.quintiq.com/optimization/fjssp-world-records.html) Archived by the Internet Wayback Machine
+- Quintiq (17 bounds in mk, abz, la and dpp) : **Quintiq** (2013) [FJSSP world records](http://www.quintiq.com/optimization/fjssp-world-records.html) Archived by the Internet Wayback Machine
 
-- CPO2013 (14 bounds in abz, la and dpp) : **Jean-François Puget** (2013) [Solving flexible job shop scheduling problems (CP Optimizer 12.6)](https://www.ibm.com/developerworks/community/blogs/jfp/entry/solving_flexible_job_shop_scheduling_problems?lang=en) Archived by the Internet Wayback Machine
+- CPO2013 (15 bounds in abz, la and dpp) : **Jean-François Puget** (2013) [Solving flexible job shop scheduling problems (CP Optimizer 12.6)](https://www.ibm.com/developerworks/community/blogs/jfp/entry/solving_flexible_job_shop_scheduling_problems?lang=en) Archived by the Internet Wayback Machine
 
-- DLLSXG2019 (6 bounds in abz and la) : **Junwen Ding, Zhipeng Lü, Chu-Min Li, Liji Shen, Liping Xu and Fred Glover** (2019). [A two-individual based evolutionary algorithm for the flexible job shop scheduling problem](https://dl.acm.org/doi/pdf/10.1609/aaai.v33i01.33012262). In Proceedings of the AAAI Conference on Artificial Intelligence.
+- DLLSXG2019 (3 bounds in la) : **Junwen Ding, Zhipeng Lü, Chu-Min Li, Liji Shen, Liping Xu and Fred Glover** (2019). [A two-individual based evolutionary algorithm for the flexible job shop scheduling problem](https://dl.acm.org/doi/pdf/10.1609/aaai.v33i01.33012262). In Proceedings of the AAAI Conference on Artificial Intelligence.
 
-- CdGKGC2025 (15 bounds in abz, car, la and dpp) : **Marc-Emmanuel Coupvent des Graviers, Lotfi Kobrosly, Christophe Guettier, and Tristan Cazenave** (2025). [Updating Lower and Upper Bounds for the Job-Shop Scheduling Problem Test Instances](https://arxiv.org/abs/2504.16106).
+- CdGKGC2025 (14 bounds in abz, car, la and dpp) : **Marc-Emmanuel Coupvent des Graviers, Lotfi Kobrosly, Christophe Guettier, and Tristan Cazenave** (2025). [Updating Lower and Upper Bounds for the Job-Shop Scheduling Problem Test Instances](https://arxiv.org/abs/2504.16106). arXiv:2504.16106, submitted 17 April 2025
 
 - DOFP2026a (15 bounds in behnke) : **Diego Olivier Fernandez Pons** (2026) [Personal communication] Study / test to improve OptalCP
 
-- ToukoUrsin2026a (1 bounds - mk13) : **Touko Ursin** (2026) [Issue report \#11] Assignment relaxation of the flexible jobshop combined with one well chosen energy constraint
+- ToukoUrsin2026a (1 bounds - mk13) : **Touko Ursin** (2026) [Issue report \#11](https://github.com/ScheduleOpt/benchmarks/issues/11) Assignment relaxation of the flexible jobshop combined with one well chosen energy constraint
 
-- ToukoUrsin2026b (3 bounds in mk and behnke) : **Touko Ursin** (2026) [Issue reports \#10, \#12, \#13] Method unknown
+- ToukoUrsin2026b (3 bounds in mk and behnke) : **Touko Ursin** (2026) [Issue reports \#10, \#12, \#13](https://github.com/ScheduleOpt/benchmarks/issues/10) Method unknown; also [issue \#12](https://github.com/ScheduleOpt/benchmarks/issues/12) and [issue \#13](https://github.com/ScheduleOpt/benchmarks/issues/13)
 
-- Schwemin2026 (2 bounds - dpp07a and dpp16a) : **Marcel Schwemin** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/15) N7 Tabu with time-slabs from initial population, on GPU
+- Peng2026 (10 bounds in behnke) : **Zixin Peng** (2026) [Issue report \#17](https://github.com/ScheduleOpt/benchmarks/issues/17) 2026-11-09
 
-- Peng2026 (10 bounds in behnke) : **Zixin Peng** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/17) 2026-11-09
+- AMFCV2026 (2 bounds - behnke38 and behnke56) : **André Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) Agent-written heuristics versus commercial solvers on unsolved job-shop benchmark instances arXiv:2611.17682; also reported in [issue \#19](https://github.com/ScheduleOpt/benchmarks/issues/19)
 
-- AMFCV2026 (2 bounds - behnke38 and behnke56) : **André Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) [arXiv preprint arXiv:2611.17682](https://arxiv.org/abs/2611.17682) Agent-written heuristics versus commercial solvers on unsolved job-shop benchmark instances; also reported at https://github.com/ScheduleOpt/benchmarks/issues/19
+- XZC2026 (6 bounds in abz and behnke) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents arXiv:2612.38480, submitted 23 December 2026; bounds first reported in [issue \#21](https://github.com/ScheduleOpt/benchmarks/issues/21) on 2026-11-26 and in a second issue report on 2026-12-12
 
-- XZC2026 (6 bounds in abz and behnke) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/21)
+- valeriy2026 (1 bounds - dpp05a) : **Valeriy** (2026) [Issue report \#22](https://github.com/ScheduleOpt/benchmarks/issues/22) 2026-12-03
 
-- valeriy2026 (1 bounds - dpp05a) : **Valeriy** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/22)
+- Hein2026 (7 bounds in behnke) : **Andreas M. Hein** (2026) [Issue report \#29](https://github.com/ScheduleOpt/benchmarks/issues/29) 2026-12-14
 
-- Haotian2026 (1 bounds - dpp13a) : **Haotian Zhang** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/27)
+- tightbound2026 (1 bounds - mk10) : **Marek Thomas van der Hoeven** (2026) [Issue report \#32](https://github.com/ScheduleOpt/benchmarks/issues/32) 2026-12-21
 
-- Hein2026 (9 bounds in behnke) : **Andreas M. Hein** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/29)
+- Chen2026 (11 bounds in abz, la, dpp and behnke) : **Renjun Chen** (2026) [Issue report \#34](https://github.com/ScheduleOpt/benchmarks/issues/34) 2026-12-24; Huazhong University of Science and Technology; HybridSpace framework, algorithm designed by GPT-6.2 (Sol)
 
 
 

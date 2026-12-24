@@ -231,7 +231,7 @@
         {
           "value": 172,
           "date": "2008-01-01",
-          "solver": "ZG2008",
+          "solver": "ZGLL2008",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -327,7 +327,7 @@
         {
           "value": 139,
           "date": "2008-01-01",
-          "solver": "ZG2008",
+          "solver": "ZGLL2008",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -439,7 +439,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 189,
-    "upper_bound": 193,
+    "upper_bound": 192,
     "history": {
       "lb": [
         {
@@ -452,6 +452,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 192,
+          "date": "2026-12-21",
+          "solver": "tightbound2026",
+          "hardware": "Apple M4 Max",
+          "time": null,
+          "certificate": "no"
+        },        
         {
           "value": 193,
           "date": "2026-01-01",
@@ -1159,7 +1167,7 @@
     "type": "machine-independent flexible jobshop",
     "status": "open",
     "lower_bound": 497,
-    "upper_bound": 522,
+    "upper_bound": 520,
     "history": {
       "lb": [
         {
@@ -1181,8 +1189,24 @@
       ],
       "ub": [
         {
+          "value": 520,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 521,
+          "date": "2026-12-24",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
           "value": 522,
-          "date": "2019-01-01",
+          "date": "2016-01-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -1335,7 +1359,7 @@
     "type": "machine-independent flexible jobshop",
     "status": "open",
     "lower_bound": 509,
-    "upper_bound": 535,
+    "upper_bound": 533,
     "history": {
       "lb": [
         {
@@ -1357,8 +1381,16 @@
       ],
       "ub": [
         {
+          "value": 533,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
           "value": 535,
-          "date": "2019-01-01",
+          "date": "2016-01-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -1511,7 +1543,7 @@
     "type": "machine-independent flexible jobshop",
     "status": "open",
     "lower_bound": 517,
-    "upper_bound": 536,
+    "upper_bound": 534,
     "history": {
       "lb": [
         {
@@ -1532,6 +1564,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 534,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 536,
           "date": "2026-01-01",
@@ -2598,7 +2638,7 @@
         },
         {
           "value": 4910,
-          "date": "2015-01-01",
+          "date": "2015-11-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -7349,17 +7389,17 @@
       ],
       "ub": [
         {
-          "value": 753,
-          "date": "2019-01-01",
-          "solver": "DLLSXG2019",
+          "value": 755,
+          "date": "2013-11-22",
+          "solver": "CPO2013",
           "hardware": null,
           "time": null,
           "certificate": "no"
         },
         {
-          "value": 755,
-          "date": "2013-11-22",
-          "solver": "CPO2013",
+          "value": 753,
+          "date": "2013-11-01",
+          "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -7534,7 +7574,7 @@
       "ub": [
         {
           "value": 831,
-          "date": "2019-01-01",
+          "date": "2013-03-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -7718,7 +7758,7 @@
       "ub": [
         {
           "value": 795,
-          "date": "2019-01-01",
+          "date": "2015-11-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -7918,7 +7958,7 @@
       "ub": [
         {
           "value": 779,
-          "date": "2019-01-01",
+          "date": "2016-01-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -8093,9 +8133,9 @@
     "family": "la",
     "family_long": "Hurink, Jurisch and Thole 1994",
     "type": "machine-independent flexible jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 1056,
-    "upper_bound": 1057,
+    "upper_bound": 1056,
     "history": {
       "lb": [
         {
@@ -8108,6 +8148,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 1056,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 1057,
           "date": "2026-01-01",
@@ -8445,9 +8493,9 @@
     "family": "la",
     "family_long": "Hurink, Jurisch and Thole 1994",
     "type": "machine-independent flexible jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 1075,
-    "upper_bound": 1076,
+    "upper_bound": 1075,
     "history": {
       "lb": [
         {
@@ -8460,6 +8508,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 1075,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 1076,
           "date": "2026-01-01",
@@ -8637,9 +8693,9 @@
     "family": "la",
     "family_long": "Hurink, Jurisch and Thole 1994",
     "type": "machine-independent flexible jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 993,
-    "upper_bound": 994,
+    "upper_bound": 993,
     "history": {
       "lb": [
         {
@@ -8660,6 +8716,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 993,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 994,
           "date": "2026-01-01",
@@ -8797,9 +8861,9 @@
     "family": "la",
     "family_long": "Hurink, Jurisch and Thole 1994",
     "type": "machine-independent flexible jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 1068,
-    "upper_bound": 1071,
+    "upper_bound": 1068,
     "history": {
       "lb": [
         {
@@ -8820,6 +8884,22 @@
         }
       ],
       "ub": [
+        {
+          "value": 1068,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 1070,
+          "date": "2026-12-24",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 1071,
           "date": "2026-01-01",
@@ -13542,7 +13622,7 @@
         },
         {
           "value": 2203,
-          "date": "2015-01-01",
+          "date": "2015-11-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -13567,7 +13647,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 2164,
-    "upper_bound": 2169,
+    "upper_bound": 2165,
     "history": {
       "lb": [
         {
@@ -13588,6 +13668,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 2165,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 2169,
           "date": "2025-01-01",
@@ -13623,7 +13711,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 2216,
-    "upper_bound": 2249,
+    "upper_bound": 2246,
     "history": {
       "lb": [
         {
@@ -13645,16 +13733,24 @@
       ],
       "ub": [
         {
+          "value": 2246,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
           "value": 2249,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
         },
         {
           "value": 2254,
-          "date": "2019-01-01",
+          "date": "2015-11-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -13831,7 +13927,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 2019,
-    "upper_bound": 2037,
+    "upper_bound": 2025,
     "history": {
       "lb": [
         {
@@ -13852,6 +13948,22 @@
         }
       ],
       "ub": [
+        {
+          "value": 2025,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 2034,
+          "date": "2026-12-24",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 2037,
           "date": "2016-01-01",
@@ -13879,7 +13991,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 1969,
-    "upper_bound": 1984,
+    "upper_bound": 1973,
     "history": {
       "lb": [
         {
@@ -13900,6 +14012,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 1973,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 1984,
           "date": "2016-01-01",
@@ -13927,7 +14047,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 2206,
-    "upper_bound": 2227,
+    "upper_bound": 2223,
     "history": {
       "lb": [
         {
@@ -13949,6 +14069,14 @@
       ],
       "ub": [
         {
+          "value": 2223,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
           "value": 2227,
           "date": "2026-12-10",
           "solver": "Haotian2026",
@@ -13959,14 +14087,14 @@
         {
           "value": 2230,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
         },
         {
           "value": 2236,
-          "date": "2019-01-01",
+          "date": "2016-01-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -14071,7 +14199,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 2202,
-    "upper_bound": 2224,
+    "upper_bound": 2217,
     "history": {
       "lb": [
         {
@@ -14093,9 +14221,25 @@
       ],
       "ub": [
         {
+          "value": 2217,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 2222,
+          "date": "2026-12-24",
+          "solver": "XZC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
           "value": 2224,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -14127,7 +14271,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 2089,
-    "upper_bound": 2105,
+    "upper_bound": 2093,
     "history": {
       "lb": [
         {
@@ -14148,6 +14292,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 2093,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 2105,
           "date": "2016-01-01",
@@ -14175,7 +14327,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 2057,
-    "upper_bound": 2070,
+    "upper_bound": 2059,
     "history": {
       "lb": [
         {
@@ -14196,6 +14348,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 2059,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 2070,
           "date": "2016-01-01",
@@ -14255,7 +14415,7 @@
         {
           "value": 927,
           "date": "2008-01-01",
-          "solver": "ZG2008",
+          "solver": "ZGLL2008",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -14495,7 +14655,7 @@
         {
           "value": 905,
           "date": "2008-01-01",
-          "solver": "ZG2008",
+          "solver": "ZGLL2008",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -14591,7 +14751,7 @@
         {
           "value": 914,
           "date": "2008-01-01",
-          "solver": "ZG2008",
+          "solver": "ZGLL2008",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -14638,8 +14798,8 @@
         },
         {
           "value": 907,
-          "date": "2000-01-01",
-          "solver": "MG2000",
+          "date": "2010-01-01",
+          "solver": "BUW2010",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -14830,16 +14990,8 @@
         },
         {
           "value": 910,
-          "date": "2011-01-01",
-          "solver": "MG2000",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
-        {
-          "value": 910,
-          "date": "2011-01-01",
-          "solver": "Oddi2011",
+          "date": "2010-01-01",
+          "solver": "BUW2010",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -15030,8 +15182,8 @@
         },
         {
           "value": 1198,
-          "date": "2013-01-01",
-          "solver": "Quintiq",
+          "date": "2010-01-01",
+          "solver": "BUW2010",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16455,7 +16607,7 @@
         {
           "value": 227,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16503,7 +16655,7 @@
         {
           "value": 218,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16551,7 +16703,7 @@
         {
           "value": 226,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16575,7 +16727,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 221,
-    "upper_bound": 225,
+    "upper_bound": 223,
     "history": {
       "lb": [
         {
@@ -16588,6 +16740,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 223,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 225,
           "date": "2026-11-26",
@@ -16607,7 +16767,7 @@
         {
           "value": 229,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16631,7 +16791,7 @@
     "type": "flexible jobshop",
     "status": "open",
     "lower_bound": 220,
-    "upper_bound": 223,
+    "upper_bound": 222,
     "history": {
       "lb": [
         {
@@ -16645,6 +16805,14 @@
       ],
       "ub": [
         {
+          "value": 222,
+          "date": "2026-12-24",
+          "solver": "Chen2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
           "value": 223,
           "date": "2026-11-26",
           "solver": "Hein2026",
@@ -16655,7 +16823,7 @@
         {
           "value": 226,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16703,7 +16871,7 @@
         {
           "value": 399,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16751,7 +16919,7 @@
         {
           "value": 396,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16799,7 +16967,7 @@
         {
           "value": 394,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16847,7 +17015,7 @@
         {
           "value": 398,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -16895,7 +17063,7 @@
         {
           "value": 394,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -17341,22 +17509,6 @@
           "certificate": "no"
         },
         {
-          "value": 223,
-          "date": "2026-12-10",
-          "solver": "CP-SAT",
-          "hardware": "Ryzen 5 5600",
-          "time": 10,
-          "certificate": "no"
-        },
-        {
-          "value": 224,
-          "date": "2026-11-30",
-          "solver": "OptalCP",
-          "hardware": "Intel 11th Gen Core i7-1185G7",
-          "time": 10,
-          "certificate": "no"
-        },
-        {
           "value": 224,
           "date": "2025-08-29",
           "solver": "OptalCP",
@@ -17426,14 +17578,6 @@
           "solver": "Peng2026",
           "hardware": null,
           "time": null,
-          "certificate": "no"
-        },
-        {
-          "value": 223,
-          "date": "2026-11-30",
-          "solver": "OptalCP",
-          "hardware": "Intel 11th Gen Core i7-1185G7",
-          "time": 10,
           "certificate": "no"
         },
         {
@@ -17519,7 +17663,7 @@
         {
           "value": 384,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -17567,7 +17711,7 @@
         {
           "value": 388,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -17663,7 +17807,7 @@
         {
           "value": 386,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18278,14 +18422,6 @@
         },
         {
           "value": 223,
-          "date": "2026-11-30",
-          "solver": "OptalCP",
-          "hardware": "Intel 11th Gen Core i7-1185G7",
-          "time": 10,
-          "certificate": "no"
-        },
-        {
-          "value": 223,
           "date": "2025-08-29",
           "solver": "OptalCP",
           "hardware": "Intel 11th Gen Core i7-1185G7",
@@ -18327,7 +18463,7 @@
         {
           "value": 385,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18415,7 +18551,7 @@
         {
           "value": 394,
           "date": "2026-11-12",
-          "solver": "Schwemin2026",
+          "solver": "Schwemin2026b",
           "hardware": null,
           "time": null,
           "certificate": "no"
