@@ -1,5 +1,167 @@
 [
   {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "abz7_rdata",
+    "upper_bound": 520,
+    "previous_upper_bound": 522,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "abz8_rdata",
+    "upper_bound": 533,
+    "previous_upper_bound": 535,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "abz9_rdata",
+    "upper_bound": 534,
+    "previous_upper_bound": 536,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "behnke14",
+    "upper_bound": 223,
+    "previous_upper_bound": 225,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "behnke15",
+    "upper_bound": 222,
+    "previous_upper_bound": 223,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "dpp06a",
+    "upper_bound": 2165,
+    "previous_upper_bound": 2169,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "dpp07a",
+    "upper_bound": 2246,
+    "previous_upper_bound": 2249,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "dpp11a",
+    "upper_bound": 2025,
+    "previous_upper_bound": 2037,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "dpp12a",
+    "upper_bound": 1973,
+    "previous_upper_bound": 1984,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "dpp13a",
+    "upper_bound": 2223,
+    "previous_upper_bound": 2227,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "dpp16a",
+    "upper_bound": 2217,
+    "previous_upper_bound": 2224,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "dpp17a",
+    "upper_bound": 2093,
+    "previous_upper_bound": 2105,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "dpp18a",
+    "upper_bound": 2059,
+    "previous_upper_bound": 2070,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "la26_rdata",
+    "upper_bound": 1056,
+    "previous_upper_bound": 1057,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "la28_rdata",
+    "upper_bound": 1075,
+    "previous_upper_bound": 1076,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "la29_rdata",
+    "upper_bound": 993,
+    "previous_upper_bound": 994,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "la30_rdata",
+    "upper_bound": 1068,
+    "previous_upper_bound": 1071,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
+    "issue": 36,
+    "library": "flexible-jobshop",
+    "instance": "mk10",
+    "upper_bound": 192,
+    "previous_upper_bound": 193,
+    "code": "Chen2026",
+    "validated": "2026-12-24T15:07:41Z"
+  },
+  {
     "issue": 35,
     "library": "flexible-jobshop",
     "instance": "abz7_rdata",
