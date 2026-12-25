@@ -6166,14 +6166,6 @@
         },
         {
           "value": 1979,
-          "date": "2022-01-01",
-          "solver": "CS2022",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
-        {
-          "value": 1979,
           "date": "2013-01-01",
           "solver": "NO2013",
           "hardware": null,
@@ -11678,14 +11670,6 @@
       "ub": [
         {
           "value": 5733,
-          "date": "2026-12-15",
-          "solver": "EvolveOR",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
-        {
-          "value": 5733,
           "date": "2026-11-13",
           "solver": "OptalCP_warmstart",
           "hardware": "Intel 11th Gen Core i7-1185G7",
@@ -11900,14 +11884,6 @@
         }
       ],
       "ub": [
-        {
-          "value": 6201,
-          "date": "2026-12-15",
-          "solver": "EvolveOR",
-          "hardware": null,
-          "time": null,
-          "certificate": "no"
-        },
         {
           "value": 6201,
           "date": "2026-12-12",
@@ -16631,7 +16607,7 @@
       ]
     }
   },
-  {
+{
     "instance": "tai_1000_1000_1",
     "size": "1000 x 1000",
     "family": "tai",
@@ -16639,7 +16615,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549392,
-    "upper_bound": 796571,
+    "upper_bound": 796563,
     "history": {
       "lb": [
         {
@@ -16652,6 +16628,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 796563,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 796571,
           "date": "2026-12-21",
@@ -16711,7 +16695,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549043,
-    "upper_bound": 797228,
+    "upper_bound": 797220,
     "history": {
       "lb": [
         {
@@ -16724,6 +16708,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 797220,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 797228,
           "date": "2026-12-21",
@@ -16775,7 +16767,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 552580,
-    "upper_bound": 797806,
+    "upper_bound": 797789,
     "history": {
       "lb": [
         {
@@ -16788,6 +16780,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 797789,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 797806,
           "date": "2026-12-21",
@@ -16847,7 +16847,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547670,
-    "upper_bound": 795451,
+    "upper_bound": 795447,
     "history": {
       "lb": [
         {
@@ -16860,6 +16860,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 795447,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 795451,
           "date": "2026-12-21",
@@ -16911,7 +16919,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545193,
-    "upper_bound": 798095,
+    "upper_bound": 798084,
     "history": {
       "lb": [
         {
@@ -16924,6 +16932,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 798084,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 798095,
           "date": "2026-12-21",
@@ -16975,7 +16991,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547286,
-    "upper_bound": 795431,
+    "upper_bound": 795425,
     "history": {
       "lb": [
         {
@@ -16988,6 +17004,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 795425,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 795431,
           "date": "2026-12-21",
@@ -17039,7 +17063,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545877,
-    "upper_bound": 796370,
+    "upper_bound": 796359,
     "history": {
       "lb": [
         {
@@ -17052,6 +17076,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 796359,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 796370,
           "date": "2026-12-21",
@@ -17103,7 +17135,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549220,
-    "upper_bound": 797689,
+    "upper_bound": 797674,
     "history": {
       "lb": [
         {
@@ -17116,6 +17148,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 797674,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 797689,
           "date": "2026-12-21",
@@ -17167,7 +17207,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 543559,
-    "upper_bound": 796387,
+    "upper_bound": 796371,
     "history": {
       "lb": [
         {
@@ -17180,6 +17220,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 796371,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 796387,
           "date": "2026-12-21",
@@ -17231,7 +17279,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549075,
-    "upper_bound": 795062,
+    "upper_bound": 795054,
     "history": {
       "lb": [
         {
@@ -17244,6 +17292,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 795054,
+          "date": "2026-12-23",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": 1,
+          "certificate": "yes"
+        },
         {
           "value": 795062,
           "date": "2026-12-21",
