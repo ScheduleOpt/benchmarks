@@ -347,7 +347,7 @@ The upper and lower bounds come from
 
 - tightbound2026 (1 bounds - mk10) : **Marek Thomas van der Hoeven** (2026) [Issue report \#32](https://github.com/ScheduleOpt/benchmarks/issues/32) 2026-12-21
 
-- Chen2026 (11 bounds in abz, la, dpp and behnke) : **Renjun Chen** (2026) [Issue report \#34](https://github.com/ScheduleOpt/benchmarks/issues/34) 2026-12-24; Huazhong University of Science and Technology; HybridSpace framework, algorithm designed by GPT-6.2 (Sol)
+- Chen2026 (17 bounds in abz, la, dpp and behnke) : **Renjun Chen** (2026) [Issue report \#34](https://github.com/ScheduleOpt/benchmarks/issues/34) 2026-12-24; Huazhong University of Science and Technology; HybridSpace framework, algorithm designed by GPT-6.2 (Sol)
 
 
 
