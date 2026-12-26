@@ -1,5 +1,14 @@
 [
   {
+    "issue": 38,
+    "library": "flexible-jobshop",
+    "instance": "behnke15",
+    "upper_bound": 221,
+    "previous_upper_bound": 222,
+    "code": "OwnStandard2026",
+    "validated": "2026-12-26T14:42:35Z"
+  },
+  {
     "issue": 36,
     "library": "flexible-jobshop",
     "instance": "abz7_rdata",
