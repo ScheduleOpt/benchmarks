@@ -122,9 +122,9 @@ Machine-independent flexible jobshop
 
 <table>
 <tr><th>Instance</th><th>Size</th><th>sdata</th><th>edata</th><th>rdata</th><th>vdata</th><th>Solved by</th></tr>
-<tr><td>la21</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1046</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1009</td><td style="background-color:gray;color:white;font-weight:bold">809 / 825</td><td style="background-color:orange;color:white;font-weight:bold">800</td><td>OptalCP | CdGKGC2025 / Quintiq | OptalCP</td></tr>
+<tr><td>la21</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1046</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1009</td><td style="background-color:gray;color:white;font-weight:bold">809 / 824</td><td style="background-color:orange;color:white;font-weight:bold">800</td><td>OptalCP | CdGKGC2025 / Schwemin2026b | OptalCP</td></tr>
 <tr><td>la22</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">927</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">880</td><td style="background-color:gray;color:white;font-weight:bold">745 / 753</td><td style="background-color:purple;color:white;font-weight:bold">733</td><td>OptalCP | CdGKGC2025 / CPO2013 | OptalCP / CPO2013</td></tr>
-<tr><td>la23</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1032</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">950</td><td style="background-color:gray;color:white;font-weight:bold">820 / 831</td><td style="background-color:orange;color:white;font-weight:bold">809</td><td>OptalCP | CdGKGC2025 / DLLSXG2019 | OptalCP</td></tr>
+<tr><td>la23</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1032</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">950</td><td style="background-color:gray;color:white;font-weight:bold">820 / 830</td><td style="background-color:orange;color:white;font-weight:bold">809</td><td>OptalCP | CdGKGC2025 / Schwemin2026b | OptalCP</td></tr>
 <tr><td>la24</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">935</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">908</td><td style="background-color:gray;color:white;font-weight:bold">780 / 795</td><td style="background-color:purple;color:white;font-weight:bold">773</td><td>OptalCP | CdGKGC2025 / DLLSXG2019 | OptalCP</td></tr>
 <tr><td>la25</td><td>15 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">977</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">936</td><td style="background-color:gray;color:white;font-weight:bold">771 / 779</td><td style="background-color:purple;color:white;font-weight:bold">751</td><td>OptalCP | CdGKGC2025 / DLLSXG2019 | OptalCP / Quintiq</td></tr>
 <tr><td>la26</td><td>20 x 10</td><td style="background-color:cornflowerblue;color:white;font-weight:bold">1218</td><td style="background-color:green;color:white;font-weight:bold">1106</td><td style="background-color:purple;color:white;font-weight:bold">1056</td><td style="background-color:orange;color:white;font-weight:bold">1052</td><td>OptalCP | MG2000 / Chen2026 | OptalCP</td></tr>
@@ -240,7 +240,7 @@ The `behnke` instances, from Behnke and Geiger (2012), model a flexible job shop
 <tr><td>behnke12</td><td>50 x 20</td><td>flexible jobshop</td><td>213</td><td>214</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb DOFP2026a | ub Hein2026</td></tr>
 <tr><td>behnke13</td><td>50 x 20</td><td>flexible jobshop</td><td>223</td><td>224</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub XZC2026</td></tr>
 <tr><td>behnke14</td><td>50 x 20</td><td>flexible jobshop</td><td>221</td><td>223</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub Chen2026</td></tr>
-<tr><td>behnke15</td><td>50 x 20</td><td>flexible jobshop</td><td>220</td><td>222</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub Chen2026</td></tr>
+<tr><td>behnke15</td><td>50 x 20</td><td>flexible jobshop</td><td>220</td><td>221</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub OwnStandard2026</td></tr>
 <tr><td>behnke16</td><td>100 x 20</td><td>flexible jobshop</td><td>392</td><td>393</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb CP-SAT | ub Hein2026</td></tr>
 <tr><td>behnke17</td><td>100 x 20</td><td>flexible jobshop</td><td>392</td><td>392</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb DOFP2026a | ub Hein2026</td></tr>
 <tr><td>behnke18</td><td>100 x 20</td><td>flexible jobshop</td><td>390</td><td>391</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb DOFP2026a | ub Hein2026</td></tr>
@@ -321,11 +321,11 @@ The upper and lower bounds come from
 
 - MG2000 (4 bounds in la) : **Monaldo Mastrolilli and Luca Maria Gambardella** (2000). [Effective neighbourhood functions for the flexible job shop problem](https://doi.org/10.1002/(SICI)1099-1425(200001/02)3:1%3C3::AID-JOS32%3E3.0.CO;2-Y). Journal of Scheduling, 3, 3-20.
 
-- Quintiq (17 bounds in mk, abz, la and dpp) : **Quintiq** (2013) [FJSSP world records](http://www.quintiq.com/optimization/fjssp-world-records.html) Archived by the Internet Wayback Machine
+- Quintiq (16 bounds in mk, abz, la and dpp) : **Quintiq** (2013) [FJSSP world records](http://www.quintiq.com/optimization/fjssp-world-records.html) Archived by the Internet Wayback Machine
 
 - CPO2013 (15 bounds in abz, la and dpp) : **Jean-François Puget** (2013) [Solving flexible job shop scheduling problems (CP Optimizer 12.6)](https://www.ibm.com/developerworks/community/blogs/jfp/entry/solving_flexible_job_shop_scheduling_problems?lang=en) Archived by the Internet Wayback Machine
 
-- DLLSXG2019 (3 bounds in la) : **Junwen Ding, Zhipeng Lü, Chu-Min Li, Liji Shen, Liping Xu and Fred Glover** (2019). [A two-individual based evolutionary algorithm for the flexible job shop scheduling problem](https://dl.acm.org/doi/pdf/10.1609/aaai.v33i01.33012262). In Proceedings of the AAAI Conference on Artificial Intelligence.
+- DLLSXG2019 (2 bounds - la24_rdata and la25_rdata) : **Junwen Ding, Zhipeng Lü, Chu-Min Li, Liji Shen, Liping Xu and Fred Glover** (2019). [A two-individual based evolutionary algorithm for the flexible job shop scheduling problem](https://dl.acm.org/doi/pdf/10.1609/aaai.v33i01.33012262). In Proceedings of the AAAI Conference on Artificial Intelligence.
 
 - CdGKGC2025 (14 bounds in abz, car, la and dpp) : **Marc-Emmanuel Coupvent des Graviers, Lotfi Kobrosly, Christophe Guettier, and Tristan Cazenave** (2025). [Updating Lower and Upper Bounds for the Job-Shop Scheduling Problem Test Instances](https://arxiv.org/abs/2504.16106). arXiv:2504.16106, submitted 17 April 2025
 
@@ -337,6 +337,8 @@ The upper and lower bounds come from
 
 - Peng2026 (10 bounds in behnke) : **Zixin Peng** (2026) [Issue report \#17](https://github.com/ScheduleOpt/benchmarks/issues/17) 2026-11-09
 
+- Schwemin2026b (2 bounds - la21_rdata and la23_rdata) : **Marcel Schwemin** (2026) [Issue report \#18](https://github.com/ScheduleOpt/benchmarks/issues/18) 2026-11-12; OptalCP on CPU and N7 Tabu on GPU
+
 - AMFCV2026 (2 bounds - behnke38 and behnke56) : **André Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) Agent-written heuristics versus commercial solvers on unsolved job-shop benchmark instances arXiv:2611.17682; also reported in [issue \#19](https://github.com/ScheduleOpt/benchmarks/issues/19)
 
 - XZC2026 (6 bounds in abz and behnke) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents arXiv:2612.38480, submitted 23 December 2026; bounds first reported in [issue \#21](https://github.com/ScheduleOpt/benchmarks/issues/21) on 2026-11-26 and in a second issue report on 2026-12-12
@@ -347,8 +349,9 @@ The upper and lower bounds come from
 
 - tightbound2026 (1 bounds - mk10) : **Marek Thomas van der Hoeven** (2026) [Issue report \#32](https://github.com/ScheduleOpt/benchmarks/issues/32) 2026-12-21
 
-- Chen2026 (17 bounds in abz, la, dpp and behnke) : **Renjun Chen** (2026) [Issue report \#34](https://github.com/ScheduleOpt/benchmarks/issues/34) 2026-12-24; Huazhong University of Science and Technology; HybridSpace framework, algorithm designed by GPT-6.2 (Sol)
+- Chen2026 (16 bounds in abz, la, dpp and behnke) : **Renjun Chen** (2026) [Issue report \#34](https://github.com/ScheduleOpt/benchmarks/issues/34) 2026-12-24; Huazhong University of Science and Technology; HybridSpace framework, algorithm designed by GPT-6.2 (Sol)
 
+- OwnStandard2026 (1 bounds - behnke15) : **Own Standard, Inc.** (2026) [Issue report \#38](https://github.com/ScheduleOpt/benchmarks/issues/38) 2026-12-26
 
 
 There are 40 bounds found by CP-SAT and 238 bounds by OptalCP.

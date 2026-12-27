@@ -15255,7 +15255,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522298,
-    "upper_bound": 525389,
+    "upper_bound": 524268,
     "history": {
       "lb": [
         {
@@ -15269,7 +15269,7 @@
       ],
       "ub": [
         {
-          "value": 525389,
+          "value": 524268,
           "date": "2026-11-15",
           "solver": "AMFCV2026",
           "hardware": "AMD Ryzen 9 5950X",
@@ -16607,7 +16607,7 @@
       ]
     }
   },
-{
+  {
     "instance": "tai_1000_1000_1",
     "size": "1000 x 1000",
     "family": "tai",
@@ -16615,7 +16615,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549392,
-    "upper_bound": 796563,
+    "upper_bound": 786885,
     "history": {
       "lb": [
         {
@@ -16629,11 +16629,19 @@
       ],
       "ub": [
         {
+          "value": 786885,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 796563,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {
@@ -16695,7 +16703,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549043,
-    "upper_bound": 797220,
+    "upper_bound": 784314,
     "history": {
       "lb": [
         {
@@ -16709,11 +16717,19 @@
       ],
       "ub": [
         {
+          "value": 784314,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 797220,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {
@@ -16767,7 +16783,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 552580,
-    "upper_bound": 797789,
+    "upper_bound": 784537,
     "history": {
       "lb": [
         {
@@ -16781,11 +16797,19 @@
       ],
       "ub": [
         {
+          "value": 784537,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 797789,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {
@@ -16847,7 +16871,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547670,
-    "upper_bound": 795447,
+    "upper_bound": 783016,
     "history": {
       "lb": [
         {
@@ -16861,11 +16885,19 @@
       ],
       "ub": [
         {
+          "value": 783016,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 795447,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {
@@ -16919,7 +16951,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545193,
-    "upper_bound": 798084,
+    "upper_bound": 785904,
     "history": {
       "lb": [
         {
@@ -16933,11 +16965,19 @@
       ],
       "ub": [
         {
+          "value": 785904,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 798084,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {
@@ -16991,7 +17031,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547286,
-    "upper_bound": 795425,
+    "upper_bound": 784319,
     "history": {
       "lb": [
         {
@@ -17005,11 +17045,19 @@
       ],
       "ub": [
         {
+          "value": 784319,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 795425,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {
@@ -17063,7 +17111,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545877,
-    "upper_bound": 796359,
+    "upper_bound": 783438,
     "history": {
       "lb": [
         {
@@ -17077,11 +17125,19 @@
       ],
       "ub": [
         {
+          "value": 783438,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 796359,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {
@@ -17135,7 +17191,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549220,
-    "upper_bound": 797674,
+    "upper_bound": 785257,
     "history": {
       "lb": [
         {
@@ -17149,11 +17205,19 @@
       ],
       "ub": [
         {
+          "value": 785257,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 797674,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {
@@ -17207,7 +17271,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 543559,
-    "upper_bound": 796371,
+    "upper_bound": 784396,
     "history": {
       "lb": [
         {
@@ -17221,11 +17285,19 @@
       ],
       "ub": [
         {
+          "value": 784396,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 796371,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {
@@ -17279,7 +17351,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549075,
-    "upper_bound": 795054,
+    "upper_bound": 783257,
     "history": {
       "lb": [
         {
@@ -17293,11 +17365,19 @@
       ],
       "ub": [
         {
+          "value": 783257,
+          "date": "2026-12-27",
+          "solver": "DOFP2026b",
+          "hardware": "Intel Xeon 2.10 GHz 2-cores",
+          "time": 60,
+          "certificate": "yes"
+        },
+        {
           "value": 795054,
           "date": "2026-12-23",
           "solver": "ARBC2026",
           "hardware": null,
-          "time": 1,
+          "time": null,
           "certificate": "yes"
         },
         {

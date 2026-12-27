@@ -126,7 +126,7 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <tr><th>solver</th><th>ran</th><th>nontrivial</th><th>optimal</th><th>opt</th><th>lb_dev</th><th>ub_dev</th><th>gap</th></tr>
 <tr><td>Cplex</td><td>231</td><td style="color:red">147</td><td>0</td><td>0%</td><td style="color:red">0.55</td><td style="color:red">1.33</td><td style="color:red">55%</td></tr>
 <tr><td>CP-SAT</td><td>231</td><td style="color:red">205</td><td>46</td><td>20%</td><td style="color:red">0.99</td><td style="color:red">1.05</td><td style="color:red">7%</td></tr>
-<tr><td>OptalCP</td><td>231</td><td >231</td><td>80</td><td>35%</td><td >0.99</td><td >1.03</td><td >6%</td></tr>
+<tr><td>OptalCP</td><td>231</td><td >231</td><td>83</td><td>36%</td><td >0.99</td><td >1.02</td><td >5%</td></tr>
 <tr><td>CP Optimizer</td><td>231</td><td >231</td><td>51</td><td>22%</td><td >0.83</td><td >1.06</td><td >13%</td></tr>
 </table>
 
@@ -139,11 +139,11 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <tr><th>group</th><th>solver</th><th>ran</th><th>nontrivial</th><th>optimal</th><th>opt</th><th>lb_dev</th><th>ub_dev</th><th>gap</th></tr>
 <tr><td rowspan="4">industrial</td><td>Cplex</td><td>44</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
 <tr><td>CP-SAT</td><td>44</td><td style="color:red">38</td><td>26</td><td>59%</td><td style="color:red">1.00</td><td style="color:red">1.07</td><td style="color:red">5%</td></tr>
-<tr><td>OptalCP</td><td>44</td><td >44</td><td>36</td><td>82%</td><td >1.00</td><td >1.06</td><td >4%</td></tr>
+<tr><td>OptalCP</td><td>44</td><td >44</td><td>40</td><td>91%</td><td >1.00</td><td >1.01</td><td >1%</td></tr>
 <tr><td>CP Optimizer</td><td>44</td><td >44</td><td>26</td><td>59%</td><td >0.70</td><td >1.09</td><td >16%</td></tr>
 <tr><td rowspan="4">random</td><td>Cplex</td><td>157</td><td style="color:red">147</td><td>0</td><td>0%</td><td style="color:red">0.55</td><td style="color:red">1.33</td><td style="color:red">55%</td></tr>
 <tr><td>CP-SAT</td><td>157</td><td style="color:red">147</td><td>20</td><td>13%</td><td style="color:red">0.98</td><td style="color:red">1.04</td><td style="color:red">6%</td></tr>
-<tr><td>OptalCP</td><td>157</td><td >157</td><td>44</td><td>28%</td><td >0.99</td><td >1.02</td><td >3%</td></tr>
+<tr><td>OptalCP</td><td>157</td><td >157</td><td>43</td><td>27%</td><td >0.99</td><td >1.02</td><td >3%</td></tr>
 <tr><td>CP Optimizer</td><td>157</td><td >157</td><td>25</td><td>16%</td><td >0.85</td><td >1.03</td><td >10%</td></tr>
 <tr><td rowspan="4">stress-test</td><td>Cplex</td><td>30</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
 <tr><td>CP-SAT</td><td>30</td><td style="color:red">20</td><td>0</td><td>0%</td><td style="color:red">0.99</td><td style="color:red">1.12</td><td style="color:red">18%</td></tr>
@@ -170,7 +170,7 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <tr><td>CP Optimizer</td><td>4</td><td >4</td><td>0</td><td>0%</td><td >0.90</td><td >1.02</td><td >12%</td></tr>
 <tr><td rowspan="4">dmu</td><td>Cplex</td><td>80</td><td >80</td><td>0</td><td>0%</td><td >0.52</td><td >1.41</td><td >60%</td></tr>
 <tr><td>CP-SAT</td><td>80</td><td >80</td><td>10</td><td>13%</td><td >0.99</td><td >1.05</td><td >7%</td></tr>
-<tr><td>OptalCP</td><td>80</td><td >80</td><td>23</td><td>29%</td><td >0.99</td><td >1.02</td><td >4%</td></tr>
+<tr><td>OptalCP</td><td>80</td><td >80</td><td>22</td><td>28%</td><td >0.99</td><td >1.02</td><td >4%</td></tr>
 <tr><td>CP Optimizer</td><td>80</td><td >80</td><td>15</td><td>19%</td><td >0.97</td><td >1.04</td><td >7%</td></tr>
 <tr><td rowspan="4">ta</td><td>Cplex</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >0.68</td><td >1.27</td><td >45%</td></tr>
 <tr><td>CP-SAT</td><td>40</td><td >40</td><td>4</td><td>10%</td><td >0.98</td><td >1.02</td><td >4%</td></tr>
@@ -179,10 +179,10 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <tr><td rowspan="4">tai</td><td>Cplex</td><td>40</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
 <tr><td>CP-SAT</td><td>40</td><td style="color:red">20</td><td>0</td><td>0%</td><td style="color:red">0.99</td><td style="color:red">1.12</td><td style="color:red">18%</td></tr>
 <tr><td>OptalCP</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >1.00</td><td >1.06</td><td >15%</td></tr>
-<tr><td>CP Optimizer</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >0.58</td><td >1.12</td><td >39%</td></tr>
+<tr><td>CP Optimizer</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >0.58</td><td >1.13</td><td >39%</td></tr>
 <tr><td rowspan="4">dct</td><td>Cplex</td><td>24</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
 <tr><td>CP-SAT</td><td>24</td><td style="color:red">18</td><td>6</td><td>25%</td><td style="color:red">1.00</td><td style="color:red">1.16</td><td style="color:red">11%</td></tr>
-<tr><td>OptalCP</td><td>24</td><td >24</td><td>16</td><td>67%</td><td >1.00</td><td >1.12</td><td >8%</td></tr>
+<tr><td>OptalCP</td><td>24</td><td >24</td><td>20</td><td>83%</td><td >1.00</td><td >1.02</td><td >2%</td></tr>
 <tr><td>CP Optimizer</td><td>24</td><td >24</td><td>6</td><td>25%</td><td >0.52</td><td >1.18</td><td >31%</td></tr>
 <tr><td rowspan="4">bel</td><td>Cplex</td><td>20</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
 <tr><td>CP-SAT</td><td>20</td><td >20</td><td>20</td><td>100%</td><td >1.00</td><td >1.00</td><td >0%</td></tr>
@@ -895,7 +895,7 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>tai_100_100_8</td><td>100 x 100</td><td>stress-test</td><td>63224</td><td>76316</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>tai_100_100_9</td><td>100 x 100</td><td>stress-test</td><td>62631</td><td>76755</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>tai_100_100_10</td><td>100 x 100</td><td>stress-test</td><td>64866</td><td>75391</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>tai_100_1000_1</td><td>100 x 1000</td><td>stress-test</td><td>522298</td><td>525389</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub AMFCV2026</td></tr>
+<tr><td>tai_100_1000_1</td><td>100 x 1000</td><td>stress-test</td><td>522298</td><td>524268</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_2</td><td>100 x 1000</td><td>stress-test</td><td>530375</td><td>530375</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_3</td><td>100 x 1000</td><td>stress-test</td><td>530560</td><td>530560</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_4</td><td>100 x 1000</td><td>stress-test</td><td>527101</td><td>527101</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
@@ -905,16 +905,16 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>tai_100_1000_8</td><td>100 x 1000</td><td>stress-test</td><td>526428</td><td>526428</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_9</td><td>100 x 1000</td><td>stress-test</td><td>528097</td><td>528097</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_10</td><td>100 x 1000</td><td>stress-test</td><td>521766</td><td>524358</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub AMFCV2026</td></tr>
-<tr><td>tai_1000_1000_1</td><td>1000 x 1000</td><td>stress-test</td><td>549392</td><td>796563</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub ARBC2026</td></tr>
-<tr><td>tai_1000_1000_2</td><td>1000 x 1000</td><td>stress-test</td><td>549043</td><td>797220</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub ARBC2026</td></tr>
-<tr><td>tai_1000_1000_3</td><td>1000 x 1000</td><td>stress-test</td><td>552580</td><td>797789</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub ARBC2026</td></tr>
-<tr><td>tai_1000_1000_4</td><td>1000 x 1000</td><td>stress-test</td><td>547670</td><td>795447</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub ARBC2026</td></tr>
-<tr><td>tai_1000_1000_5</td><td>1000 x 1000</td><td>stress-test</td><td>545193</td><td>798084</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub ARBC2026</td></tr>
-<tr><td>tai_1000_1000_6</td><td>1000 x 1000</td><td>stress-test</td><td>547286</td><td>795425</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub ARBC2026</td></tr>
-<tr><td>tai_1000_1000_7</td><td>1000 x 1000</td><td>stress-test</td><td>545877</td><td>796359</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub ARBC2026</td></tr>
-<tr><td>tai_1000_1000_8</td><td>1000 x 1000</td><td>stress-test</td><td>549220</td><td>797674</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub ARBC2026</td></tr>
-<tr><td>tai_1000_1000_9</td><td>1000 x 1000</td><td>stress-test</td><td>543559</td><td>796371</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub ARBC2026</td></tr>
-<tr><td>tai_1000_1000_10</td><td>1000 x 1000</td><td>stress-test</td><td>549075</td><td>795054</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Hexaly2026 | ub ARBC2026</td></tr>
+<tr><td>tai_1000_1000_1</td><td>1000 x 1000</td><td>stress-test</td><td>549392</td><td>786885</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
+<tr><td>tai_1000_1000_2</td><td>1000 x 1000</td><td>stress-test</td><td>549043</td><td>784314</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
+<tr><td>tai_1000_1000_3</td><td>1000 x 1000</td><td>stress-test</td><td>552580</td><td>784537</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
+<tr><td>tai_1000_1000_4</td><td>1000 x 1000</td><td>stress-test</td><td>547670</td><td>783016</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
+<tr><td>tai_1000_1000_5</td><td>1000 x 1000</td><td>stress-test</td><td>545193</td><td>785904</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
+<tr><td>tai_1000_1000_6</td><td>1000 x 1000</td><td>stress-test</td><td>547286</td><td>784319</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
+<tr><td>tai_1000_1000_7</td><td>1000 x 1000</td><td>stress-test</td><td>545877</td><td>783438</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
+<tr><td>tai_1000_1000_8</td><td>1000 x 1000</td><td>stress-test</td><td>549220</td><td>785257</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
+<tr><td>tai_1000_1000_9</td><td>1000 x 1000</td><td>stress-test</td><td>543559</td><td>784396</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
+<tr><td>tai_1000_1000_10</td><td>1000 x 1000</td><td>stress-test</td><td>549075</td><td>783257</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Hexaly2026 | ub DOFP2026b</td></tr>
 </table>
 </details>
 
@@ -952,9 +952,10 @@ The upper and lower bounds come from:
 
 - EvolveOR (4 bounds in ta and dmu) : **EvolveOR** (2026) [EvolveOR](https://evolveor.github.io/) Bounds reported 2026-12-15
 
-- ARBC2026 (10 bounds in tai) : **Mohamed Ahmed Khedr** (2026) [Issue report \#33](https://github.com/ScheduleOpt/benchmarks/issues/33) 2026-12-23; Agamy higher institute of administrative sciences, Alexandria, Egypt
+- OptalCP_warmstart (7 bounds in dmu and tai) : **OptalCP** (2026) [Personal communication] The best-known upper-bounds were provided as starting solution to OptalCP, and ran for 10 minutes
 
-- OptalCP_warmstart (7 bounds in dmu and tai) : **OptalCP** (2026) [Personal communication] The best-known upper-bounds were provided as starting solution to OptalCP, and ran for 10 minutes 
+- DOFP2026b (10 bounds in tai) : **Diego Olivier Fernandez Pons** (2026) [Personal communication] Study / test to improve OptalCP
+
 
 All other bounds were found by OptalCP except 4 bounds by CP-SAT and 1 by Hexaly. The cited papers may use an engine directly like [CPO2015] or as part of an algorithm like [CdGKGC2025].
 
