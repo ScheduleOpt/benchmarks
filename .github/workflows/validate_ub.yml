@@ -30,7 +30,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
       ISSUE: ${{ github.event.issue.number }}
       BRANCH: ${{ github.event.repository.default_branch }}
@@ -69,8 +68,11 @@ jobs:
           done
           exit 1
 
+      # The token is only given to this step, the validation doesn't need it
       - name: Answer
         if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           id=$(gh api --paginate "repos/$REPO/issues/$ISSUE/comments" \
             --jq '.[] | select(.user.login == "github-actions[bot]") | .id' | head -n 1)

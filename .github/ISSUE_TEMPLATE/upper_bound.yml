@@ -27,7 +27,7 @@ body:
         **You can submit several instances at once**, one after the other.
         For each instance, write its name, then each machine followed by its operations in order, numbered
         from 0 as in the JSON file of the instance.
-        Paste the text, or attach .txt files if it is long (over 60000 characters).
+        Paste the text, or attach .txt files, zipped or not, if it is long (over 60000 characters).
         [Format](https://scheduleopt.github.io/benchmarks/validated-ub#solution-format)
       placeholder: |-
         ft06 m0 1 19 15 33 10 28 m1 6 18 30 2 25 16 m2 ...

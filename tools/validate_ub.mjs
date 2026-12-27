@@ -1,6 +1,6 @@
 // Validates the upper bounds submitted to JSPLib and FJSPLib.
 //
-//   node tools/validate_ub.mjs <solutions.txt>       check solutions on your computer
+//   node tools/validate_ub.mjs <solutions.txt>       check solutions on your computer (or .zip)
 //   node tools/validate_ub.mjs --issue <comment.md>  GitHub workflow: a submission
 //   node tools/validate_ub.mjs --rebuild             GitHub workflow: bks.json or
 //                                                    submissions/ changed
@@ -41,6 +41,12 @@ const FIELDS = {
 
 const MAX_BYTES = 30e6 // GitHub accepts attachments of 25MB
 const MAX_FILES = 10
+const MAX_ZIP_ENTRIES = 1000
+const MAX_TEXT = 150e6 // in total, unzipped. The solutions of all the instances take about 90MB
+const MAX_SOLUTIONS = 1000 // in total. There are about 830 instances
+const MAX_SAME = 5 // solutions of the same instance. Loading a large instance takes 1s
+const MAX_ERRORS = 20 // in a comment
+const MAX_TABLE = 50000 // characters. GitHub accepts comments of 65536
 const MAX_ROWS = 300 // in a comment
 
 const read_json = file => JSON.parse(fs.readFileSync(file, 'utf8'))
@@ -64,7 +70,7 @@ const load_bks = () => {
   return bks
 }
 
-// The first file of a zip archive
+// The first file of a zip archive of the repository. For the ones sent by users see read_zip
 const unzip = file => {
   const z = fs.readFileSync(file)
   const directory = z.readUInt32LE(z.lastIndexOf('PK\x05\x06', undefined, 'latin1') + 16)
@@ -86,7 +92,7 @@ const load_instance = (library, name) => {
 
 // "ft06 m0 1 2 m3 4 la01 m0 ..." -> [{ name: 'ft06', machines: Map(0 -> [1, 2], 3 -> [4]) }, ...]
 // A solution with a syntax error has an error instead of machines, the others are still read
-export const parse_solutions = text => {
+export const parse_solutions = (text, max = MAX_SOLUTIONS) => {
   const solutions = []
   let solution = null
   let operations = null
@@ -97,7 +103,8 @@ export const parse_solutions = text => {
   const tokens = /m\s*(\d+)(?![\w-])|([a-z][\w-]*)|(\d+)|\S/gi
   for (const [token, machine, name, number] of text.replace(/^\uFEFF/, '').matchAll(tokens)) {
     if (name !== undefined) {
-      solution = { name, machines: new Map() }
+      if (solutions.length >= max) throw new Error(`more than ${MAX_SOLUTIONS} solutions`)
+      solution = { name: name.slice(0, 100), machines: new Map() } // longer than all the instances
       solutions.push(solution)
       operations = null
       continue
@@ -191,14 +198,18 @@ export const compute_makespan = (instance, machines) => {
 
 // -> { instance, library, lower_bound, upper_bound (best known), makespan, solution }
 //    or { instance, error }
-const check = (bks, { name, machines, error }) => {
+// seen counts the solutions of each instance
+const check = (bks, { name, machines, error }, seen) => {
   const known = bks.get(name)
   if (!known) {
-    const similar = [...bks.keys()].filter(i => i.toLowerCase().startsWith(name.toLowerCase())).slice(0, 5)
-    return { instance: safe(name), error: `unknown instance${similar.length > 0 ? `, did you mean ${similar.join(', ')}?` : ''}` }
+    const start = name.toLowerCase()
+    const similar = [...bks.keys()].filter(i => i.toLowerCase().startsWith(start)).slice(0, 5)
+    return { instance: `\`${safe(name)}\``, error: `unknown instance${similar.length > 0 ? `, did you mean ${similar.join(', ')}?` : ''}` }
   }
   const r = { instance: name, ...known }
   if (error) return { ...r, error }
+  seen.set(name, (seen.get(name) || 0) + 1)
+  if (seen.get(name) > MAX_SAME) return { ...r, error: `more than ${MAX_SAME} solutions of this instance` }
   if (machines.size == 0) return { ...r, error: 'there is no solution after the name' }
   try {
     const makespan = compute_makespan(load_instance(known.library, name), machines)
@@ -275,8 +286,60 @@ const read_fields = body => {
   return Object.fromEntries(names.map(name => [name, text.slice(...fields[name]).trim()]))
 }
 
+// The .txt files of a zip archive sent by a user -> { texts: [{ name, text }], ignored, size }
+// The archive is not trusted: nothing is written on the disk, the names it contains are only
+// displayed, and the decompression stops at max_bytes whatever the sizes it declares
+export const read_zip = (z, max_bytes) => {
+  const texts = []
+  let ignored = 0
+  let size = 0
+  try {
+    const end = z.lastIndexOf('PK\x05\x06', undefined, 'latin1')
+    const entries = z.readUInt16LE(end + 10)
+    if (end < 0) throw new RangeError()
+    if (entries > MAX_ZIP_ENTRIES) throw new Error(`more than ${MAX_ZIP_ENTRIES} files`)
+    let p = z.readUInt32LE(end + 16)
+    for (let i = 0; i < entries; i++) {
+      if (z.readUInt32LE(p) != 0x02014b50) throw new RangeError()
+      const encrypted = z.readUInt16LE(p + 8) & 1
+      const method = z.readUInt16LE(p + 10)
+      const crc = z.readUInt32LE(p + 16)
+      const compressed = z.readUInt32LE(p + 20)
+      const name_end = p + 46 + z.readUInt16LE(p + 28)
+      const local = z.readUInt32LE(p + 42)
+      const name = z.toString('utf8', p + 46, name_end)
+      p = name_end + z.readUInt16LE(p + 30) + z.readUInt16LE(p + 32)
+
+      // folders, and the hidden files that macOS adds
+      if (/[\\/]$|(^|[\\/])(__MACOSX[\\/]|\.[^\\/]*$)/.test(name)) continue
+      if (!/\.txt$/i.test(name)) {
+        ignored++
+        continue
+      }
+      if (encrypted) throw new Error('it has a password')
+      if (method != 0 && method != 8) throw new Error('unknown compression, use a standard zip')
+      if (z.readUInt32LE(local) != 0x04034b50) throw new RangeError()
+      const start = local + 30 + z.readUInt16LE(local + 26) + z.readUInt16LE(local + 28)
+      if (start + compressed > z.length) throw new RangeError()
+      const raw = z.subarray(start, start + compressed)
+      const data = method == 0 ? raw : zlib.inflateRawSync(raw, { maxOutputLength: max_bytes - size + 1 })
+      size += data.length
+      if (size > max_bytes) throw new Error('it is too large once unzipped')
+      if (zlib.crc32 && zlib.crc32(data) != crc) throw new RangeError() // Node.js 20.15 or later
+      texts.push({ name: safe(name.split(/[\\/]/).pop()), text: data.toString('utf8') })
+    }
+  } catch (e) {
+    if (e.code == 'ERR_BUFFER_TOO_LARGE') throw new Error('it is too large once unzipped')
+    // read outside of the file, or invalid compressed data
+    if (e instanceof RangeError || e.code) throw new Error('it is not a valid zip file')
+    throw e
+  }
+  if (texts.length == 0) throw new Error('there is no .txt file in it')
+  return { texts, ignored, size }
+}
+
 const download = async url => {
-  const response = await fetch(url)
+  const response = await fetch(url, { signal: AbortSignal.timeout(60000) })
   if (!response.ok) throw new Error(`HTTP ${response.status}`)
   const chunks = []
   let size = 0
@@ -285,27 +348,39 @@ const download = async url => {
     if (size > MAX_BYTES) throw new Error('it is too large')
     chunks.push(chunk)
   }
-  return Buffer.concat(chunks).toString('utf8')
+  return Buffer.concat(chunks)
 }
 
-// The solutions are pasted, or attached as .txt files -> { texts, errors, complete }
+// The solutions are pasted, or attached as .txt or .zip files
+// -> { texts: [{ name, text }], errors, complete }
 const read_texts = async field => {
   // Only files uploaded to GitHub, so that the workflow never contacts another server
   const urls = [...new Set(field.match(/https:\/\/github\.com\/user-attachments\/files\/\d+\/[\w.%+-]+/g) || [])]
-  if (urls.length == 0) return { texts: [field.replace(/^```\w*$/gm, '')], errors: [], complete: true }
+  if (urls.length == 0) return { texts: [{ text: field.replace(/^```\w*$/gm, '') }], errors: [], complete: true }
 
   const texts = []
   const errors = []
   let complete = true
+  let size = 0
   if (urls.length > MAX_FILES) errors.push(`only the first ${MAX_FILES} files are read`)
   for (const url of urls.slice(0, MAX_FILES)) {
-    const name = safe(url.split('/').pop())
-    if (!/\.txt$/i.test(url)) {
-      errors.push(`${name} ignored, only .txt files are accepted`)
+    const name = `\`${safe(url.split('/').pop())}\`` // as code, so that GitHub makes no link
+    if (!/\.(txt|zip)$/i.test(url)) {
+      errors.push(`${name} ignored, only .txt and .zip files are accepted`)
       continue
     }
     try {
-      texts.push(await download(url))
+      const data = await download(url)
+      if (/\.txt$/i.test(url)) {
+        size += data.length
+        if (size > MAX_TEXT) throw new Error('the files are too large')
+        texts.push({ name, text: data.toString('utf8') })
+        continue
+      }
+      const zip = read_zip(data, Math.max(0, MAX_TEXT - size))
+      size += zip.size
+      for (const t of zip.texts) texts.push({ name: `${name} / \`${t.name}\``, text: t.text })
+      if (zip.ignored > 0) errors.push(`${name}: ${zip.ignored} file(s) ignored, only the .txt files are read`)
     } catch (e) {
       complete = false
       errors.push(`${name} could not be read: ${safe(e.message)}`)
@@ -317,8 +392,8 @@ const read_texts = async field => {
 // "DOFP" + the year of the submission. The year is removed if it was typed
 const make_code = (field, date) => {
   const code = field.replace(/(19|20)\d\d$/, '')
-  if (!/^[A-Za-z]{2,30}$/.test(code)) {
-    throw new Error(`the code "${safe(field)}" must contain only the letters A to Z, without spaces or accents (the year is added automatically)`)
+  if (!/^[A-Za-z]{2,16}$/.test(code)) {
+    throw new Error(`the code "${safe(field)}" must be 2 to 16 letters from A to Z, without spaces or accents (the year is added automatically)`)
   }
   return code + date.slice(0, 4)
 }
@@ -337,7 +412,8 @@ const code_used_in = code => {
 const bibtex = (code, authors, url) => [
   '```bibtex',
   `@misc{${code},`,
-  `  author = {{${authors.replace(/[{}`\\]/g, '').replace(/\s+/g, ' ').slice(0, 500)}}},`,
+  // copied by hand in a web page: no html, no markdown, no invisible characters
+  `  author = {{${authors.replace(/\s+/g, ' ').replace(/[^\p{L}\p{M}\p{N} .,;'’&()/-]/gu, '').slice(0, 500)}}},`,
   `  year = {${code.slice(-4)}},`,
   '  howpublished = {Personal communication},',
   `  url = {${url}}`,
@@ -395,14 +471,21 @@ const answer = ({ results, errors, saved, code, authors, url }) => {
   const r = []
   if (results.length > 0) {
     r.push('| | Instance | Makespan | Best known LB / UB | |', '|---|---|---|---|---|')
+    let shown = 0
+    let length = 0
     for (const x of results.slice(0, MAX_ROWS)) {
       const known = x.library ? `${x.lower_bound} / ${x.upper_bound}` : '-'
-      r.push(`| ${x.error ? '❌' : '✅'} | ${x.instance} | ${x.makespan ?? '-'} | ${known} | ${x.error || x.message} |`)
+      const row = `| ${x.error ? '❌' : '✅'} | ${x.instance} | ${x.makespan ?? '-'} | ${known} | ${x.error || x.message} |`
+      length += row.length
+      if (length > MAX_TABLE) break
+      r.push(row)
+      shown++
     }
-    if (results.length > MAX_ROWS) r.push('', `... and ${results.length - MAX_ROWS} more`)
+    if (results.length > shown) r.push('', `... and ${results.length - shown} more`)
     r.push('')
   }
-  for (const e of errors) r.push(`❌ ${e}`, '')
+  for (const e of errors.slice(0, MAX_ERRORS)) r.push(`❌ ${e}`, '')
+  if (errors.length > MAX_ERRORS) r.push(`... and ${errors.length - MAX_ERRORS} more errors`, '')
   if (errors.length > 0 || results.some(x => x.error)) {
     r.push('To correct the submission, edit the issue: it will be validated again.', '')
   }
@@ -434,13 +517,14 @@ const validate_issue = async output => {
     errors.push(...read.errors)
     complete = read.complete
     const bks = load_bks()
-    for (const text of read.texts) {
+    const seen = new Map()
+    for (const { name, text } of read.texts) {
       try {
-        const solutions = parse_solutions(text)
+        const solutions = parse_solutions(text, MAX_SOLUTIONS - results.length)
         if (solutions.length == 0) throw new Error('there is no solution')
-        results.push(...solutions.map(s => check(bks, s)))
+        results.push(...solutions.map(s => check(bks, s, seen)))
       } catch (e) {
-        errors.push(e.message)
+        errors.push(name ? `${name}: ${e.message}` : e.message)
       }
     }
   } catch (e) {
@@ -463,10 +547,13 @@ if (process.argv[1] && path.resolve(process.argv[1]) == fileURLToPath(import.met
   else if (args.length == 1 && !args[0].startsWith('--')) {
     try {
       const bks = load_bks()
-      const solutions = parse_solutions(fs.readFileSync(args[0], 'utf8'))
+      const data = fs.readFileSync(args[0])
+      const texts = /\.zip$/i.test(args[0]) ? read_zip(data, MAX_TEXT).texts : [{ text: data.toString('utf8') }]
+      const solutions = texts.flatMap(t => parse_solutions(t.text))
       if (solutions.length == 0) throw new Error('there is no solution')
+      const seen = new Map()
       for (const s of solutions) {
-        const c = check(bks, s)
+        const c = check(bks, s, seen)
         if (c.error) {
           console.log(`❌ ${c.instance}: ${c.error}`)
           process.exitCode = 1
@@ -477,7 +564,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) == fileURLToPath(import.met
       process.exitCode = 1
     }
   } else {
-    console.error('Usage: node tools/validate_ub.mjs <solutions.txt>')
+    console.error('Usage: node tools/validate_ub.mjs <solutions.txt or .zip>')
     process.exitCode = 1
   }
 }

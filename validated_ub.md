@@ -4,25 +4,31 @@ title: Latest validated upper bounds
 permalink: /validated-ub
 ---
 
-## Latest validated upper bounds
+## How to submit upper bounds to (F)JSPLib
 
-Solutions submitted to [JSPLib](https://jsplib.org) and [FJSPLib](https://fjsplib.org) that improve the best known upper bound. They are checked automatically, and become best known solutions after a review.
+You can submit improved upper bounds for one or more instances of the [job shop](https://jsplib.org) and [flexible job shop](https://fjsplib.org) benchmarks.
 
-<div id="validated-ub">Loading...</div>
-<noscript>The list is in <a href="https://github.com/ScheduleOpt/benchmarks/blob/main/submissions/latest.json">latest.json</a>.</noscript>
-<script defer src="{{ '/assets/js/validated_ub.js' | relative_url }}"></script>
+**Submit your solutions using the [upper-bound submission form](https://github.com/ScheduleOpt/benchmarks/issues/new?template=upper_bound.yml).** A GitHub account is required.
 
-## Submit solutions
+The submission process is simple:
 
-**You can submit solutions for several instances at once**, of both libraries, in a single form.
+1. Prepare your solutions in the format described below.
+2. Complete the three fields in the submission form:
+   - **Authors:** Enter the names of the contributors, as they should appear in the bibliography.
+    - **Code**: Enter the name under which your results should appear in JSPLib's Solver column. This can be the name of a paper, a software engine, an algorithm, an author, or simply a code name of your choice. Use up to 16 uppercase letters (A–Z). The submission system automatically appends the year: for example, `DOFP` becomes `DOFP2026`.
+   - **Solutions:** Paste your solutions in the format described below. You can submit several instances at once. For long submissions (over 60,000 characters), attach `.txt` files, either directly or in a `.zip` archive.
+3. Submit the form. Your solutions will be checked automatically, and the results will appear in the corresponding GitHub issue after a few minutes.
 
-Use the [new upper bounds form](https://github.com/ScheduleOpt/benchmarks/issues/new?template=upper_bound.yml) (a GitHub account is needed). The answer is posted in the issue after a few minutes. To correct a submission, edit the issue.
+You can include solutions for several instances from either library in a single submission.
+<br/>To correct a submission, simply edit the corresponding issue.
 
-### Solution format
+## Solution format
 
-A solution is a text with the name of the instance, then each machine followed by the operations it processes, in order. For instance
+For each instance, start with its name. Then list each machine, followed by the operations processed on that machine, in processing order.
 
-```
+For example, here is a solution for `ft06`:
+
+```text
 ft06
 m0 1 19 15 33 10 28
 m1 6 18 30 2 25 16
@@ -32,23 +38,43 @@ m4 8 26 17 22 34 5
 m5 14 32 9 27 4 23
 ```
 
-- machines and operations have the numbers used in the JSON files of the instances ([jobshop](https://github.com/ScheduleOpt/benchmarks/tree/main/jobshop/instances/json), [flexible jobshop](https://github.com/ScheduleOpt/benchmarks/tree/main/flexible-jobshop/instances/json)), starting from 0
-- all the operations must appear exactly once
-- in the flexible jobshop, an operation is assigned to the machine it follows
-- line breaks are optional, everything can be on one line
+A few rules to keep in mind:
 
-To submit several instances, write them one after the other, each starting with its name
+- Machine and operation IDs must match those in the instance JSON files: [job shop](https://github.com/ScheduleOpt/benchmarks/tree/main/jobshop/instances/json) and [flexible job shop](https://github.com/ScheduleOpt/benchmarks/tree/main/flexible-job-shop/instances/json). IDs start at 0.
+- Line breaks are optional: the entire solution can be written on a single line.
 
-```
+To submit several instances, concatenate their solutions, starting each one with its instance name:
+
+```text
 ft06 m0 1 19 15 33 10 28 m1 6 18 30 2 25 16 m2 ...
 la01 m0 ...
 mk01 m0 ...
 ```
 
-There are no start times and no makespan: each operation starts as early as the order allows, and the makespan is computed from that.
+Long solutions can be attached as `.txt` files or as `.zip` archives containing `.txt` files. Attachments are limited to 25 MB each and 150 MB in total after decompression. Archives must not be password-protected.
 
-You can check your solutions before submitting them. With [Node.js](https://nodejs.org) (version 20 or later) and a copy of the [repository](https://github.com/ScheduleOpt/benchmarks)
+**You do not need to provide start times or a makespan.** Each operation is scheduled as early as the job and machine orders allow, and the resulting makespan is computed automatically.
 
-```
+## Validate your solutions locally
+
+You can check your solutions before submitting them.
+
+Install [Node.js](https://nodejs.org) (version 20 or later) and obtain a copy of the [benchmark repository](https://github.com/ScheduleOpt/benchmarks).
+
+Run:
+
+```bash
 node tools/validate_ub.mjs solutions.txt
 ```
+
+The validator also accepts `.zip` files containing solution text files.
+
+## Latest submitted upper bounds
+
+The list below shows submitted solutions that improve the best-known upper bounds for instances in (F)JSPLib.
+
+Submissions are checked automatically. After review, accepted solutions become the new best-known solutions.
+
+<div id="validated-ub">Loading...</div>
+<noscript>The list is available in [latest.json](https://github.com/ScheduleOpt/benchmarks/blob/main/submissions/latest.json).</noscript>
+<script defer src="{{ '/assets/js/validated_ub.js' | relative_url }}"></script>
