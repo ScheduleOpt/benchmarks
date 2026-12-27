@@ -1,5 +1,14 @@
 [
   {
+    "issue": 43,
+    "library": "jobshop",
+    "instance": "tai_100_1000_1",
+    "upper_bound": 524268,
+    "previous_upper_bound": 525389,
+    "code": "AMFCV2026",
+    "validated": "2026-12-27T16:06:18Z"
+  },
+  {
     "issue": 42,
     "library": "flexible-jobshop",
     "instance": "la21_rdata",

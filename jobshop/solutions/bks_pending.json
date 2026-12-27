@@ -15255,7 +15255,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522298,
-    "upper_bound": 525389,
+    "upper_bound": 524268,
     "history": {
       "lb": [
         {
@@ -15268,6 +15268,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 524268,
+          "date": "2026-12-27",
+          "solver": "AMFCV2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 525389,
           "date": "2026-11-15",
