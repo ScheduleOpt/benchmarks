@@ -1,5 +1,23 @@
 [
   {
+    "issue": 44,
+    "library": "jobshop",
+    "instance": "tai_100_100_7",
+    "upper_bound": 75816,
+    "previous_upper_bound": 76234,
+    "code": "Schwemin2026",
+    "validated": "2026-12-27T19:38:09Z"
+  },
+  {
+    "issue": 44,
+    "library": "jobshop",
+    "instance": "tai_100_100_8",
+    "upper_bound": 76130,
+    "previous_upper_bound": 76316,
+    "code": "Schwemin2026",
+    "validated": "2026-12-27T19:38:09Z"
+  },
+  {
     "issue": 43,
     "library": "jobshop",
     "instance": "tai_100_1000_1",
