@@ -1,5 +1,14 @@
 [
   {
+    "issue": 45,
+    "library": "jobshop",
+    "instance": "swv07",
+    "upper_bound": 1592,
+    "previous_upper_bound": 1594,
+    "code": "DECVOR2026",
+    "validated": "2026-12-27T23:05:46Z"
+  },
+  {
     "issue": 44,
     "library": "jobshop",
     "instance": "tai_100_100_7",

@@ -3143,7 +3143,7 @@
     "type": "random",
     "status": "open",
     "lower_bound": 1541,
-    "upper_bound": 1594,
+    "upper_bound": 1592,
     "history": {
       "lb": [
         {
@@ -3172,6 +3172,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 1592,
+          "date": "2026-12-27",
+          "solver": "DECVOR2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 1594,
           "date": "2011-02-01",
