@@ -15031,7 +15031,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 63224,
-    "upper_bound": 76130,
+    "upper_bound": 76120,
     "history": {
       "lb": [
         {
@@ -15044,6 +15044,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 76120,
+          "date": "2026-12-27",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 76130,
           "date": "2026-12-27",
