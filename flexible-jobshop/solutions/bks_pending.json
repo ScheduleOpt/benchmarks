@@ -7175,7 +7175,7 @@
     "type": "machine-independent flexible jobshop",
     "status": "open",
     "lower_bound": 809,
-    "upper_bound": 825,
+    "upper_bound": 824,
     "history": {
       "lb": [
         {
@@ -7196,6 +7196,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 824,
+          "date": "2026-12-27",
+          "solver": "Schwemin2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 825,
           "date": "2026-01-01",
@@ -7551,7 +7559,7 @@
     "type": "machine-independent flexible jobshop",
     "status": "open",
     "lower_bound": 820,
-    "upper_bound": 831,
+    "upper_bound": 830,
     "history": {
       "lb": [
         {
@@ -7572,6 +7580,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 830,
+          "date": "2026-12-27",
+          "solver": "Schwemin2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 831,
           "date": "2013-03-01",

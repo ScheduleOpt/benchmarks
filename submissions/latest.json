@@ -1,5 +1,23 @@
 [
   {
+    "issue": 42,
+    "library": "flexible-jobshop",
+    "instance": "la21_rdata",
+    "upper_bound": 824,
+    "previous_upper_bound": 825,
+    "code": "Schwemin2026",
+    "validated": "2026-12-27T15:52:32Z"
+  },
+  {
+    "issue": 42,
+    "library": "flexible-jobshop",
+    "instance": "la23_rdata",
+    "upper_bound": 830,
+    "previous_upper_bound": 831,
+    "code": "Schwemin2026",
+    "validated": "2026-12-27T15:52:32Z"
+  },
+  {
     "issue": 41,
     "library": "jobshop",
     "instance": "tai_1000_1000_5",
