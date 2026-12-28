@@ -14959,7 +14959,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 64040,
-    "upper_bound": 75816,
+    "upper_bound": 75813,
     "history": {
       "lb": [
         {
@@ -14972,6 +14972,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 75813,
+          "date": "2026-12-28",
+          "solver": "ARBC2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 75816,
           "date": "2026-12-27",
@@ -16647,7 +16655,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549392,
-    "upper_bound": 786082,
+    "upper_bound": 785900,
     "history": {
       "lb": [
         {
@@ -16661,17 +16669,17 @@
       ],
       "ub": [
         {
-          "value": 786082,
+          "value": 785900,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 786782,
+          "value": 786082,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
@@ -16751,7 +16759,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549043,
-    "upper_bound": 783433,
+    "upper_bound": 783291,
     "history": {
       "lb": [
         {
@@ -16765,17 +16773,17 @@
       ],
       "ub": [
         {
-          "value": 783433,
+          "value": 783291,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 784202,
+          "value": 783433,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
@@ -16847,7 +16855,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 552580,
-    "upper_bound": 783731,
+    "upper_bound": 783614,
     "history": {
       "lb": [
         {
@@ -16861,17 +16869,17 @@
       ],
       "ub": [
         {
-          "value": 783731,
+          "value": 783614,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 784443,
+          "value": 783731,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
@@ -16951,7 +16959,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547670,
-    "upper_bound": 782168,
+    "upper_bound": 782049,
     "history": {
       "lb": [
         {
@@ -16965,17 +16973,17 @@
       ],
       "ub": [
         {
-          "value": 782168,
+          "value": 782049,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 782907,
+          "value": 782168,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
@@ -17047,7 +17055,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545193,
-    "upper_bound": 785117,
+    "upper_bound": 785005,
     "history": {
       "lb": [
         {
@@ -17061,17 +17069,17 @@
       ],
       "ub": [
         {
-          "value": 785117,
+          "value": 785005,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 785821,
+          "value": 785117,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
@@ -17143,7 +17151,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547286,
-    "upper_bound": 783395,
+    "upper_bound": 783253,
     "history": {
       "lb": [
         {
@@ -17157,17 +17165,17 @@
       ],
       "ub": [
         {
-          "value": 783395,
+          "value": 783253,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 784219,
+          "value": 783395,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
@@ -17239,7 +17247,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545877,
-    "upper_bound": 782650,
+    "upper_bound": 782549,
     "history": {
       "lb": [
         {
@@ -17253,17 +17261,17 @@
       ],
       "ub": [
         {
-          "value": 782650,
+          "value": 782549,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 783365,
+          "value": 782650,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
@@ -17335,7 +17343,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549220,
-    "upper_bound": 784311,
+    "upper_bound": 784174,
     "history": {
       "lb": [
         {
@@ -17349,17 +17357,17 @@
       ],
       "ub": [
         {
-          "value": 784311,
+          "value": 784174,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 785118,
+          "value": 784311,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
@@ -17431,7 +17439,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 543559,
-    "upper_bound": 783385,
+    "upper_bound": 783271,
     "history": {
       "lb": [
         {
@@ -17445,17 +17453,17 @@
       ],
       "ub": [
         {
-          "value": 783385,
+          "value": 783271,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 784278,
+          "value": 783385,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
@@ -17527,7 +17535,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549075,
-    "upper_bound": 782467,
+    "upper_bound": 782397,
     "history": {
       "lb": [
         {
@@ -17541,17 +17549,17 @@
       ],
       "ub": [
         {
-          "value": 782467,
+          "value": 782397,
           "date": "2026-12-28",
-          "solver": "OMNIGRAM2026",
+          "solver": "ARBC2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
         },
         {
-          "value": 783184,
+          "value": 782467,
           "date": "2026-12-28",
-          "solver": "ARBC2026",
+          "solver": "OMNIGRAM2026",
           "hardware": null,
           "time": null,
           "certificate": "yes"
