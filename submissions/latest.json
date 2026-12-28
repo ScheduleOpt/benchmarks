@@ -1,6 +1,96 @@
 [
   {
     "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_1",
+    "upper_bound": 786782,
+    "previous_upper_bound": 786885,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:08Z"
+  },
+  {
+    "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_2",
+    "upper_bound": 784202,
+    "previous_upper_bound": 784314,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:08Z"
+  },
+  {
+    "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_3",
+    "upper_bound": 784443,
+    "previous_upper_bound": 784537,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:08Z"
+  },
+  {
+    "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_5",
+    "upper_bound": 785821,
+    "previous_upper_bound": 785904,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:08Z"
+  },
+  {
+    "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_6",
+    "upper_bound": 784219,
+    "previous_upper_bound": 784319,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:08Z"
+  },
+  {
+    "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_7",
+    "upper_bound": 783365,
+    "previous_upper_bound": 783438,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:08Z"
+  },
+  {
+    "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_8",
+    "upper_bound": 785118,
+    "previous_upper_bound": 785257,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:08Z"
+  },
+  {
+    "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_9",
+    "upper_bound": 784278,
+    "previous_upper_bound": 784396,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:08Z"
+  },
+  {
+    "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_10",
+    "upper_bound": 783184,
+    "previous_upper_bound": 783257,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:08Z"
+  },
+  {
+    "issue": 46,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_4",
+    "upper_bound": 782907,
+    "previous_upper_bound": 783016,
+    "code": "ARBC2026",
+    "validated": "2026-12-28T09:26:07Z"
+  },
+  {
+    "issue": 46,
     "library": "flexible-jobshop",
     "instance": "dafjs01",
     "upper_bound": 257,
