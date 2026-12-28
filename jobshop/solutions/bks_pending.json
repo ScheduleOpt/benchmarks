@@ -16647,7 +16647,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549392,
-    "upper_bound": 786782,
+    "upper_bound": 786082,
     "history": {
       "lb": [
         {
@@ -16660,6 +16660,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 786082,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 786782,
           "date": "2026-12-28",
@@ -16743,7 +16751,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549043,
-    "upper_bound": 784202,
+    "upper_bound": 783433,
     "history": {
       "lb": [
         {
@@ -16756,6 +16764,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 783433,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 784202,
           "date": "2026-12-28",
@@ -16831,7 +16847,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 552580,
-    "upper_bound": 784443,
+    "upper_bound": 783731,
     "history": {
       "lb": [
         {
@@ -16844,6 +16860,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 783731,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 784443,
           "date": "2026-12-28",
@@ -16927,7 +16951,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547670,
-    "upper_bound": 782907,
+    "upper_bound": 782168,
     "history": {
       "lb": [
         {
@@ -16940,6 +16964,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 782168,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 782907,
           "date": "2026-12-28",
@@ -17015,7 +17047,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545193,
-    "upper_bound": 785821,
+    "upper_bound": 785117,
     "history": {
       "lb": [
         {
@@ -17028,6 +17060,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 785117,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 785821,
           "date": "2026-12-28",
@@ -17103,7 +17143,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547286,
-    "upper_bound": 784219,
+    "upper_bound": 783395,
     "history": {
       "lb": [
         {
@@ -17116,6 +17156,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 783395,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 784219,
           "date": "2026-12-28",
@@ -17191,7 +17239,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545877,
-    "upper_bound": 783365,
+    "upper_bound": 782650,
     "history": {
       "lb": [
         {
@@ -17204,6 +17252,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 782650,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 783365,
           "date": "2026-12-28",
@@ -17279,7 +17335,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549220,
-    "upper_bound": 785118,
+    "upper_bound": 784311,
     "history": {
       "lb": [
         {
@@ -17292,6 +17348,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 784311,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 785118,
           "date": "2026-12-28",
@@ -17367,7 +17431,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 543559,
-    "upper_bound": 784278,
+    "upper_bound": 783385,
     "history": {
       "lb": [
         {
@@ -17380,6 +17444,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 783385,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 784278,
           "date": "2026-12-28",
@@ -17455,7 +17527,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549075,
-    "upper_bound": 783184,
+    "upper_bound": 782467,
     "history": {
       "lb": [
         {
@@ -17468,6 +17540,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 782467,
+          "date": "2026-12-28",
+          "solver": "OMNIGRAM2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 783184,
           "date": "2026-12-28",
