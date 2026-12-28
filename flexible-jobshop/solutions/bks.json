@@ -462,7 +462,7 @@
         },
         {
           "value": 193,
-          "date": "2026-01-01",
+          "date": "2014-05-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -1206,8 +1206,16 @@
         },
         {
           "value": 522,
-          "date": "2016-01-01",
+          "date": "2019-01-01",
           "solver": "DLLSXG2019",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 524,
+          "date": "2016-01-01",
+          "solver": "Quintiq",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -1390,8 +1398,16 @@
         },
         {
           "value": 535,
-          "date": "2016-01-01",
+          "date": "2019-01-01",
           "solver": "DLLSXG2019",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 536,
+          "date": "2016-01-01",
+          "solver": "Quintiq",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -1446,7 +1462,7 @@
         },
         {
           "value": 507,
-          "date": "2026-01-01",
+          "date": "2014-02-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -1574,7 +1590,7 @@
         },
         {
           "value": 536,
-          "date": "2026-01-01",
+          "date": "2016-01-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -1622,7 +1638,7 @@
       "ub": [
         {
           "value": 497,
-          "date": "2026-01-01",
+          "date": "2016-01-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -2198,7 +2214,7 @@
         },
         {
           "value": 5622,
-          "date": "2026-01-01",
+          "date": "2015-11-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -2638,8 +2654,16 @@
         },
         {
           "value": 4910,
-          "date": "2015-11-01",
+          "date": "2019-01-01",
           "solver": "DLLSXG2019",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 4911,
+          "date": "2015-11-01",
+          "solver": "Quintiq",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -7206,7 +7230,7 @@
         },
         {
           "value": 825,
-          "date": "2026-01-01",
+          "date": "2014-01-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -7397,17 +7421,17 @@
       ],
       "ub": [
         {
-          "value": 755,
-          "date": "2013-11-22",
-          "solver": "CPO2013",
+          "value": 753,
+          "date": "2019-01-01",
+          "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
           "certificate": "no"
         },
         {
-          "value": 753,
-          "date": "2013-11-01",
-          "solver": "DLLSXG2019",
+          "value": 755,
+          "date": "2013-11-22",
+          "solver": "CPO2013",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -7590,7 +7614,7 @@
         },
         {
           "value": 831,
-          "date": "2013-03-01",
+          "date": "2019-01-01",
           "solver": "DLLSXG2019",
           "hardware": null,
           "time": null,
@@ -7774,8 +7798,16 @@
       "ub": [
         {
           "value": 795,
-          "date": "2015-11-01",
+          "date": "2019-01-01",
           "solver": "DLLSXG2019",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 796,
+          "date": "2015-11-01",
+          "solver": "Quintiq",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -7974,8 +8006,16 @@
       "ub": [
         {
           "value": 779,
-          "date": "2016-01-01",
+          "date": "2019-01-01",
           "solver": "DLLSXG2019",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 783,
+          "date": "2016-01-01",
+          "solver": "Quintiq",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -8022,7 +8062,7 @@
       "ub": [
         {
           "value": 751,
-          "date": "2026-01-01",
+          "date": "2014-05-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -8174,7 +8214,7 @@
         },
         {
           "value": 1057,
-          "date": "2026-01-01",
+          "date": "2016-01-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -8358,7 +8398,7 @@
       "ub": [
         {
           "value": 1085,
-          "date": "2026-01-01",
+          "date": "2015-11-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -8534,7 +8574,7 @@
         },
         {
           "value": 1076,
-          "date": "2026-01-01",
+          "date": "2014-02-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -8742,7 +8782,7 @@
         },
         {
           "value": 994,
-          "date": "2026-01-01",
+          "date": "2014-01-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -8782,7 +8822,7 @@
       "ub": [
         {
           "value": 993,
-          "date": "2026-01-01",
+          "date": "2013-09-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -8918,7 +8958,7 @@
         },
         {
           "value": 1071,
-          "date": "2026-01-01",
+          "date": "2016-01-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -8966,7 +9006,7 @@
       "ub": [
         {
           "value": 1068,
-          "date": "2026-01-01",
+          "date": "2014-01-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -9326,7 +9366,7 @@
       "ub": [
         {
           "value": 1657,
-          "date": "2026-01-01",
+          "date": "2014-02-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -9366,7 +9406,7 @@
       "ub": [
         {
           "value": 1657,
-          "date": "2026-01-01",
+          "date": "2013-03-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -9502,7 +9542,7 @@
       "ub": [
         {
           "value": 1497,
-          "date": "2026-01-01",
+          "date": "2014-05-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -9678,7 +9718,7 @@
       "ub": [
         {
           "value": 1535,
-          "date": "2026-01-01",
+          "date": "2013-08-01",
           "solver": "Quintiq",
           "hardware": null,
           "time": null,
@@ -13638,8 +13678,16 @@
         },
         {
           "value": 2203,
-          "date": "2015-11-01",
+          "date": "2019-01-01",
           "solver": "DLLSXG2019",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 2204,
+          "date": "2015-11-01",
+          "solver": "Quintiq",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -13766,8 +13814,16 @@
         },
         {
           "value": 2254,
-          "date": "2015-11-01",
+          "date": "2019-01-01",
           "solver": "DLLSXG2019",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 2264,
+          "date": "2015-11-01",
+          "solver": "Quintiq",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -14110,8 +14166,16 @@
         },
         {
           "value": 2236,
-          "date": "2016-01-01",
+          "date": "2019-01-01",
           "solver": "DLLSXG2019",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 2239,
+          "date": "2016-01-01",
+          "solver": "Quintiq",
           "hardware": null,
           "time": null,
           "certificate": "no"
