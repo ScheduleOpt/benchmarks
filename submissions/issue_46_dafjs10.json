@@ -1,0 +1,10 @@
+{
+  "issue": 46,
+  "library": "flexible-jobshop",
+  "instance": "dafjs10",
+  "upper_bound": 516,
+  "previous_upper_bound": 621,
+  "code": "ARBC2026",
+  "validated": "2026-12-29T11:29:07Z",
+  "solution": "m0 3 11 29 1 22 48 5 37 8 32 49 54 19 15 28 m1 0 35 47 12 51 9 10 18 16 25 40 41 57 m2 30 7 50 33 23 52 53 17 m3 42 4 36 31 13 38 21 34 26 56 27 44 m4 6 43 46 2 20 24 39 14 55 45"
+}
