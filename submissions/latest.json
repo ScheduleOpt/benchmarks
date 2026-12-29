@@ -1,5 +1,50 @@
 [
   {
+    "issue": 51,
+    "library": "jobshop",
+    "instance": "tai_100_1000_1",
+    "upper_bound": 524243,
+    "previous_upper_bound": 524268,
+    "code": "ARBC2026",
+    "validated": "2026-12-29T15:35:03Z"
+  },
+  {
+    "issue": 51,
+    "library": "jobshop",
+    "instance": "tai_100_1000_5",
+    "upper_bound": 523873,
+    "previous_upper_bound": 523876,
+    "code": "ARBC2026",
+    "validated": "2026-12-29T15:35:03Z"
+  },
+  {
+    "issue": 51,
+    "library": "jobshop",
+    "instance": "tai_100_1000_6",
+    "upper_bound": 523497,
+    "previous_upper_bound": 523503,
+    "code": "ARBC2026",
+    "validated": "2026-12-29T15:35:03Z"
+  },
+  {
+    "issue": 51,
+    "library": "jobshop",
+    "instance": "tai_100_1000_7",
+    "upper_bound": 525072,
+    "previous_upper_bound": 525283,
+    "code": "ARBC2026",
+    "validated": "2026-12-29T15:35:03Z"
+  },
+  {
+    "issue": 51,
+    "library": "jobshop",
+    "instance": "tai_100_1000_10",
+    "upper_bound": 524337,
+    "previous_upper_bound": 524358,
+    "code": "ARBC2026",
+    "validated": "2026-12-29T15:35:03Z"
+  },
+  {
     "issue": 46,
     "library": "flexible-jobshop",
     "instance": "dafjs01",
