@@ -1,5 +1,50 @@
 [
   {
+    "issue": 54,
+    "library": "jobshop",
+    "instance": "tai_100_1000_1",
+    "upper_bound": 524102,
+    "previous_upper_bound": 524268,
+    "code": "DOFP2026",
+    "validated": "2026-12-29T16:13:24Z"
+  },
+  {
+    "issue": 54,
+    "library": "jobshop",
+    "instance": "tai_100_1000_5",
+    "upper_bound": 523695,
+    "previous_upper_bound": 523876,
+    "code": "DOFP2026",
+    "validated": "2026-12-29T16:13:24Z"
+  },
+  {
+    "issue": 54,
+    "library": "jobshop",
+    "instance": "tai_100_1000_6",
+    "upper_bound": 523416,
+    "previous_upper_bound": 523503,
+    "code": "DOFP2026",
+    "validated": "2026-12-29T16:13:24Z"
+  },
+  {
+    "issue": 54,
+    "library": "jobshop",
+    "instance": "tai_100_1000_7",
+    "upper_bound": 524619,
+    "previous_upper_bound": 525283,
+    "code": "DOFP2026",
+    "validated": "2026-12-29T16:13:24Z"
+  },
+  {
+    "issue": 54,
+    "library": "jobshop",
+    "instance": "tai_100_1000_10",
+    "upper_bound": 524065,
+    "previous_upper_bound": 524358,
+    "code": "DOFP2026",
+    "validated": "2026-12-29T16:13:24Z"
+  },
+  {
     "issue": 53,
     "library": "jobshop",
     "instance": "tai_100_100_3",

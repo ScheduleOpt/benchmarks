@@ -15327,7 +15327,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522298,
-    "upper_bound": 524243,
+    "upper_bound": 524102,
     "history": {
       "lb": [
         {
@@ -15340,6 +15340,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 524102,
+          "date": "2026-12-29",
+          "solver": "DOFP2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 524243,
           "date": "2026-12-29",
@@ -15527,7 +15535,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 517728,
-    "upper_bound": 523873,
+    "upper_bound": 523695,
     "history": {
       "lb": [
         {
@@ -15540,6 +15548,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 523695,
+          "date": "2026-12-29",
+          "solver": "DOFP2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 523873,
           "date": "2026-12-29",
@@ -15583,7 +15599,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522907,
-    "upper_bound": 523497,
+    "upper_bound": 523416,
     "history": {
       "lb": [
         {
@@ -15596,6 +15612,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 523416,
+          "date": "2026-12-29",
+          "solver": "DOFP2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 523497,
           "date": "2026-12-29",
@@ -15639,7 +15663,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522537,
-    "upper_bound": 525072,
+    "upper_bound": 524619,
     "history": {
       "lb": [
         {
@@ -15652,6 +15676,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 524619,
+          "date": "2026-12-29",
+          "solver": "DOFP2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 525072,
           "date": "2026-12-29",
@@ -15791,7 +15823,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 521766,
-    "upper_bound": 524337,
+    "upper_bound": 524065,
     "history": {
       "lb": [
         {
@@ -15804,6 +15836,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 524065,
+          "date": "2026-12-29",
+          "solver": "DOFP2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 524337,
           "date": "2026-12-29",
