@@ -14655,7 +14655,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 61533,
-    "upper_bound": 75020,
+    "upper_bound": 74756,
     "history": {
       "lb": [
         {
@@ -14668,6 +14668,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 74756,
+          "date": "2026-12-29",
+          "solver": "DOFP2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 75020,
           "date": "2026-12-24",
@@ -14735,7 +14743,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 64742,
-    "upper_bound": 76552,
+    "upper_bound": 76284,
     "history": {
       "lb": [
         {
@@ -14748,6 +14756,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 76284,
+          "date": "2026-12-29",
+          "solver": "DOFP2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 76552,
           "date": "2026-12-24",
@@ -14959,7 +14975,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 64040,
-    "upper_bound": 75813,
+    "upper_bound": 75572,
     "history": {
       "lb": [
         {
@@ -14972,6 +14988,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 75572,
+          "date": "2026-12-29",
+          "solver": "DOFP2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 75813,
           "date": "2026-12-29",
@@ -15039,7 +15063,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 63224,
-    "upper_bound": 76120,
+    "upper_bound": 75884,
     "history": {
       "lb": [
         {
@@ -15052,6 +15076,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 75884,
+          "date": "2026-12-29",
+          "solver": "DOFP2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 76120,
           "date": "2026-12-29",
