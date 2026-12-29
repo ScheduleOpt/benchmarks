@@ -146,9 +146,9 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <tr><td>OptalCP</td><td>157</td><td >157</td><td>43</td><td>27%</td><td >0.99</td><td >1.02</td><td >3%</td></tr>
 <tr><td>CP Optimizer</td><td>157</td><td >157</td><td>25</td><td>16%</td><td >0.85</td><td >1.03</td><td >10%</td></tr>
 <tr><td rowspan="4">stress-test</td><td>Cplex</td><td>30</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
-<tr><td>CP-SAT</td><td>30</td><td style="color:red">20</td><td>0</td><td>0%</td><td style="color:red">0.99</td><td style="color:red">1.12</td><td style="color:red">18%</td></tr>
-<tr><td>OptalCP</td><td>30</td><td >30</td><td>0</td><td>0%</td><td >1.00</td><td >1.07</td><td >20%</td></tr>
-<tr><td>CP Optimizer</td><td>30</td><td >30</td><td>0</td><td>0%</td><td >0.99</td><td >1.15</td><td >25%</td></tr>
+<tr><td>CP-SAT</td><td>30</td><td style="color:red">20</td><td>0</td><td>0%</td><td style="color:red">0.99</td><td style="color:red">1.13</td><td style="color:red">18%</td></tr>
+<tr><td>OptalCP</td><td>30</td><td >30</td><td>0</td><td>0%</td><td >1.00</td><td >1.08</td><td >20%</td></tr>
+<tr><td>CP Optimizer</td><td>30</td><td >30</td><td>0</td><td>0%</td><td >0.99</td><td >1.17</td><td >25%</td></tr>
 </table>
 </details>
 
@@ -177,8 +177,8 @@ When an engine provides non-trivial upper and lower bounds for an instance, the 
 <tr><td>OptalCP</td><td>40</td><td >40</td><td>9</td><td>23%</td><td >0.99</td><td >1.01</td><td >3%</td></tr>
 <tr><td>CP Optimizer</td><td>40</td><td >40</td><td>3</td><td>8%</td><td >0.96</td><td >1.02</td><td >6%</td></tr>
 <tr><td rowspan="4">tai</td><td>Cplex</td><td>40</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
-<tr><td>CP-SAT</td><td>40</td><td style="color:red">20</td><td>0</td><td>0%</td><td style="color:red">0.99</td><td style="color:red">1.12</td><td style="color:red">18%</td></tr>
-<tr><td>OptalCP</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >1.00</td><td >1.06</td><td >15%</td></tr>
+<tr><td>CP-SAT</td><td>40</td><td style="color:red">20</td><td>0</td><td>0%</td><td style="color:red">0.99</td><td style="color:red">1.13</td><td style="color:red">18%</td></tr>
+<tr><td>OptalCP</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >1.00</td><td >1.07</td><td >15%</td></tr>
 <tr><td>CP Optimizer</td><td>40</td><td >40</td><td>0</td><td>0%</td><td >0.58</td><td >1.13</td><td >39%</td></tr>
 <tr><td rowspan="4">dct</td><td>Cplex</td><td>24</td><td style="color:red">0</td><td>0</td><td>0%</td><td style="color:red">NaN</td><td style="color:red">NaN</td><td style="color:red">NaN%</td></tr>
 <tr><td>CP-SAT</td><td>24</td><td style="color:red">18</td><td>6</td><td>25%</td><td style="color:red">1.00</td><td style="color:red">1.16</td><td style="color:red">11%</td></tr>
@@ -696,7 +696,7 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><td>swv04</td><td>20 x 10</td><td>random</td><td>1464</td><td>1464</td><td style="background-color:orange;color:white;font-weight:bold">medium</td><td>OptalCP in < 1h</td></tr>
 <tr><td>swv05</td><td>20 x 10</td><td>random</td><td>1424</td><td>1424</td><td style="background-color:green;color:white;font-weight:bold">easy</td><td>OptalCP in < 10m</td></tr>
 <tr><td>swv06</td><td>20 x 15</td><td>random</td><td>1667</td><td>1667</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 40h</td></tr>
-<tr><td>swv07</td><td>20 x 15</td><td>random</td><td>1541</td><td>1594</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub GR2011</td></tr>
+<tr><td>swv07</td><td>20 x 15</td><td>random</td><td>1541</td><td>1592</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DECVOR2026</td></tr>
 <tr><td>swv08</td><td>20 x 15</td><td>random</td><td>1694</td><td>1751</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub Murovec2015</td></tr>
 <tr><td>swv09</td><td>20 x 15</td><td>random</td><td>1655</td><td>1655</td><td style="background-color:red;color:white;font-weight:bold">hard</td><td>OptalCP in < 15h</td></tr>
 <tr><td>swv10</td><td>20 x 15</td><td>random</td><td>1692</td><td>1743</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub SS2018</td></tr>
@@ -887,46 +887,45 @@ However, OptalCP proves a lower bound of 667 and Optimizizer only provides a ver
 <tr><th>Instance</th><th>Size</th><th>Problem</th><th>LB</th><th>UB</th><th>Type</th><th>Solved by</th></tr>
 <tr><td>tai_100_100_1</td><td>100 x 100</td><td>stress-test</td><td>62843</td><td>75452</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>tai_100_100_2</td><td>100 x 100</td><td>stress-test</td><td>62814</td><td>75046</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>tai_100_100_3</td><td>100 x 100</td><td>stress-test</td><td>61533</td><td>75020</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>tai_100_100_4</td><td>100 x 100</td><td>stress-test</td><td>64742</td><td>76552</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_3</td><td>100 x 100</td><td>stress-test</td><td>61533</td><td>74756</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_100_100_4</td><td>100 x 100</td><td>stress-test</td><td>64742</td><td>76284</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
 <tr><td>tai_100_100_5</td><td>100 x 100</td><td>stress-test</td><td>61766</td><td>75852</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>tai_100_100_6</td><td>100 x 100</td><td>stress-test</td><td>61360</td><td>75771</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>tai_100_100_7</td><td>100 x 100</td><td>stress-test</td><td>64040</td><td>76234</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>tai_100_100_8</td><td>100 x 100</td><td>stress-test</td><td>63224</td><td>76316</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
+<tr><td>tai_100_100_7</td><td>100 x 100</td><td>stress-test</td><td>64040</td><td>75572</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_100_100_8</td><td>100 x 100</td><td>stress-test</td><td>63224</td><td>75884</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
 <tr><td>tai_100_100_9</td><td>100 x 100</td><td>stress-test</td><td>62631</td><td>76755</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
 <tr><td>tai_100_100_10</td><td>100 x 100</td><td>stress-test</td><td>64866</td><td>75391</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub XZC2026</td></tr>
-<tr><td>tai_100_1000_1</td><td>100 x 1000</td><td>stress-test</td><td>522298</td><td>524268</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub AMFCV2026</td></tr>
+<tr><td>tai_100_1000_1</td><td>100 x 1000</td><td>stress-test</td><td>522298</td><td>524102</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
 <tr><td>tai_100_1000_2</td><td>100 x 1000</td><td>stress-test</td><td>530375</td><td>530375</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_3</td><td>100 x 1000</td><td>stress-test</td><td>530560</td><td>530560</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_4</td><td>100 x 1000</td><td>stress-test</td><td>527101</td><td>527101</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
-<tr><td>tai_100_1000_5</td><td>100 x 1000</td><td>stress-test</td><td>517728</td><td>523876</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
-<tr><td>tai_100_1000_6</td><td>100 x 1000</td><td>stress-test</td><td>522907</td><td>523503</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub AMFCV2026</td></tr>
-<tr><td>tai_100_1000_7</td><td>100 x 1000</td><td>stress-test</td><td>522537</td><td>525283</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub AMFCV2026</td></tr>
+<tr><td>tai_100_1000_5</td><td>100 x 1000</td><td>stress-test</td><td>517728</td><td>523695</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_100_1000_6</td><td>100 x 1000</td><td>stress-test</td><td>522907</td><td>523416</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_100_1000_7</td><td>100 x 1000</td><td>stress-test</td><td>522537</td><td>524619</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
 <tr><td>tai_100_1000_8</td><td>100 x 1000</td><td>stress-test</td><td>526428</td><td>526428</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
 <tr><td>tai_100_1000_9</td><td>100 x 1000</td><td>stress-test</td><td>528097</td><td>528097</td><td style="background-color:purple;color:white;font-weight:bold">closed</td><td>lb OptalCP | ub AMFCV2026</td></tr>
-<tr><td>tai_100_1000_10</td><td>100 x 1000</td><td>stress-test</td><td>521766</td><td>524358</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub AMFCV2026</td></tr>
-<tr><td>tai_1000_1000_1</td><td>1000 x 1000</td><td>stress-test</td><td>549392</td><td>786885</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
-<tr><td>tai_1000_1000_2</td><td>1000 x 1000</td><td>stress-test</td><td>549043</td><td>784314</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
-<tr><td>tai_1000_1000_3</td><td>1000 x 1000</td><td>stress-test</td><td>552580</td><td>784537</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
-<tr><td>tai_1000_1000_4</td><td>1000 x 1000</td><td>stress-test</td><td>547670</td><td>783016</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
-<tr><td>tai_1000_1000_5</td><td>1000 x 1000</td><td>stress-test</td><td>545193</td><td>785904</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
-<tr><td>tai_1000_1000_6</td><td>1000 x 1000</td><td>stress-test</td><td>547286</td><td>784319</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
-<tr><td>tai_1000_1000_7</td><td>1000 x 1000</td><td>stress-test</td><td>545877</td><td>783438</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
-<tr><td>tai_1000_1000_8</td><td>1000 x 1000</td><td>stress-test</td><td>549220</td><td>785257</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
-<tr><td>tai_1000_1000_9</td><td>1000 x 1000</td><td>stress-test</td><td>543559</td><td>784396</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub DOFP2026b</td></tr>
-<tr><td>tai_1000_1000_10</td><td>1000 x 1000</td><td>stress-test</td><td>549075</td><td>783257</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Hexaly2026 | ub DOFP2026b</td></tr>
+<tr><td>tai_100_1000_10</td><td>100 x 1000</td><td>stress-test</td><td>521766</td><td>524065</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_1</td><td>1000 x 1000</td><td>stress-test</td><td>549392</td><td>763533</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_2</td><td>1000 x 1000</td><td>stress-test</td><td>549043</td><td>762299</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_3</td><td>1000 x 1000</td><td>stress-test</td><td>552580</td><td>763849</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_4</td><td>1000 x 1000</td><td>stress-test</td><td>547670</td><td>762343</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_5</td><td>1000 x 1000</td><td>stress-test</td><td>545193</td><td>763184</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_6</td><td>1000 x 1000</td><td>stress-test</td><td>547286</td><td>762309</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_7</td><td>1000 x 1000</td><td>stress-test</td><td>545877</td><td>762367</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_8</td><td>1000 x 1000</td><td>stress-test</td><td>549220</td><td>763555</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_9</td><td>1000 x 1000</td><td>stress-test</td><td>543559</td><td>761937</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb OptalCP | ub OptalCP_warmstart</td></tr>
+<tr><td>tai_1000_1000_10</td><td>1000 x 1000</td><td>stress-test</td><td>549075</td><td>761671</td><td style="background-color:gray;color:white;font-weight:bold">open</td><td>lb Hexaly2026 | ub OptalCP_warmstart</td></tr>
 </table>
 </details>
 
 <br/>*AI assistant noticed the lower bound reported for `tai_1000_1000_10` by Hexaly2026 is exactly the Calier lower bound for `tai_1000_1000_1` and warns it may be a data manipulation mistake*
-
 
 ### Publications (best known solutions)
 The upper and lower bounds come from: 
 
 - NS2002 (1 bounds - ta30js) : **Eugeniusz Nowicki and Czesław Smutnicki** (2002). Some new tools to solve the job shop problem. Raport serii: Preprinty, 60.
 
-- GR2011 (5 bounds in swv, ta and dmu) : **José Fernando Gonçalves and Mauricio G. C. Resende** (2011). [An extended Akers graphical method with a biased random‐key genetic algorithm for job‐shop scheduling](https://doi.org/10.1111/itor.12044). International Transactions in Operational Research, 21(2), 215-246. AT&T Labs Research Technical Report, February 2011, rev. July 2013; journal version 2014
+- GR2011 (4 bounds in ta and dmu) : **José Fernando Gonçalves and Mauricio G. C. Resende** (2011). [An extended Akers graphical method with a biased random‐key genetic algorithm for job‐shop scheduling](https://doi.org/10.1111/itor.12044). International Transactions in Operational Research, 21(2), 215-246. AT&T Labs Research Technical Report, February 2011, rev. July 2013; journal version 2014
 
 - PLC2014 (6 bounds in ta and dmu) : **Bo Peng, Zhipeng Lü and T. C. E. Cheng** (2014). [A tabu search/path relinking algorithm to solve the job shop scheduling problem](https://arxiv.org/abs/1402.5613). Computers & Operations Research, 53, 154-164. arXiv:1402.5613, submitted 23 February 2014; journal version 2015
 
@@ -946,15 +945,15 @@ The upper and lower bounds come from:
 
 - Diaz2026 (2 bounds - dmu16 and dmu61) : **Hernan Diaz Rodriguez** (2026) [Issue report \#9](https://github.com/ScheduleOpt/benchmarks/issues/9) A memetic algorithm with path-relinking crossover between elite schedules, tabu search on the N7 neighbourhood (Zhang et al. tenure) with GTA-style guided tenure, and restarts; The initial population contains good solutions already.
 
-- AMFCV2026 (9 bounds in tai) : **André Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) Agent-written heuristics versus commercial solvers on unsolved job-shop benchmark instances arXiv:2611.17682; also reported in [issue \#19](https://github.com/ScheduleOpt/benchmarks/issues/19)
+- AMFCV2026 (5 bounds in tai) : **André Albrecht, Enzo Morosini Frazzon, Leandro C. Coelho and Bruno Vieira** (2026) Agent-written heuristics versus commercial solvers on unsolved job-shop benchmark instances arXiv:2611.17682; also reported in [issue \#19](https://github.com/ScheduleOpt/benchmarks/issues/19)
 
-- XZC2026 (21 bounds in ta, dmu, tai and dct) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents arXiv:2612.38480, submitted 23 December 2026; bounds first reported in [issue \#21](https://github.com/ScheduleOpt/benchmarks/issues/21) on 2026-11-26 and in a second issue report on 2026-12-12
+- XZC2026 (17 bounds in ta, dmu, tai and dct) : **Kuan Xu, Ni Zhang and Zhiguang Cao** (2026) SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents arXiv:2612.38480, submitted 23 December 2026; bounds first reported in [issue \#21](https://github.com/ScheduleOpt/benchmarks/issues/21) on 2026-11-26 and in a second issue report on 2026-12-12
 
 - EvolveOR (4 bounds in ta and dmu) : **EvolveOR** (2026) [EvolveOR](https://evolveor.github.io/) Bounds reported 2026-12-15
 
-- OptalCP_warmstart (7 bounds in dmu and tai) : **OptalCP** (2026) [Personal communication] The best-known upper-bounds were provided as starting solution to OptalCP, and ran for 10 minutes
+- OptalCP_warmstart (25 bounds in dmu and tai) : **OptalCP** (2026) [Personal communication] The best-known upper-bounds were provided as starting solution to OptalCP, and ran for 10 minutes
 
-- DOFP2026b (10 bounds in tai) : **Diego Olivier Fernandez Pons** (2026) [Personal communication] Study / test to improve OptalCP
+- DECVOR2026 (1 bounds - swv07) : **Mathew Goonewardena** (2026) [Personal communication](https://github.com/ScheduleOpt/benchmarks/issues/45)
 
 
 All other bounds were found by OptalCP except 4 bounds by CP-SAT and 1 by Hexaly. The cited papers may use an engine directly like [CPO2015] or as part of an algorithm like [CdGKGC2025].

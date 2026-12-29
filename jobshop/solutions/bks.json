@@ -3143,7 +3143,7 @@
     "type": "random",
     "status": "open",
     "lower_bound": 1541,
-    "upper_bound": 1594,
+    "upper_bound": 1592,
     "history": {
       "lb": [
         {
@@ -3172,6 +3172,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 1592,
+          "date": "2026-12-27",
+          "solver": "DECVOR2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 1594,
           "date": "2011-02-01",
@@ -14613,14 +14621,6 @@
           "certificate": "no"
         },
         {
-          "value": 77103,
-          "date": "2026-09-29",
-          "solver": "jsp_wts (tabu search, N7, time windows)",
-          "hardware": "Intel Xeon @ 2.80GHz (shared 4-core VM, 1 core per run)",
-          "time": null,
-          "certificate": "yes"
-        },
-        {
           "value": 77322,
           "date": "2026-03-15",
           "solver": "OptalCP",
@@ -14647,7 +14647,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 61533,
-    "upper_bound": 75020,
+    "upper_bound": 74756,
     "history": {
       "lb": [
         {
@@ -14660,6 +14660,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 74756,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 75020,
           "date": "2026-12-24",
@@ -14693,14 +14701,6 @@
           "certificate": "no"
         },
         {
-          "value": 76901,
-          "date": "2026-09-29",
-          "solver": "jsp_wts (tabu search, N7, time windows)",
-          "hardware": "Intel Xeon @ 2.80GHz (shared 4-core VM, 1 core per run)",
-          "time": null,
-          "certificate": "yes"
-        },
-        {
           "value": 76910,
           "date": "2026-03-15",
           "solver": "OptalCP",
@@ -14727,7 +14727,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 64742,
-    "upper_bound": 76552,
+    "upper_bound": 76284,
     "history": {
       "lb": [
         {
@@ -14740,6 +14740,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 76284,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 76552,
           "date": "2026-12-24",
@@ -14837,14 +14845,6 @@
           "certificate": "no"
         },
         {
-          "value": 77779,
-          "date": "2026-09-29",
-          "solver": "jsp_wts (tabu search, N7, time windows)",
-          "hardware": "Intel Xeon @ 2.80GHz (shared 4-core VM, 1 core per run)",
-          "time": null,
-          "certificate": "yes"
-        },
-        {
           "value": 78023,
           "date": "2026-03-15",
           "solver": "OptalCP",
@@ -14917,14 +14917,6 @@
           "certificate": "no"
         },
         {
-          "value": 77610,
-          "date": "2026-09-29",
-          "solver": "jsp_wts (tabu search, N7, time windows)",
-          "hardware": "Intel Xeon @ 2.80GHz (shared 4-core VM, 1 core per run)",
-          "time": null,
-          "certificate": "yes"
-        },
-        {
           "value": 77895,
           "date": "2026-03-15",
           "solver": "OptalCP",
@@ -14951,7 +14943,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 64040,
-    "upper_bound": 76234,
+    "upper_bound": 75572,
     "history": {
       "lb": [
         {
@@ -14964,6 +14956,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 75572,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 76234,
           "date": "2026-12-24",
@@ -15015,7 +15015,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 63224,
-    "upper_bound": 76316,
+    "upper_bound": 75884,
     "history": {
       "lb": [
         {
@@ -15028,6 +15028,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 75884,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 76316,
           "date": "2026-12-24",
@@ -15059,14 +15067,6 @@
           "hardware": "Intel 11th Gen Core i7-1185G7",
           "time": null,
           "certificate": "no"
-        },
-        {
-          "value": 77874,
-          "date": "2026-09-29",
-          "solver": "jsp_wts (tabu search, N7, time windows)",
-          "hardware": "Intel Xeon @ 2.80GHz (shared 4-core VM, 1 core per run)",
-          "time": null,
-          "certificate": "yes"
         },
         {
           "value": 78031,
@@ -15141,14 +15141,6 @@
           "certificate": "no"
         },
         {
-          "value": 79113,
-          "date": "2026-09-29",
-          "solver": "jsp_wts (tabu search, N7, time windows)",
-          "hardware": "Intel Xeon @ 2.80GHz (shared 4-core VM, 1 core per run)",
-          "time": null,
-          "certificate": "yes"
-        },
-        {
           "value": 79419,
           "date": "2026-03-15",
           "solver": "OptalCP",
@@ -15221,14 +15213,6 @@
           "certificate": "no"
         },
         {
-          "value": 77677,
-          "date": "2026-09-29",
-          "solver": "jsp_wts (tabu search, N7, time windows)",
-          "hardware": "Intel Xeon @ 2.80GHz (shared 4-core VM, 1 core per run)",
-          "time": null,
-          "certificate": "yes"
-        },
-        {
           "value": 77837,
           "date": "2026-03-15",
           "solver": "OptalCP",
@@ -15255,7 +15239,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522298,
-    "upper_bound": 524268,
+    "upper_bound": 524102,
     "history": {
       "lb": [
         {
@@ -15268,6 +15252,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 524102,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 524268,
           "date": "2026-11-15",
@@ -15447,7 +15439,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 517728,
-    "upper_bound": 523876,
+    "upper_bound": 523695,
     "history": {
       "lb": [
         {
@@ -15460,6 +15452,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 523695,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 523876,
           "date": "2026-11-15",
@@ -15495,7 +15495,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522907,
-    "upper_bound": 523503,
+    "upper_bound": 523416,
     "history": {
       "lb": [
         {
@@ -15508,6 +15508,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 523416,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 523503,
           "date": "2026-11-15",
@@ -15543,7 +15551,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522537,
-    "upper_bound": 525283,
+    "upper_bound": 524619,
     "history": {
       "lb": [
         {
@@ -15556,6 +15564,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 524619,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 525283,
           "date": "2026-11-15",
@@ -15687,7 +15703,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 521766,
-    "upper_bound": 524358,
+    "upper_bound": 524065,
     "history": {
       "lb": [
         {
@@ -15700,6 +15716,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 524065,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 524358,
           "date": "2026-11-15",
@@ -16615,7 +16639,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549392,
-    "upper_bound": 786885,
+    "upper_bound": 763533,
     "history": {
       "lb": [
         {
@@ -16629,28 +16653,12 @@
       ],
       "ub": [
         {
-          "value": 786885,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 796563,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 763533,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 796571,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 796759,
@@ -16703,7 +16711,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549043,
-    "upper_bound": 784314,
+    "upper_bound": 762299,
     "history": {
       "lb": [
         {
@@ -16717,28 +16725,12 @@
       ],
       "ub": [
         {
-          "value": 784314,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 797220,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 762299,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 797228,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 797337,
@@ -16783,7 +16775,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 552580,
-    "upper_bound": 784537,
+    "upper_bound": 763849,
     "history": {
       "lb": [
         {
@@ -16797,28 +16789,12 @@
       ],
       "ub": [
         {
-          "value": 784537,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 797789,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 763849,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 797806,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 798050,
@@ -16871,7 +16847,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547670,
-    "upper_bound": 783016,
+    "upper_bound": 762343,
     "history": {
       "lb": [
         {
@@ -16885,28 +16861,12 @@
       ],
       "ub": [
         {
-          "value": 783016,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 795447,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 762343,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 795451,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 795789,
@@ -16951,7 +16911,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545193,
-    "upper_bound": 785904,
+    "upper_bound": 763184,
     "history": {
       "lb": [
         {
@@ -16965,28 +16925,12 @@
       ],
       "ub": [
         {
-          "value": 785904,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 798084,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 763184,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 798095,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 798296,
@@ -17031,7 +16975,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 547286,
-    "upper_bound": 784319,
+    "upper_bound": 762309,
     "history": {
       "lb": [
         {
@@ -17045,28 +16989,12 @@
       ],
       "ub": [
         {
-          "value": 784319,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 795425,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 762309,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 795431,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 795615,
@@ -17111,7 +17039,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 545877,
-    "upper_bound": 783438,
+    "upper_bound": 762367,
     "history": {
       "lb": [
         {
@@ -17125,28 +17053,12 @@
       ],
       "ub": [
         {
-          "value": 783438,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 796359,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 762367,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 796370,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 796445,
@@ -17191,7 +17103,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549220,
-    "upper_bound": 785257,
+    "upper_bound": 763555,
     "history": {
       "lb": [
         {
@@ -17205,28 +17117,12 @@
       ],
       "ub": [
         {
-          "value": 785257,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 797674,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 763555,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 797689,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 797763,
@@ -17271,7 +17167,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 543559,
-    "upper_bound": 784396,
+    "upper_bound": 761937,
     "history": {
       "lb": [
         {
@@ -17285,28 +17181,12 @@
       ],
       "ub": [
         {
-          "value": 784396,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 796371,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 761937,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 796387,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 796605,
@@ -17351,7 +17231,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 549075,
-    "upper_bound": 783257,
+    "upper_bound": 761671,
     "history": {
       "lb": [
         {
@@ -17365,28 +17245,12 @@
       ],
       "ub": [
         {
-          "value": 783257,
-          "date": "2026-12-27",
-          "solver": "DOFP2026b",
-          "hardware": "Intel Xeon 2.10 GHz 2-cores",
-          "time": 60,
-          "certificate": "yes"
-        },
-        {
-          "value": 795054,
-          "date": "2026-12-23",
-          "solver": "ARBC2026",
+          "value": 761671,
+          "date": "2026-12-29",
+          "solver": "OptalCP_warmstart",
           "hardware": null,
           "time": null,
           "certificate": "yes"
-        },
-        {
-          "value": 795062,
-          "date": "2026-12-21",
-          "solver": "Jang2026",
-          "hardware": "AMD Ryzen Threadripper PRO 3975WX",
-          "time": 10,
-          "certificate": "no"
         },
         {
           "value": 795154,
