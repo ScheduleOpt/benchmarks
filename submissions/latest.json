@@ -1,5 +1,95 @@
 [
   {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_1",
+    "upper_bound": 774222,
+    "previous_upper_bound": 786885,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_2",
+    "upper_bound": 772444,
+    "previous_upper_bound": 784314,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_3",
+    "upper_bound": 773393,
+    "previous_upper_bound": 784537,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_4",
+    "upper_bound": 771885,
+    "previous_upper_bound": 783016,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_5",
+    "upper_bound": 773476,
+    "previous_upper_bound": 785904,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_6",
+    "upper_bound": 772334,
+    "previous_upper_bound": 784319,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_7",
+    "upper_bound": 772073,
+    "previous_upper_bound": 783438,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_8",
+    "upper_bound": 773118,
+    "previous_upper_bound": 785257,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_9",
+    "upper_bound": 771745,
+    "previous_upper_bound": 784396,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
+    "issue": 50,
+    "library": "jobshop",
+    "instance": "tai_1000_1000_10",
+    "upper_bound": 771622,
+    "previous_upper_bound": 783257,
+    "code": "OMNIGRAM2026",
+    "validated": "2026-12-29T06:22:33Z"
+  },
+  {
     "issue": 46,
     "library": "jobshop",
     "instance": "tai_100_100_7",
