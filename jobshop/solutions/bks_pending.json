@@ -15271,7 +15271,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522298,
-    "upper_bound": 524060,
+    "upper_bound": 524102,
     "history": {
       "lb": [
         {
@@ -15284,14 +15284,6 @@
         }
       ],
       "ub": [
-        {
-          "value": 524060,
-          "date": "2026-12-30",
-          "solver": "ARBC2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "yes"
-        },
         {
           "value": 524102,
           "date": "2026-12-29",
@@ -15535,7 +15527,7 @@
     "type": "stress-test",
     "status": "open",
     "lower_bound": 522907,
-    "upper_bound": 523404,
+    "upper_bound": 523416,
     "history": {
       "lb": [
         {
@@ -15548,14 +15540,6 @@
         }
       ],
       "ub": [
-        {
-          "value": 523404,
-          "date": "2026-12-30",
-          "solver": "ARBC2026",
-          "hardware": null,
-          "time": null,
-          "certificate": "yes"
-        },
         {
           "value": 523416,
           "date": "2026-12-29",
