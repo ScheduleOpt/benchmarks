@@ -1,5 +1,23 @@
 [
   {
+    "issue": 55,
+    "library": "jobshop",
+    "instance": "tai_100_1000_1",
+    "upper_bound": 524060,
+    "previous_upper_bound": 524102,
+    "code": "ARBC2026",
+    "validated": "2026-12-30T14:14:48Z"
+  },
+  {
+    "issue": 55,
+    "library": "jobshop",
+    "instance": "tai_100_1000_6",
+    "upper_bound": 523404,
+    "previous_upper_bound": 523416,
+    "code": "ARBC2026",
+    "validated": "2026-12-30T14:14:48Z"
+  },
+  {
     "issue": 53,
     "library": "jobshop",
     "instance": "tai_100_100_1",
