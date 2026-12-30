@@ -1,5 +1,41 @@
 [
   {
+    "issue": 53,
+    "library": "jobshop",
+    "instance": "tai_100_100_1",
+    "upper_bound": 75368,
+    "previous_upper_bound": 75452,
+    "code": "DOFP2026",
+    "validated": "2026-12-30T12:24:10Z"
+  },
+  {
+    "issue": 53,
+    "library": "jobshop",
+    "instance": "tai_100_100_3",
+    "upper_bound": 74524,
+    "previous_upper_bound": 74756,
+    "code": "DOFP2026",
+    "validated": "2026-12-30T12:24:10Z"
+  },
+  {
+    "issue": 53,
+    "library": "jobshop",
+    "instance": "tai_100_100_5",
+    "upper_bound": 75546,
+    "previous_upper_bound": 75852,
+    "code": "DOFP2026",
+    "validated": "2026-12-30T12:24:10Z"
+  },
+  {
+    "issue": 53,
+    "library": "jobshop",
+    "instance": "tai_100_100_9",
+    "upper_bound": 76326,
+    "previous_upper_bound": 76755,
+    "code": "DOFP2026",
+    "validated": "2026-12-30T12:24:10Z"
+  },
+  {
     "issue": 54,
     "library": "jobshop",
     "instance": "tai_100_1000_1",
@@ -43,15 +79,6 @@
     "previous_upper_bound": 524358,
     "code": "DOFP2026",
     "validated": "2026-12-29T16:13:24Z"
-  },
-  {
-    "issue": 53,
-    "library": "jobshop",
-    "instance": "tai_100_100_3",
-    "upper_bound": 74756,
-    "previous_upper_bound": 75020,
-    "code": "DOFP2026",
-    "validated": "2026-12-29T16:12:10Z"
   },
   {
     "issue": 53,
