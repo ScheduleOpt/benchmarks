@@ -20136,7 +20136,7 @@
     "type": "flexible assembly jobshop",
     "status": "closed",
     "lower_bound": 959,
-    "upper_bound": 757,
+    "upper_bound": 753,
     "history": {
       "lb": [
         {
@@ -20149,6 +20149,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 753,
+          "date": "2026-12-30",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 757,
           "date": "2026-12-29",
@@ -20177,7 +20185,7 @@
     "type": "flexible assembly jobshop",
     "status": "closed",
     "lower_bound": 896,
-    "upper_bound": 669,
+    "upper_bound": 658,
     "history": {
       "lb": [
         {
@@ -20190,6 +20198,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 658,
+          "date": "2026-12-30",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 669,
           "date": "2026-12-29",
@@ -20258,7 +20274,7 @@
     "type": "flexible assembly jobshop",
     "status": "closed",
     "lower_bound": 648,
-    "upper_bound": 539,
+    "upper_bound": 531,
     "history": {
       "lb": [
         {
@@ -20271,6 +20287,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 531,
+          "date": "2026-12-30",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 539,
           "date": "2026-12-29",
@@ -20386,7 +20410,7 @@
     "type": "flexible assembly jobshop",
     "status": "closed",
     "lower_bound": 981,
-    "upper_bound": 771,
+    "upper_bound": 764,
     "history": {
       "lb": [
         {
@@ -20399,6 +20423,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 764,
+          "date": "2026-12-30",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 771,
           "date": "2026-12-29",
