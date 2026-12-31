@@ -1,5 +1,32 @@
 [
   {
+    "issue": 59,
+    "library": "flexible-jobshop",
+    "instance": "dafjs12",
+    "upper_bound": 588,
+    "previous_upper_bound": 727,
+    "code": "RADARAI2026",
+    "validated": "2026-12-31T05:18:31Z"
+  },
+  {
+    "issue": 59,
+    "library": "flexible-jobshop",
+    "instance": "dafjs15",
+    "upper_bound": 625,
+    "previous_upper_bound": 788,
+    "code": "RADARAI2026",
+    "validated": "2026-12-31T05:18:31Z"
+  },
+  {
+    "issue": 59,
+    "library": "flexible-jobshop",
+    "instance": "dafjs23",
+    "upper_bound": 460,
+    "previous_upper_bound": 548,
+    "code": "RADARAI2026",
+    "validated": "2026-12-31T05:18:31Z"
+  },
+  {
     "issue": 58,
     "library": "jobshop",
     "instance": "tai_100_100_1",

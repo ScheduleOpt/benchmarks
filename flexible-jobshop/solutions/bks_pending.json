@@ -19807,7 +19807,7 @@
     "type": "flexible assembly jobshop",
     "status": "closed",
     "lower_bound": 720,
-    "upper_bound": 589,
+    "upper_bound": 588,
     "history": {
       "lb": [
         {
@@ -19820,6 +19820,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 588,
+          "date": "2026-12-31",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 589,
           "date": "2026-12-29",
@@ -19919,7 +19927,7 @@
     "type": "flexible assembly jobshop",
     "status": "closed",
     "lower_bound": 796,
-    "upper_bound": 632,
+    "upper_bound": 625,
     "history": {
       "lb": [
         {
@@ -19932,6 +19940,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 625,
+          "date": "2026-12-31",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 632,
           "date": "2026-12-29",
@@ -20234,7 +20250,7 @@
     "type": "flexible assembly jobshop",
     "status": "closed",
     "lower_bound": 537,
-    "upper_bound": 463,
+    "upper_bound": 460,
     "history": {
       "lb": [
         {
@@ -20247,6 +20263,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 460,
+          "date": "2026-12-31",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 463,
           "date": "2026-12-29",
