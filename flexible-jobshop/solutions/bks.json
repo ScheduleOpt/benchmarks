@@ -18741,15 +18741,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 773,
-    "upper_bound": 1130,
+    "upper_bound": 773,
     "history": {
       "lb": [
         {
           "value": 773,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18757,9 +18757,9 @@
       ],
       "ub": [
         {
-          "value": 1130,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 773,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18773,15 +18773,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 825,
-    "upper_bound": 1133,
+    "upper_bound": 825,
     "history": {
       "lb": [
         {
           "value": 825,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18789,9 +18789,9 @@
       ],
       "ub": [
         {
-          "value": 1133,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 825,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18805,15 +18805,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 347,
-    "upper_bound": 575,
+    "upper_bound": 347,
     "history": {
       "lb": [
         {
           "value": 347,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18821,9 +18821,9 @@
       ],
       "ub": [
         {
-          "value": 575,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 347,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18837,15 +18837,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 390,
-    "upper_bound": 576,
+    "upper_bound": 390,
     "history": {
       "lb": [
         {
           "value": 390,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18853,9 +18853,9 @@
       ],
       "ub": [
         {
-          "value": 576,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 390,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18869,15 +18869,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 445,
-    "upper_bound": 608,
+    "upper_bound": 445,
     "history": {
       "lb": [
         {
           "value": 445,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18885,9 +18885,9 @@
       ],
       "ub": [
         {
-          "value": 608,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 445,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18901,15 +18901,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 446,
-    "upper_bound": 633,
+    "upper_bound": 446,
     "history": {
       "lb": [
         {
           "value": 446,
-          "date": "2014-01-01",
-          "solver": "Cplex",
+          "date": "2015-01-01",
+          "solver": "BFR2015",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18917,7 +18917,7 @@
       ],
       "ub": [
         {
-          "value": 633,
+          "value": 446,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -18933,15 +18933,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 444,
-    "upper_bound": 628,
+    "upper_bound": 444,
     "history": {
       "lb": [
         {
           "value": 444,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18949,9 +18949,9 @@
       ],
       "ub": [
         {
-          "value": 628,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 444,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18965,15 +18965,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 353,
-    "upper_bound": 485,
+    "upper_bound": 353,
     "history": {
       "lb": [
         {
           "value": 353,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18981,9 +18981,9 @@
       ],
       "ub": [
         {
-          "value": 485,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 353,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -18997,15 +18997,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 242,
-    "upper_bound": 402,
+    "upper_bound": 242,
     "history": {
       "lb": [
         {
           "value": 242,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19013,9 +19013,9 @@
       ],
       "ub": [
         {
-          "value": 402,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 242,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19029,15 +19029,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 399,
-    "upper_bound": 513,
+    "upper_bound": 399,
     "history": {
       "lb": [
         {
           "value": 399,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19045,9 +19045,9 @@
       ],
       "ub": [
         {
-          "value": 513,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 399,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19061,15 +19061,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 526,
-    "upper_bound": 745,
+    "upper_bound": 526,
     "history": {
       "lb": [
         {
           "value": 526,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19077,9 +19077,9 @@
       ],
       "ub": [
         {
-          "value": 745,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 526,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19093,15 +19093,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 512,
-    "upper_bound": 744,
+    "upper_bound": 512,
     "history": {
       "lb": [
         {
           "value": 512,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19109,9 +19109,9 @@
       ],
       "ub": [
         {
-          "value": 744,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 512,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19125,15 +19125,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 405,
-    "upper_bound": 553,
+    "upper_bound": 405,
     "history": {
       "lb": [
         {
           "value": 405,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19141,9 +19141,9 @@
       ],
       "ub": [
         {
-          "value": 553,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 405,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19157,15 +19157,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
+    "status": "closed",
     "lower_bound": 1317,
-    "upper_bound": 1555,
+    "upper_bound": 1317,
     "history": {
       "lb": [
         {
           "value": 1317,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19173,9 +19173,9 @@
       ],
       "ub": [
         {
-          "value": 1555,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 1317,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19189,15 +19189,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 1244,
-    "upper_bound": 1690,
+    "status": "closed",
+    "lower_bound": 1239,
+    "upper_bound": 1239,
     "history": {
       "lb": [
         {
-          "value": 1244,
+          "value": 1239,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19205,9 +19205,17 @@
       ],
       "ub": [
         {
-          "value": 1690,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 1239,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 1244,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19221,15 +19229,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 1231,
-    "upper_bound": 1769,
+    "status": "closed",
+    "lower_bound": 1222,
+    "upper_bound": 1222,
     "history": {
       "lb": [
         {
-          "value": 1231,
-          "date": "2014-01-01",
-          "solver": "Cplex",
+          "value": 1222,
+          "date": "2015-01-01",
+          "solver": "BFR2015",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19237,7 +19245,15 @@
       ],
       "ub": [
         {
-          "value": 1769,
+          "value": 1222,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 1231,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19253,15 +19269,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 1290,
-    "upper_bound": 1734,
+    "status": "closed",
+    "lower_bound": 1133,
+    "upper_bound": 1133,
     "history": {
       "lb": [
         {
-          "value": 1290,
+          "value": 1133,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19269,7 +19285,15 @@
       ],
       "ub": [
         {
-          "value": 1734,
+          "value": 1133,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 1290,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19285,15 +19309,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 1499,
-    "upper_bound": 1735,
+    "status": "closed",
+    "lower_bound": 1220,
+    "upper_bound": 1220,
     "history": {
       "lb": [
         {
-          "value": 1499,
+          "value": 1220,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19301,7 +19325,15 @@
       ],
       "ub": [
         {
-          "value": 1735,
+          "value": 1220,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 1499,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19317,15 +19349,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 1333,
-    "upper_bound": 1604,
+    "status": "closed",
+    "lower_bound": 926,
+    "upper_bound": 926,
     "history": {
       "lb": [
         {
-          "value": 1333,
+          "value": 926,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19333,7 +19365,15 @@
       ],
       "ub": [
         {
-          "value": 1604,
+          "value": 926,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 1333,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19349,15 +19389,15 @@
     "family": "yfjs",
     "family_long": "Birgin et al. 2014",
     "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 1279,
-    "upper_bound": 1700,
+    "status": "closed",
+    "lower_bound": 968,
+    "upper_bound": 968,
     "history": {
       "lb": [
         {
-          "value": 1279,
+          "value": 968,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19365,7 +19405,15 @@
       ],
       "ub": [
         {
-          "value": 1700,
+          "value": 968,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 1279,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19379,17 +19427,17 @@
     "instance": "dafjs01",
     "size": "4 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
     "lower_bound": 257,
-    "upper_bound": 321,
+    "upper_bound": 257,
     "history": {
       "lb": [
         {
           "value": 257,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19397,9 +19445,9 @@
       ],
       "ub": [
         {
-          "value": 321,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 257,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19411,17 +19459,17 @@
     "instance": "dafjs02",
     "size": "4 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
     "lower_bound": 289,
-    "upper_bound": 350,
+    "upper_bound": 289,
     "history": {
       "lb": [
         {
           "value": 289,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19429,9 +19477,9 @@
       ],
       "ub": [
         {
-          "value": 350,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 289,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19443,17 +19491,17 @@
     "instance": "dafjs03",
     "size": "4 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
     "lower_bound": 576,
-    "upper_bound": 631,
+    "upper_bound": 576,
     "history": {
       "lb": [
         {
           "value": 576,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19461,9 +19509,9 @@
       ],
       "ub": [
         {
-          "value": 631,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 576,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19475,17 +19523,17 @@
     "instance": "dafjs04",
     "size": "4 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
     "lower_bound": 606,
-    "upper_bound": 607,
+    "upper_bound": 606,
     "history": {
       "lb": [
         {
           "value": 606,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19493,9 +19541,9 @@
       ],
       "ub": [
         {
-          "value": 607,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 606,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19507,17 +19555,25 @@
     "instance": "dafjs05",
     "size": "6 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 394,
-    "upper_bound": 505,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 384,
+    "upper_bound": 384,
     "history": {
       "lb": [
         {
-          "value": 394,
-          "date": "2014-01-01",
-          "solver": "Cplex",
+          "value": 384,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 381,
+          "date": "2015-01-01",
+          "solver": "BFR2015",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19525,7 +19581,15 @@
       ],
       "ub": [
         {
-          "value": 505,
+          "value": 384,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 394,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19539,17 +19603,25 @@
     "instance": "dafjs06",
     "size": "6 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 410,
-    "upper_bound": 497,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 404,
+    "upper_bound": 404,
     "history": {
       "lb": [
         {
-          "value": 410,
+          "value": 404,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 326,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19557,7 +19629,15 @@
       ],
       "ub": [
         {
-          "value": 497,
+          "value": 404,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 410,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19571,17 +19651,25 @@
     "instance": "dafjs07",
     "size": "6 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 547,
-    "upper_bound": 632,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 505,
+    "upper_bound": 505,
     "history": {
       "lb": [
         {
-          "value": 547,
-          "date": "2014-01-01",
-          "solver": "Cplex",
+          "value": 505,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 499,
+          "date": "2015-01-01",
+          "solver": "BFR2015",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19589,7 +19677,15 @@
       ],
       "ub": [
         {
-          "value": 632,
+          "value": 505,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 547,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19603,17 +19699,17 @@
     "instance": "dafjs08",
     "size": "6 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 631,
-    "upper_bound": 706,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 628,
+    "upper_bound": 628,
     "history": {
       "lb": [
         {
-          "value": 631,
+          "value": 628,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19621,9 +19717,17 @@
       ],
       "ub": [
         {
-          "value": 706,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 628,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 631,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19635,17 +19739,33 @@
     "instance": "dafjs09",
     "size": "8 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 471,
-    "upper_bound": 533,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 459,
+    "upper_bound": 459,
     "history": {
       "lb": [
         {
-          "value": 471,
-          "date": "2014-01-01",
-          "solver": "Cplex",
+          "value": 459,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 324,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 317,
+          "date": "2015-01-01",
+          "solver": "BFR2015",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19653,7 +19773,23 @@
       ],
       "ub": [
         {
-          "value": 533,
+          "value": 459,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 460,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 471,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19667,17 +19803,33 @@
     "instance": "dafjs10",
     "size": "8 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 538,
-    "upper_bound": 621,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 516,
+    "upper_bound": 516,
     "history": {
       "lb": [
         {
-          "value": 538,
+          "value": 516,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 337,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 336,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19685,7 +19837,15 @@
       ],
       "ub": [
         {
-          "value": 621,
+          "value": 516,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 538,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19699,17 +19859,17 @@
     "instance": "dafjs11",
     "size": "8 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 701,
-    "upper_bound": 767,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 658,
+    "upper_bound": 658,
     "history": {
       "lb": [
         {
-          "value": 701,
+          "value": 658,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19717,7 +19877,15 @@
       ],
       "ub": [
         {
-          "value": 767,
+          "value": 658,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 701,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19731,17 +19899,25 @@
     "instance": "dafjs12",
     "size": "8 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 720,
-    "upper_bound": 727,
+    "lower_bound": 556,
+    "upper_bound": 588,
     "history": {
       "lb": [
         {
-          "value": 720,
+          "value": 556,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 530,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19749,9 +19925,17 @@
       ],
       "ub": [
         {
-          "value": 727,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 588,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 720,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19763,17 +19947,33 @@
     "instance": "dafjs13",
     "size": "10 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 683,
-    "upper_bound": 768,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 632,
+    "upper_bound": 632,
     "history": {
       "lb": [
         {
-          "value": 683,
+          "value": 632,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 306,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 304,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19781,7 +19981,31 @@
       ],
       "ub": [
         {
-          "value": 768,
+          "value": 632,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 633,
+          "date": "2023-12-01",
+          "solver": "Yuraszeck2023",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 634,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 683,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19795,17 +20019,33 @@
     "instance": "dafjs14",
     "size": "10 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 775,
-    "upper_bound": 888,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 708,
+    "upper_bound": 708,
     "history": {
       "lb": [
         {
-          "value": 775,
+          "value": 708,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 367,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 359,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19813,7 +20053,15 @@
       ],
       "ub": [
         {
-          "value": 888,
+          "value": 708,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 775,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19827,17 +20075,25 @@
     "instance": "dafjs15",
     "size": "10 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 796,
-    "upper_bound": 788,
+    "lower_bound": 608,
+    "upper_bound": 626,
     "history": {
       "lb": [
         {
-          "value": 796,
+          "value": 608,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 512,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19845,32 +20101,47 @@
       ],
       "ub": [
         {
-          "value": 788,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 626,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
           "hardware": null,
           "time": null,
           "certificate": "no"
+        },
+        {
+          "value": 796,
+          "date": "2015-01-01",
+          "solver": "BFR2015",
+          "hardware": null,
+          "time": 36000,
+          "certificate": "no"
         }
       ]
-    },
-    "note": "inconsistent lb and ub, under investigation"
+    }
   },
   {
     "instance": "dafjs16",
     "size": "10 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 798,
-    "upper_bound": 808,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 641,
+    "upper_bound": 641,
     "history": {
       "lb": [
         {
-          "value": 798,
+          "value": 641,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 640,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19878,11 +20149,27 @@
       ],
       "ub": [
         {
-          "value": 808,
+          "value": 641,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 642,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 798,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
-          "time": null,
+          "time": 36000,
           "certificate": "no"
         }
       ]
@@ -19892,17 +20179,33 @@
     "instance": "dafjs17",
     "size": "12 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 902,
-    "upper_bound": 935,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 770,
+    "upper_bound": 770,
     "history": {
       "lb": [
         {
-          "value": 902,
+          "value": 770,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 309,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 300,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19910,7 +20213,23 @@
       ],
       "ub": [
         {
-          "value": 935,
+          "value": 770,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 771,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 902,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19924,17 +20243,33 @@
     "instance": "dafjs18",
     "size": "12 x 5",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 878,
-    "upper_bound": 939,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 764,
+    "upper_bound": 764,
     "history": {
       "lb": [
         {
-          "value": 878,
+          "value": 764,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 328,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 322,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19942,11 +20277,27 @@
       ],
       "ub": [
         {
-          "value": 939,
+          "value": 764,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 766,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 878,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
-          "time": null,
+          "time": 36000,
           "certificate": "no"
         }
       ]
@@ -19956,17 +20307,17 @@
     "instance": "dafjs19",
     "size": "8 x 7",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 585,
-    "upper_bound": 598,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 512,
+    "upper_bound": 512,
     "history": {
       "lb": [
         {
-          "value": 585,
+          "value": 512,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -19974,7 +20325,15 @@
       ],
       "ub": [
         {
-          "value": 598,
+          "value": 512,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 585,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -19988,17 +20347,25 @@
     "instance": "dafjs20",
     "size": "10 x 7",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 810,
-    "upper_bound": 854,
+    "lower_bound": 656,
+    "upper_bound": 659,
     "history": {
       "lb": [
         {
-          "value": 810,
+          "value": 656,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 434,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20006,7 +20373,23 @@
       ],
       "ub": [
         {
-          "value": 854,
+          "value": 659,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 660,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 810,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -20020,17 +20403,25 @@
     "instance": "dafjs21",
     "size": "12 x 7",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 959,
-    "upper_bound": 937,
+    "lower_bound": 751,
+    "upper_bound": 752,
     "history": {
       "lb": [
         {
-          "value": 959,
+          "value": 751,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 504,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20038,7 +20429,23 @@
       ],
       "ub": [
         {
-          "value": 937,
+          "value": 752,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 755,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 959,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -20046,24 +20453,31 @@
           "certificate": "no"
         }
       ]
-    },
-    "note": "inconsistent lb and ub, under investigation"
+    }
   },
   {
     "instance": "dafjs22",
     "size": "12 x 7",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 896,
-    "upper_bound": 826,
+    "lower_bound": 652,
+    "upper_bound": 658,
     "history": {
       "lb": [
         {
-          "value": 896,
+          "value": 652,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 464,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20071,7 +20485,23 @@
       ],
       "ub": [
         {
-          "value": 826,
+          "value": 658,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 659,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 896,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -20079,24 +20509,23 @@
           "certificate": "no"
         }
       ]
-    },
-    "note": "inconsistent lb and ub, under investigation"
+    }
   },
   {
     "instance": "dafjs23",
     "size": "8 x 9",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 537,
-    "upper_bound": 548,
+    "lower_bound": 450,
+    "upper_bound": 460,
     "history": {
       "lb": [
         {
-          "value": 537,
+          "value": 450,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20104,7 +20533,23 @@
       ],
       "ub": [
         {
-          "value": 548,
+          "value": 460,
+          "date": "2023-12-01",
+          "solver": "Yuraszeck2023",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 461,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 537,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -20118,17 +20563,25 @@
     "instance": "dafjs24",
     "size": "8 x 9",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 648,
-    "upper_bound": 687,
+    "lower_bound": 497,
+    "upper_bound": 531,
     "history": {
       "lb": [
         {
-          "value": 648,
+          "value": 497,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 476,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20136,7 +20589,23 @@
       ],
       "ub": [
         {
-          "value": 687,
+          "value": 531,
+          "date": "2026-12-30",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 533,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 648,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -20150,17 +20619,25 @@
     "instance": "dafjs25",
     "size": "10 x 9",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 879,
-    "upper_bound": 885,
+    "lower_bound": 669,
+    "upper_bound": 688,
     "history": {
       "lb": [
         {
-          "value": 879,
+          "value": 669,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 584,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20168,7 +20645,23 @@
       ],
       "ub": [
         {
-          "value": 885,
+          "value": 688,
+          "date": "2026-12-30",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 689,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 879,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -20182,17 +20675,25 @@
     "instance": "dafjs26",
     "size": "10 x 9",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 898,
-    "upper_bound": 915,
+    "lower_bound": 667,
+    "upper_bound": 680,
     "history": {
       "lb": [
         {
-          "value": 898,
+          "value": 667,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 565,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20200,7 +20701,23 @@
       ],
       "ub": [
         {
-          "value": 915,
+          "value": 680,
+          "date": "2026-12-30",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 681,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 898,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -20214,17 +20731,25 @@
     "instance": "dafjs27",
     "size": "12 x 9",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 981,
-    "upper_bound": 982,
+    "lower_bound": 758,
+    "upper_bound": 763,
     "history": {
       "lb": [
         {
-          "value": 981,
+          "value": 758,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 503,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20232,9 +20757,25 @@
       ],
       "ub": [
         {
-          "value": 982,
-          "date": "2015-01-01",
-          "solver": "BFR2015",
+          "value": 763,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 768,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 981,
+          "date": "2014-01-01",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20246,17 +20787,17 @@
     "instance": "dafjs28",
     "size": "8 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
-    "status": "open",
-    "lower_bound": 572,
-    "upper_bound": 633,
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
+    "status": "closed",
+    "lower_bound": 535,
+    "upper_bound": 535,
     "history": {
       "lb": [
         {
-          "value": 572,
+          "value": 535,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20264,11 +20805,19 @@
       ],
       "ub": [
         {
-          "value": 633,
+          "value": 535,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 572,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
-          "time": null,
+          "time": 36000,
           "certificate": "no"
         }
       ]
@@ -20278,17 +20827,17 @@
     "instance": "dafjs29",
     "size": "8 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 710,
-    "upper_bound": 800,
+    "lower_bound": 609,
+    "upper_bound": 618,
     "history": {
       "lb": [
         {
-          "value": 710,
+          "value": 609,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20296,7 +20845,15 @@
       ],
       "ub": [
         {
-          "value": 800,
+          "value": 618,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 710,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
@@ -20310,17 +20867,25 @@
     "instance": "dafjs30",
     "size": "10 x 10",
     "family": "dafjs",
-    "family_long": "Birgin et al. 2014",
-    "type": "flexible assembly jobshop",
+    "family_long": "Birgin 2014",
+    "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
-    "lower_bound": 615,
-    "upper_bound": 640,
+    "lower_bound": 491,
+    "upper_bound": 518,
     "history": {
       "lb": [
         {
-          "value": 615,
+          "value": 491,
+          "date": "2025-04-01",
+          "solver": "Xiong2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 467,
           "date": "2014-01-01",
-          "solver": "Cplex",
+          "solver": "BFFMOR2014",
           "hardware": null,
           "time": null,
           "certificate": "no"
@@ -20328,7 +20893,23 @@
       ],
       "ub": [
         {
-          "value": 640,
+          "value": 518,
+          "date": "2026-12-30",
+          "solver": "RADARAI2026",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
+        {
+          "value": 519,
+          "date": "2021-01-01",
+          "solver": "Kasapidis2021",
+          "hardware": null,
+          "time": null,
+          "certificate": "no"
+        },
+        {
+          "value": 615,
           "date": "2015-01-01",
           "solver": "BFR2015",
           "hardware": null,
