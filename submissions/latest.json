@@ -1,5 +1,32 @@
 [
   {
+    "issue": 62,
+    "library": "flexible-jobshop",
+    "instance": "dafjs12",
+    "upper_bound": 583,
+    "previous_upper_bound": 588,
+    "code": "BESPOKEWORKS2027",
+    "validated": "2027-01-02T07:47:01Z"
+  },
+  {
+    "issue": 62,
+    "library": "flexible-jobshop",
+    "instance": "dafjs22",
+    "upper_bound": 655,
+    "previous_upper_bound": 658,
+    "code": "BESPOKEWORKS2027",
+    "validated": "2027-01-02T07:47:01Z"
+  },
+  {
+    "issue": 62,
+    "library": "flexible-jobshop",
+    "instance": "dafjs24",
+    "upper_bound": 528,
+    "previous_upper_bound": 531,
+    "code": "BESPOKEWORKS2027",
+    "validated": "2027-01-02T07:47:01Z"
+  },
+  {
     "issue": 61,
     "library": "flexible-jobshop",
     "instance": "dafjs15",
