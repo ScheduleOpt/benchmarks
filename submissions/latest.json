@@ -1,5 +1,14 @@
 [
   {
+    "issue": 61,
+    "library": "flexible-jobshop",
+    "instance": "dafjs15",
+    "upper_bound": 623,
+    "previous_upper_bound": 626,
+    "code": "HDR2027",
+    "validated": "2027-01-02T00:55:14Z"
+  },
+  {
     "issue": 60,
     "library": "flexible-jobshop",
     "instance": "dafjs12",
