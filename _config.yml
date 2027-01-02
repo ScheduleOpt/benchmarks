@@ -21,3 +21,12 @@ header_pages:
   - README.md
   - jobshop/README.md
   - flexible-jobshop/README.md
+
+# The pages are built from the README.md files of the repository. website is a private folder that is
+# not in the repository, a local build must ignore it. The other four are the defaults of Jekyll
+exclude:
+  - website
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

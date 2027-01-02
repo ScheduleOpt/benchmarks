@@ -1,0 +1,307 @@
+/* Style of the whole site, used by _layouts/default.html. Plain css: it doesn't go through Sass.
+
+   One typeface, Archivo. Its width carries the hierarchy: wide for the names of the libraries,
+   normal for the text, narrow for the tables. Yellow means critical path and nothing else. */
+
+@font-face {
+  font-family: Archivo;
+  src: url("../fonts/archivo-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: Archivo;
+  src: url("../fonts/archivo-latin-ext.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  --blue: #155799;
+  --green: #12874c;      /* 159957 originally, darker for the small white text */
+  --ink: #155799;       /* labels, table headers, bars */
+  --heading: #12834a;   /* the green, a little darker to be readable on white */
+  --text: #3a4650;
+  --muted: #5a6872;
+  --link: #1e6bb8;
+  --critical: #ffcf3f;
+  --line: #d3dee8;
+  --wash: #f1f6fa;
+
+  /* difficulty of the instances, the same colors as in the generated tables */
+  --trivial: cornflowerblue;
+  --easy: green;
+  --medium: orange;
+  --hard: red;
+  --closed: purple;
+  --open: gray;
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font: 400 1.0625rem/1.6 Archivo, "Helvetica Neue", Arial, sans-serif;
+}
+.wrap { max-width: 78rem; margin-inline: auto; padding-inline: 2rem; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.skip { position: absolute; left: -999px; background: #fff; padding: 0.5rem 1rem; z-index: 5; }
+.skip:focus { left: 1rem; top: 1rem; }
+
+/* ---------------------------------------------------------------- header */
+
+.band { background: var(--blue) linear-gradient(120deg, var(--blue), var(--green)); color: #fff; }
+.band :focus-visible { outline-color: #fff; }
+
+.site-nav { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 2rem; padding-block: 1.1rem; }
+.site-nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.6rem; list-style: none; margin: 0; padding: 0; }
+.site-nav a { color: #fff; text-decoration: none; padding-block: 0.2rem; border-bottom: 2px solid transparent; }
+.site-nav a:hover { border-color: currentColor; }
+.site-nav .home { font-weight: 650; }
+.site-nav .home[aria-current] { visibility: hidden; }  /* the title of the home page says the same */
+.site-nav ul a[aria-current] { font-weight: 650; border-color: currentColor; }
+
+.hero { padding-block: 2.75rem 2.25rem; }
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.6rem, 7.5vw, 5.25rem);
+  font-weight: 760;
+  font-stretch: 125%;
+  line-height: 1;
+  letter-spacing: -0.015em;
+}
+.tagline { max-width: 42rem; margin: 1rem 0 0; font-size: 1.3rem; line-height: 1.4; text-wrap: balance; }
+.hero figure { margin: 2.5rem 0 0; }
+.hero figcaption { max-width: 46rem; margin-top: 1.1rem; font-size: 0.95rem; line-height: 1.5; text-wrap: pretty; }
+.hero code { font: inherit; font-weight: 650; }
+
+/* ---------------------------------------------------------------- schedule */
+
+.schedule { position: relative; }
+.lane { position: relative; height: var(--lane); border-top: 1px solid rgba(255, 255, 255, 0.22); }
+.lane:last-of-type { border-bottom: 0; }
+.op {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  overflow: hidden;
+  background: rgba(0, 32, 56, 0.3);
+  background-clip: padding-box;  /* the border is a gap */
+  border-right: 2px solid transparent;
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  font-stretch: 88%;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  transition: opacity 0.12s;
+}
+.op[style*="height"] { top: auto; border-top: 2px solid transparent; }
+.op.critical { background-color: var(--critical); color: #12395f; font-weight: 700; }
+.link {
+  position: absolute;
+  z-index: 1;
+  width: 2px;
+  margin-left: -2px;
+  background: #fff;
+  top: calc(var(--from) * var(--lane));
+  height: calc((var(--to) - var(--from)) * var(--lane));
+}
+.axis { position: relative; height: 1.6rem; border-top: 1px solid #fff; font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.axis span { position: absolute; padding-top: 0.45rem; line-height: 1; transform: translateX(-50%); }
+.axis span::before { content: ""; position: absolute; left: 50%; top: 0; height: 5px; border-left: 1px solid #fff; }
+.axis span:first-child { transform: none; }
+.axis span:first-child::before { left: 0; }
+.axis span:last-child { transform: translateX(-100%); font-weight: 700; }
+.axis span:last-child::before { left: auto; right: 0; }
+.schedule.following .op:not(.followed) { opacity: 0.3; }
+.schedule.following .link { opacity: 0.15; }
+
+/* ---------------------------------------------------------------- home page */
+
+.libraries { list-style: none; margin: 2.75rem 0 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, 0.6); }
+.libraries li { border-bottom: 1px solid rgba(255, 255, 255, 0.6); }
+.libraries a {
+  display: grid;
+  grid-template: "name schedule" auto "problem schedule" auto "description schedule" 1fr / 18rem minmax(0, 1fr);
+  column-gap: 3rem;
+  padding-block: 1.5rem;
+  color: #fff;
+  text-decoration: none;
+}
+.libraries .name { grid-area: name; font-size: 1.75rem; font-weight: 740; font-stretch: 118%; line-height: 1.1; letter-spacing: -0.02em; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 0.15em; }
+.libraries a:hover .name { text-decoration-color: currentColor; }
+.libraries .problem { grid-area: problem; margin-top: 0.4rem; font-weight: 650; }
+.libraries .description { grid-area: description; margin-top: 0.35rem; font-size: 0.95rem; line-height: 1.45; }
+.libraries .schedule { grid-area: schedule; --lane: 20px !important; pointer-events: none; }
+.libraries li:last-child .schedule { --lane: 30px !important; }
+.libraries .op { font-size: 0; }
+.libraries .axis { height: 0; font-size: 0; }
+.libraries .axis span { display: none; }
+
+/* ---------------------------------------------------------------- page */
+
+.page { display: grid; grid-template-columns: minmax(0, 1fr); padding-block: 2.5rem 4rem; }
+.sections { display: none; }
+
+@media (min-width: 68rem) {
+  .page.with-sections { grid-template-columns: 15rem minmax(0, 1fr); column-gap: 4rem; }
+  .page.with-sections .sections {
+    display: block;
+    position: sticky;
+    top: 0;
+    align-self: start;
+    max-height: 100vh;
+    overflow-y: auto;
+    padding-block: 1.6rem 2rem;
+    font-size: 0.925rem;
+    line-height: 1.35;
+  }
+  .with-sections .contents { display: none; }
+}
+.sections ul { list-style: none; margin: 0; padding: 0; }
+.sections a { display: block; padding: 0.3rem 0; color: var(--muted); text-decoration: none; }
+.sections a:hover { color: var(--ink); text-decoration: underline; }
+.sections > ul > li > a { color: var(--ink); font-weight: 600; padding-top: 0.6rem; }
+.sections ul ul { display: none; padding-left: 0.9rem; border-left: 1px solid var(--line); }
+.sections li.current > ul { display: block; }
+.sections a[aria-current] { color: var(--ink); font-weight: 650; }
+
+.prose > :is(p, ul, ol, blockquote, dl), .prose > details > :is(p, ul, ol, blockquote) { max-width: 44rem; }
+.prose > br, .prose > p:empty { display: none; }
+.prose :is(h1, h2, h3, h4) { color: var(--heading); text-wrap: balance; scroll-margin-top: 1.5rem; }
+.prose h1 { font-size: 2.4rem; font-weight: 740; font-stretch: 115%; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 1.5rem; }
+.prose h2 { font-size: 1.95rem; font-weight: 720; font-stretch: 112%; line-height: 1.15; letter-spacing: -0.02em; margin: 4.5rem 0 1rem; }
+.prose h3 { font-size: 1.3rem; font-weight: 680; line-height: 1.25; margin: 2.75rem 0 0.6rem; }
+.prose h4 { font-size: 1.0625rem; font-weight: 680; margin: 2rem 0 0.5rem; }
+.prose > :is(h1, h2):first-of-type { margin-top: 1rem; }
+.prose p { margin: 0 0 1rem; }
+.prose ul, .prose ol { margin: 0 0 1.25rem; padding-left: 1.2rem; }
+.prose li { margin: 0.3rem 0; }
+.prose li::marker { color: var(--muted); }
+.prose strong { font-weight: 660; color: #24313b; }
+.prose blockquote { margin: 1.5rem 0; padding: 1rem 1.25rem; background: var(--wash); }
+.prose blockquote > :last-child { margin-bottom: 0; }
+.prose code { font: 0.86em/1.5 ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; background: var(--wash); padding: 0.1em 0.3em; }
+.prose pre { margin: 0 0 1.5rem; padding: 1rem 1.25rem; background: var(--wash); overflow-x: auto; font-size: 0.95rem; tab-size: 3; }
+.prose pre code { background: none; padding: 0; }
+
+/* code: names in blue, text in green, numbers in orange, keywords in purple. Jekyll marks the code */
+.highlight :is(.nl, .na, .nt, .nv) { color: #155799; }
+.highlight :is(.s, .s1, .s2, .se, .sb) { color: #0f7541; }
+.highlight :is(.m, .mi, .mf, .mh) { color: #b04a00; }
+.highlight :is(.k, .kc, .kd, .kn, .kr, .kt, .nc, .nb) { color: #7d2a90; }
+.highlight :is(.c, .c1, .cm, .p, .o) { color: var(--muted); }
+.language-bibtex .nl { color: #b04a00; }  /* the citation key */
+.prose img { max-width: 100%; }
+.prose mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: 0.25rem 0 0.75rem 1.2rem; margin: 0 !important; text-align: left !important; }
+.prose mjx-container:not([display]) { line-height: 0; }
+.prose input[type="search"] { font: inherit; width: 100%; max-width: 26rem; padding: 0.5rem 0.75rem; border: 1px solid var(--muted); border-radius: 0; }
+
+/* ---------------------------------------------------------------- tables */
+
+.prose table {
+  border-collapse: collapse;
+  margin: 1rem 0 1.75rem;
+  font-size: 0.925rem;
+  font-stretch: 90%;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+.prose th { text-align: left; font-weight: 650; color: var(--ink); background: #fff; vertical-align: bottom; }
+.prose :is(th, td) { padding: 0.42rem 0.9rem 0.42rem 0; border-bottom: 1px solid var(--line); }
+.prose tr:first-child th { position: sticky; top: 0; z-index: 1; border-bottom: 0; box-shadow: inset 0 -2px 0 var(--ink); }
+.prose td[rowspan] { font-weight: 650; vertical-align: top; }
+.prose td[style*="background-color"] { padding-inline: 0.6rem; }
+.prose td[style*="background-color"].number { padding-right: 0.9rem; }
+.prose table:not(.grid) td[style*="background-color"] + td:not([style], .number) { padding-left: 0.9rem; }
+.prose .grid { font-stretch: 78%; }
+.prose .grid :is(th, td) { padding-inline: 0.5rem; white-space: nowrap; }
+.prose .grid td:first-child, .prose .grid th:first-child { padding-left: 0; }
+.prose .number { text-align: right; }
+.table { max-width: 100%; }
+
+/* the engines that fail on the hardest instances */
+.prose td[style*="color:red"]:not([style*="background"]) { color: #b3261e !important; }
+
+/* status of the instances: the cells have their color in the generated tables */
+.prose td[style*="background-color"] { border-bottom-color: #fff; }
+.prose .grid td[style*="background-color"] { border-right: 1px solid #fff; }
+.strip .trivial, .prose strong[style*="cornflowerblue"] { background-color: var(--trivial); }
+.strip .easy, .prose strong[style*="green"] { background-color: var(--easy); }
+.strip .medium, .prose strong[style*="orange"] { background-color: var(--medium); }
+.strip .hard, .prose strong[style*="red"] { background-color: var(--hard); }
+.strip .closed, .prose strong[style*="purple"] { background-color: var(--closed); }
+.strip .open, .prose strong[style*="grey"] { background-color: var(--open); }
+/* the legend looks like the cells */
+.prose strong[style*="color"] { color: #fff !important; padding: 0.1em 0.5em; }
+
+/* share of the instances, in the results of the engines */
+.prose td.share {
+  min-width: 12rem;
+  background:
+    linear-gradient(var(--ink), var(--ink)) no-repeat 2.9rem 50% / calc(8.2rem * var(--share)) 0.7rem,
+    linear-gradient(var(--wash), var(--wash)) no-repeat 2.9rem 50% / 8.2rem 0.7rem;
+}
+
+/* one bar per family, its parts are the status of the instances */
+.strip { display: flex; gap: 1px; height: 0.7rem; }
+.strip i { flex: var(--n) 0 0; min-width: 2px; }
+.statuses { display: grid; grid-template-columns: max-content minmax(8rem, 18rem) 1fr; gap: 0.5rem 1.25rem; align-items: center; list-style: none; padding: 0 !important; }
+.statuses li { display: contents; }
+
+/* ---------------------------------------------------------------- foldable tables */
+
+.prose details { border-bottom: 1px solid var(--line); }
+.prose :is(p, h2, h3, h4, ul, table, .table, br) + details { border-top: 1px solid var(--line); }
+.prose summary { display: flex; align-items: center; gap: 0.75rem; padding: 0.7rem 0; cursor: pointer; font-weight: 600; color: var(--ink); list-style: none; }
+.prose summary::-webkit-details-marker { display: none; }
+.prose summary::before { content: ""; flex: none; width: 0.5rem; height: 0.5rem; margin: 0 0.35rem 0 0.1rem; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform 0.12s; }
+.prose details[open] > summary::before { transform: rotate(45deg); }
+.prose summary:hover { background: var(--wash); }
+.prose summary .title { flex: 1; }
+.prose summary .count { font-weight: 400; font-size: 0.925rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.prose summary .strip { width: 9rem; }
+.prose details > :last-child { margin-bottom: 1.5rem; }
+
+footer { padding-block: 2rem 3rem; font-size: 0.925rem; color: var(--muted); }
+footer p { margin: 0; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+
+/* ---------------------------------------------------------------- small screens */
+
+@media (max-width: 56rem) {
+  .table, #validated-ub { overflow-x: auto; }
+  .prose tr:first-child th { position: static; }
+}
+@media (max-width: 44rem) {
+  .wrap { padding-inline: 1.1rem; }
+  .hero { padding-block: 1.75rem; }
+  .tagline { font-size: 1.125rem; }
+  .op { font-size: 0; }
+  .prose h2 { font-size: 1.6rem; margin-top: 3.25rem; }
+  .prose summary .strip { display: none; }
+  .site-nav .home[aria-current] { display: none; }
+  .statuses { display: block; }
+  .statuses li { display: grid; grid-template: "name text" "bar bar" / 3.5rem 1fr; gap: 0.35rem 0.75rem; align-items: center; margin-bottom: 1rem; }
+  .statuses code { grid-area: name; justify-self: start; }
+  .statuses .strip { grid-area: bar; }
+  .libraries a { grid-template: "name" "problem" "description" "schedule" / minmax(0, 1fr); }
+  .libraries .schedule { margin-top: 1.1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before { transition: none !important; }
+}
+@media print {
+  .site-nav, .sections, .skip { display: none !important; }
+}

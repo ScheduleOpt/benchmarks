@@ -16,8 +16,9 @@ This is a comprehensive benchmark library for various scheduling problem  with t
 The problems that are benchmarked so far are
 - [Jobshop (JSPLib)](https://scheduleopt.github.io/benchmarks/jsplib)
 - [Flexible jobshop (FJSPLib)](https://scheduleopt.github.io/benchmarks/fjsplib)
+- [Project scheduling with limited resources (RCPSPLib)](https://scheduleopt.github.io/benchmarks/rcpsplib)
 
-We are working on adding rcpsp and workforce scheduling problems (stay tuned...)
+We are working on adding workforce scheduling problems (stay tuned...)
 
 <br/>
 

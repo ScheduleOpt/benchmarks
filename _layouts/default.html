@@ -1,0 +1,78 @@
+{%- assign library = site.data.libraries | where: "url", page.url | first -%}
+{%- assign repository = site.github.repository_url | default: "https://github.com/ScheduleOpt/benchmarks" -%}
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+    <meta name="theme-color" content="#155799">
+    <link rel="preload" href="{{ '/assets/fonts/archivo-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ site.time | date: '%s' | prepend: '/assets/css/site.css?v=' | relative_url }}">
+    <script defer src="{{ site.time | date: '%s' | prepend: '/assets/js/site.js?v=' | relative_url }}"></script>
+    {% if library %}{% unless content contains 'mathjax@4' %}{% if content contains '$' %}
+    <script>
+      window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] } };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    {% endif %}{% endunless %}{% endif %}
+    {% include head-custom.html %}
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the content</a>
+
+    <div class="band">
+      <nav class="site-nav wrap" aria-label="Site">
+        <a class="home" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Scheduling benchmarks</a>
+        <ul>
+          {% for l in site.data.libraries %}<li><a href="{{ l.url | relative_url }}"{% if l.url == page.url %} aria-current="page"{% endif %}>{{ l.name }}</a></li>
+          {% endfor %}<li><a href="{{ '/validated-ub' | relative_url }}"{% if page.url == '/validated-ub' %} aria-current="page"{% endif %}>Submit a bound</a></li>
+          <li><a href="{{ repository }}{% if library %}/tree/main/{{ library.folder }}{% endif %}">GitHub</a></li>
+        </ul>
+      </nav>
+
+      {% if library %}
+      <header class="hero wrap">
+        <h1>{{ library.name }}</h1>
+        <p class="tagline">{{ library.tagline }}</p>
+        <figure>
+          {% assign file = library.folder | prepend: 'schedules/' | append: '.html' %}{% include {{ file }} %}
+          <figcaption>{{ library.caption }}</figcaption>
+        </figure>
+      </header>
+      {% elsif page.url == '/' %}
+      <header class="hero wrap">
+        <h1>{{ site.title | append: 's' }}</h1>
+        <p class="tagline">Instances, engine results and best known bounds, open and reproducible</p>
+        <ul class="libraries">
+          {% for l in site.data.libraries %}
+          <li>
+            <a href="{{ l.url | relative_url }}">
+              <span class="name">{{ l.name }}</span>
+              <span class="problem">{{ l.problem }}</span>
+              <span class="description">{{ l.description }}</span>
+              {% assign file = l.folder | prepend: 'schedules/' | append: '.html' %}{% include {{ file }} %}
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </header>
+      {% else %}{% unless content contains '<h1' %}
+      <header class="hero wrap">
+        <h1>{{ page.title | default: site.title }}</h1>
+      </header>
+      {% endunless %}{% endif %}
+    </div>
+
+    <div class="page wrap">
+      <nav class="sections" aria-label="Sections" hidden></nav>
+      <main id="content" class="prose">
+{{ content }}
+      </main>
+    </div>
+
+    <footer class="wrap">
+      <p>Maintained by <a href="https://github.com/ScheduleOpt">ScheduleOpt</a>. The data, the code and this page are in the <a href="{{ repository }}">GitHub repository</a>.</p>
+    </footer>
+  </body>
+</html>

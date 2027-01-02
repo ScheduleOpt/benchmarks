@@ -12,3 +12,4 @@ gem "jekyll-sitemap"
 platforms :windows do
   gem "tzinfo-data"
 end
+gem "webrick", ">= 1.9"

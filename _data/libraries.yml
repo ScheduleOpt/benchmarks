@@ -1,0 +1,26 @@
+# Used by _layouts/default.html: the navigation, the header of each library and the home page.
+# The schedules are in _includes/schedules
+
+- name: JSPLib
+  url: /jsplib
+  folder: jobshop
+  problem: Job shop
+  tagline: Instances, engine benchmarks and best known bounds for the job shop
+  description: Every job visits the machines in its own fixed order. Each machine processes one operation at a time.
+  caption: An optimal schedule of <code>ft06</code>, 6 jobs on 6 machines. Each row is a machine and each number a job. The yellow operations follow each other without a pause and last 55 in total. To finish earlier, at least one of them has to move.
+
+- name: FJSPLib
+  url: /fjsplib
+  folder: flexible-jobshop
+  problem: Flexible job shop
+  tagline: Instances and best known bounds for the flexible job shop
+  description: Operations can run on several machines. The schedule decides where as well as when.
+  caption: An optimal schedule of <code>mk01</code>, 10 jobs on 6 machines. Each row is a machine and each number a job. The yellow operations follow each other without a pause and last 40 in total. To finish earlier, at least one of them has to move or change machine.
+
+- name: RCPSPLib
+  url: /rcpsplib
+  folder: rcpsp
+  problem: Project scheduling
+  tagline: Instances, engine benchmarks and best known bounds for project scheduling with limited resources
+  description: Operations share resources of limited capacity, and any precedence graph is allowed.
+  caption: An optimal schedule of <code>j30_17_5</code>, 30 operations on 4 resources. Each row is a resource, as high as its capacity, and each operation is as high as its demand. The yellow operations follow each other without a pause and last 47 in total.

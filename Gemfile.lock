@@ -286,6 +286,7 @@ DEPENDENCIES
   jekyll-sitemap
   jekyll-theme-modernist
   tzinfo-data
+  webrick (>= 1.9)
 
 BUNDLED WITH
-   2.7.2
+  4.1.4
