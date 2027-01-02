@@ -20751,7 +20751,7 @@
     "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
     "lower_bound": 667,
-    "upper_bound": 679,
+    "upper_bound": 677,
     "history": {
       "lb": [
         {
@@ -20772,6 +20772,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 677,
+          "date": "2027-01-02",
+          "solver": "BESPOKEWORKS2027",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 679,
           "date": "2027-01-01",
@@ -20911,7 +20919,7 @@
     "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
     "lower_bound": 609,
-    "upper_bound": 615,
+    "upper_bound": 614,
     "history": {
       "lb": [
         {
@@ -20924,6 +20932,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 614,
+          "date": "2027-01-02",
+          "solver": "BESPOKEWORKS2027",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 615,
           "date": "2027-01-01",
@@ -20959,7 +20975,7 @@
     "type": "flexible jobshop with arbitrary precedence graphs",
     "status": "open",
     "lower_bound": 491,
-    "upper_bound": 515,
+    "upper_bound": 514,
     "history": {
       "lb": [
         {
@@ -20980,6 +20996,14 @@
         }
       ],
       "ub": [
+        {
+          "value": 514,
+          "date": "2027-01-02",
+          "solver": "BESPOKEWORKS2027",
+          "hardware": null,
+          "time": null,
+          "certificate": "yes"
+        },
         {
           "value": 515,
           "date": "2027-01-01",
